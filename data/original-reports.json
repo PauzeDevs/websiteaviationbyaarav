@@ -1,6 +1,186 @@
 {
-  "updated": "2026-11-28T10:48:16.882336+00:00",
+  "updated": "2026-11-29T10:54:39.998109+00:00",
   "articles": [
+    {
+      "title": "Austrian Airlines’ Final Boeing 767‑300ERs Operate Sole Vienna‑Washington Route",
+      "slug": "austrian-airlines-final-boeing-767-300ers-operate-sole-vienna-washington-route",
+      "url": "originals/austrian-airlines-final-boeing-767-300ers-operate-sole-vienna-washington-route.html",
+      "summary": "The carrier’s remaining 767‑300ERs, tail numbers OE‑LAE and OE‑LAY, sustain a single daily transatlantic service to Washington Dulles, with retirement slated for December 2026.",
+      "source": "Aviation by Aarav",
+      "published": "2026-11-29T10:53:36.039974+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795371559617.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Austrian Airlines’ Last Boeing 767s: Where To Track Them Before They Retire",
+          "url": "https://simpleflying.com/austrian-airlines-last-boeing-767s-track/",
+          "feed_url": "https://simpleflying.com/austrian-airlines-last-boeing-767s-track/",
+          "published": "2026-11-29T08:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Qantas Boeing 787‑9 Returns to Melbourne After Debris Detected on Take‑off Runway",
+      "slug": "qantas-boeing-787-9-returns-to-melbourne-after-debris-detected-on-take-off-runway",
+      "url": "originals/qantas-boeing-787-9-returns-to-melbourne-after-debris-detected-on-take-off-runway.html",
+      "summary": "A Melbourne‑Dallas service (QF21) turned back after an airside safety vehicle spotted runway debris that investigators linked to the departing Dreamliner, prompting an eight‑hour flight that ended with the aircraft grounded for checks.",
+      "source": "Aviation by Aarav",
+      "published": "2026-11-29T10:53:38.561438+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/qantas-boeing-787-9-on-approach.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Dallas-Bound Qantas Boeing 787 Flies 8.5 Hours To Nowhere After Shedding Debris On Takeoff",
+          "url": "https://simpleflying.com/qantas-boeing-787-dallas-flight-to-nowhere-shedding-runway-debris/",
+          "feed_url": "https://simpleflying.com/qantas-boeing-787-dallas-flight-to-nowhere-shedding-runway-debris/",
+          "published": "2026-11-29T06:45:30+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Iberia and Aer Lingus Deploy A321LR/XLR on Long‑Haul Transatlantic Routes in 2026",
+      "slug": "iberia-and-aer-lingus-deploy-a321lr-xlr-on-long-haul-transatlantic-routes-in-2026",
+      "url": "originals/iberia-and-aer-lingus-deploy-a321lr-xlr-on-long-haul-transatlantic-routes-in-2026.html",
+      "summary": "European carriers are using Airbus’s narrow‑body A321LR and A321XLR to open nonstop services from Spain and Ireland to major U.S. gateways, with Iberia targeting hub airports and Aer Lingus focusing on underserved markets, according to Simple Flying.",
+      "source": "Aviation by Aarav",
+      "published": "2026-11-29T10:53:41.691654+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/our-aircraft-a321-neo-lr-banner.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "The Impressive Nonstop Transatlantic US Legs European Airlines Are Deploying Their A321LRs & XLRs On In 2026",
+          "url": "https://simpleflying.com/impressive-transatlantic-us-legs-european-airlines-deploying-airbus-a321lr-xlrs-on-2026/",
+          "feed_url": "https://simpleflying.com/impressive-transatlantic-us-legs-european-airlines-deploying-airbus-a321lr-xlrs-on-2026/",
+          "published": "2026-11-29T05:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Bomb Threat Prompts Isolation of Southwest 737 at Buffalo Niagara Airport",
+      "slug": "bomb-threat-prompts-isolation-of-southwest-737-at-buffalo-niagara-airport",
+      "url": "originals/bomb-threat-prompts-isolation-of-southwest-737-at-buffalo-niagara-airport.html",
+      "summary": "A napkin‑written warning forced a Southwest Airlines 737‑700 carrying 128 occupants to be parked away from the terminal, while two other inbound flights were rerouted during a busy Thanksgiving travel weekend.",
+      "source": "Aviation by Aarav",
+      "published": "2026-11-29T10:53:47.541322+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/southwest-airlines-boeing-737-700-parked.jpg",
+      "category": "Safety",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Southwest Boeing 737 Isolated At Buffalo Airport Over Bomb Threat Written On Napkin",
+          "url": "https://simpleflying.com/southwest-boeing-737-isolated-buffalo-airport-bomb-threat-napkin/",
+          "feed_url": "https://simpleflying.com/southwest-boeing-737-isolated-buffalo-airport-bomb-threat-napkin/",
+          "published": "2026-11-29T04:25:01+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Southwest Airlines Reports $2 Billion Operating Profit Boost from New Ancillary Fees",
+      "slug": "southwest-airlines-reports-2-billion-operating-profit-boost-from-new-ancillary-fee",
+      "url": "originals/southwest-airlines-reports-2-billion-operating-profit-boost-from-new-ancillary-fee.html",
+      "summary": "The carrier's strategic shift toward assigned seating and baggage charges has significantly bolstered its financial performance in 2026.",
+      "source": "Aviation by Aarav",
+      "published": "2026-11-29T10:54:00.242764+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/recaro-southwest_interior_hero_credit-tangerine-1.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "How Much Revenue Southwest Airlines Now Makes By Charging For Individual Seats & Bags",
+          "url": "https://simpleflying.com/how-much-revenue-southwest-airlines-now-makes-charging-seats-bag/",
+          "feed_url": "https://simpleflying.com/how-much-revenue-southwest-airlines-now-makes-charging-seats-bag/",
+          "published": "2026-11-29T03:00:12+00:00"
+        }
+      ]
+    },
+    {
+      "title": "345‑Minute ETOPS Opens Long‑Haul Paths for Twin‑Engine Boeing 777s",
+      "slug": "345-minute-etops-opens-long-haul-paths-for-twin-engine-boeing-777s",
+      "url": "originals/345-minute-etops-opens-long-haul-paths-for-twin-engine-boeing-777s.html",
+      "summary": "Simple Flying explains how the extension of ETOPS limits from 60 to 345 minutes enabled the Boeing 777 to replace four‑engine jets on many intercontinental routes, delivering fuel and cost savings for airlines.",
+      "source": "Aviation by Aarav",
+      "published": "2026-11-29T10:54:12.334385+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795377295471.png",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "How Did 345-Minute ETOPS Approvals Let Twin-Engine Boeing 777s Fly Routes Once Reserved For 4-Engine Jets?",
+          "url": "https://simpleflying.com/how-345-minute-etops-approvals-twin-engine-boeing-777s-fly-routes-once-reserved-4-engine-jets/",
+          "feed_url": "https://simpleflying.com/how-345-minute-etops-approvals-twin-engine-boeing-777s-fly-routes-once-reserved-4-engine-jets/",
+          "published": "2026-11-29T02:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Alaska Airlines to Retire Boeing 737-700 Passenger Fleet by 2027",
+      "slug": "alaska-airlines-to-retire-boeing-737-700-passenger-fleet-by-2027",
+      "url": "originals/alaska-airlines-to-retire-boeing-737-700-passenger-fleet-by-2027.html",
+      "summary": "The carrier is transitioning its historic 'Milk Run' route to the larger 737-800 as new MAX 10 deliveries enter the domestic network.",
+      "source": "Aviation by Aarav",
+      "published": "2026-11-29T10:54:31.150010+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/shutterstock_2640590967_cropped.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "The Aircraft Replacing Alaska Airlines' Boeing 737-700s",
+          "url": "https://simpleflying.com/alaska-airlines-replacing-boeing-737-700s/",
+          "feed_url": "https://simpleflying.com/alaska-airlines-replacing-boeing-737-700s/",
+          "published": "2026-11-29T01:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Positioning Fares Reshape Premium Cabin Booking Strategies",
+      "slug": "positioning-fares-reshape-premium-cabin-booking-strategies",
+      "url": "originals/positioning-fares-reshape-premium-cabin-booking-strategies.html",
+      "summary": "Airlines’ market‑by‑market yield models are prompting travelers to book cheap “positioning” legs to lower business‑class costs, a shift highlighted by Simple Flying.",
+      "source": "Aviation by Aarav",
+      "published": "2026-11-29T10:54:33.981360+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/07/why-positioning-fares-are-quietly-becoming-the-smartest-way-to-book-premium-cabins.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Why Positioning Fares Are Quietly Becoming The Smartest Way To Book Premium Cabins",
+          "url": "https://simpleflying.com/positioning-fares-quietly-becoming-smartest-way-book-premium-cabins/",
+          "feed_url": "https://simpleflying.com/positioning-fares-quietly-becoming-smartest-way-book-premium-cabins/",
+          "published": "2026-11-28T23:30:18+00:00"
+        }
+      ]
+    },
+    {
+      "title": "FedEx MD‑11 Overruns Miami Runway Amid Rain, Aircraft Under Inspection",
+      "slug": "fedex-md-11-overruns-miami-runway-amid-rain-aircraft-under-inspection",
+      "url": "originals/fedex-md-11-overruns-miami-runway-amid-rain-aircraft-under-inspection.html",
+      "summary": "A FedEx Express MD‑11 skidded off Runway 26R at Miami International Airport on Thanksgiving Eve, prompting FAA investigation and a tow to a maintenance area for checks before returning to service.",
+      "source": "Aviation by Aarav",
+      "published": "2026-11-29T10:54:39.997789+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/fedex-md-11-at-chiba-japan.jpg",
+      "category": "Safety",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Overran FedEx MD-11 Undergoing Inspections, Expected To Return To Service Soon",
+          "url": "https://simpleflying.com/overran-fedex-md-11-maintenance-expections-expected-return-service-soon/",
+          "feed_url": "https://simpleflying.com/overran-fedex-md-11-maintenance-expections-expected-return-service-soon/",
+          "published": "2026-11-28T23:28:44+00:00"
+        }
+      ]
+    },
     {
       "title": "Delta’s Vintage Airbus A320s Still Fly Under Defunct Northwest Registrations",
       "slug": "delta-s-vintage-airbus-a320s-still-fly-under-defunct-northwest-registrations",
@@ -1818,186 +1998,6 @@
           "url": "https://simpleflying.com/too-fast-united-airlines-starlink-rollout-is-so-rapid-some-planes-still-have-their-old-wifi-antennas/",
           "feed_url": "https://simpleflying.com/too-fast-united-airlines-starlink-rollout-is-so-rapid-some-planes-still-have-their-old-wifi-antennas/",
           "published": "2026-11-20T02:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "The GE9X and the Competitive Landscape of High-Thrust Turbofans",
-      "slug": "the-ge9x-and-the-competitive-landscape-of-high-thrust-turbofans",
-      "url": "originals/the-ge9x-and-the-competitive-landscape-of-high-thrust-turbofans.html",
-      "summary": "As Airbus evaluates a potential stretched A350, the GE9X engine remains a focal point of industry speculation despite GE Aerospace's apparent lack of interest in challenging Rolls-Royce's exclusivity.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-20T10:23:07.075069+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/why-the-world-s-largest-commercial-jet-engine-is-a-threat-to-other-powerplants.jpg",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Why The World's Largest Commercial Jet Engine Is A Threat To Other Powerplants",
-          "url": "https://simpleflying.com/why-worlds-largest-commercia-jet-engine-threat-other-powerplants/",
-          "feed_url": "https://simpleflying.com/why-worlds-largest-commercia-jet-engine-threat-other-powerplants/",
-          "published": "2026-11-20T01:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "United Premier 1K Status in 2026: Qualification Thresholds and Benefits Explained",
-      "slug": "united-premier-1k-status-in-2026-qualification-thresholds-and-benefits-explained",
-      "url": "originals/united-premier-1k-status-in-2026-qualification-thresholds-and-benefits-explained.html",
-      "summary": "Simple Flying outlines the mileage‑earning changes, points requirements and elite perks that define United Airlines’ top‑tier Premier 1K status for the 2026 qualification year.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-20T10:23:19.911481+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/the-problem-united-airlines-ran-into-when-developing-its-new-polaris-2-0-suites-20261109-173751.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "How Much Does It Cost To Earn United Premier 1K Status In 2026?",
-          "url": "https://simpleflying.com/united-premier-1k-status-cost-2026/",
-          "feed_url": "https://simpleflying.com/united-premier-1k-status-cost-2026/",
-          "published": "2026-11-20T00:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Operational Protocols Distinguish Air Force One Flight Crews",
-      "slug": "operational-protocols-distinguish-air-force-one-flight-crews",
-      "url": "originals/operational-protocols-distinguish-air-force-one-flight-crews.html",
-      "summary": "Beyond standard commercial aviation procedures, the pilots of the United States presidential aircraft manage a complex layer of security and defense-focused pre-flight requirements.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-20T10:23:32.458216+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/air-force-one-pilots.png",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "What Air Force One Pilots Do Before Flights That Most Other Pilots Never Do",
-          "url": "https://simpleflying.com/air-force-one-pilots-do-before-flights-most-other-pilots-never-do/",
-          "feed_url": "https://simpleflying.com/air-force-one-pilots-do-before-flights-most-other-pilots-never-do/",
-          "published": "2026-11-19T23:01:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Airbus A350’s Quiet Design Gives It Edge in Heathrow Night Slots",
-      "slug": "airbus-a350-s-quiet-design-gives-it-edge-in-heathrow-night-slots",
-      "url": "originals/airbus-a350-s-quiet-design-gives-it-edge-in-heathrow-night-slots.html",
-      "summary": "Simple Flying explains how the A350’s lower noise footprint lets airlines preserve valuable night‑quota capacity at London Heathrow, where strict QC limits curb louder wide‑bodies.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-19T10:41:48.576845+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/07/why-the-airbus-a350-can-fly-late-night-slots-at-london-heathrow-that-ground-competing-widebodies.jpg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Why The Airbus A350 Can Fly Late-Night Slots At London Heathrow That Ground Competing Widebodies",
-          "url": "https://simpleflying.com/why-airbus-a350-fly-late-night-slots-london-heathrow-that-ground-competing-widebodies/",
-          "feed_url": "https://simpleflying.com/why-airbus-a350-fly-late-night-slots-london-heathrow-that-ground-competing-widebodies/",
-          "published": "2026-11-19T10:15:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "United Airlines Revives Cleveland Hub After 12‑Year Hiatus",
-      "slug": "united-airlines-revives-cleveland-hub-after-12-year-hiatus",
-      "url": "originals/united-airlines-revives-cleveland-hub-after-12-year-hiatus.html",
-      "summary": "United is expanding service at Cleveland Hopkins International, marking the carrier’s most significant domestic network move in years, according to Simple Flying.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-19T10:41:51.436545+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/united-airlines-cleveland.png",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "United Airlines Coming Back To A Hub It De-Hubbed Over A Decade Ago Could Be Its Biggest Domestic Bet In Years",
-          "url": "https://simpleflying.com/united-airlines-coming-back-hub-de-hubbed-decade-ago-biggest-domestic-bet-years/",
-          "feed_url": "https://simpleflying.com/united-airlines-coming-back-hub-de-hubbed-decade-ago-biggest-domestic-bet-years/",
-          "published": "2026-11-19T09:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Hollywood Burbank Airport Tower Goes ‘ATC Zero’ Twice, Pilots Self‑Coordinate Takeoffs and Landings",
-      "slug": "hollywood-burbank-airport-tower-goes-atc-zero-twice-pilots-self-coordinate-takeoff",
-      "url": "originals/hollywood-burbank-airport-tower-goes-atc-zero-twice-pilots-self-coordinate-takeoff.html",
-      "summary": "Pilots from Southwest and Alaska Airlines used the common traffic advisory frequency after the Burbank tower lost controllers for two 30‑minute periods on Wednesday evening, a situation attributed by sources to staffing constraints but not confirmed by the FAA or airport officials.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-19T10:41:54.433641+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/southwest-airlines-boeing-737-at-hollywood-burbank-airport.jpg",
-      "category": "Safety",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Empty ATC Tower At Hollywood Burbank Airport Leaves Pilots To Clear Own Takeoffs & Landings",
-          "url": "https://simpleflying.com/hollywood-burbank-airport-empty-atc-tower-pilots-takeoffs-landings/",
-          "feed_url": "https://simpleflying.com/hollywood-burbank-airport-empty-atc-tower-pilots-takeoffs-landings/",
-          "published": "2026-11-19T08:16:28+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Boeing pours $3 billion into 737 MAX engine upgrade as 767 production heads for 2027 sunset",
-      "slug": "boeing-pours-3-billion-into-737-max-engine-upgrade-as-767-production-heads-for-202",
-      "url": "originals/boeing-pours-3-billion-into-737-max-engine-upgrade-as-767-production-heads-for-202.html",
-      "summary": "Simple Flying reports that Boeing has installed new CFM LEAP‑1B turbofans on the 737 MAX while continuing to build the older 767 with its legacy engines, a split strategy driven by market demand and cargo‑fleet transitions.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-19T10:41:57.895377+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1-of-its-2-longest-running-aircraft.png",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Why Boeing Added New Engines To 1 Of Its 2 Longest-Running Aircraft In Production",
-          "url": "https://simpleflying.com/boeing-added-new-engines-1-2-longest-running-aircraft-production/",
-          "feed_url": "https://simpleflying.com/boeing-added-new-engines-1-2-longest-running-aircraft-production/",
-          "published": "2026-11-19T06:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Southwest Airlines' Evolving Cabin Strategy: Beyond the Recent Reconfiguration",
-      "slug": "southwest-airlines-evolving-cabin-strategy-beyond-the-recent-reconfiguration",
-      "url": "originals/southwest-airlines-evolving-cabin-strategy-beyond-the-recent-reconfiguration.html",
-      "summary": "Following the end of its open seating policy, industry observers are questioning if Southwest Airlines will pursue further interior modifications, including the potential for a premium cabin class.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-19T10:42:12.228416+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/02/cabininterior.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Why Southwest Airlines Might Change Its Cabin Interior Again",
-          "url": "https://simpleflying.com/why-southwest-airlines-might-change-its-cabin-interior-again/",
-          "feed_url": "https://simpleflying.com/why-southwest-airlines-might-change-its-cabin-interior-again/",
-          "published": "2026-11-19T02:45:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "American Airlines expands A321neo fleet to 90, targets three more deliveries before year‑end",
-      "slug": "american-airlines-expands-a321neo-fleet-to-90-targets-three-more-deliveries-before",
-      "url": "originals/american-airlines-expands-a321neo-fleet-to-90-targets-three-more-deliveries-before.html",
-      "summary": "American Airlines’ narrow‑body fleet grew to 90 Airbus A321neos, with two additional A321neos and an A321XLR slated for delivery by the close of 2026, according to Simple Flying.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-19T10:42:18.572364+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/american_a321neo_golden_hour_1920x1080.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "American Airlines’ Airbus A321neo Fleet Grows To 90, Expects 2 More & 1 A321XLR By Year’s End",
-          "url": "https://simpleflying.com/american-airlines-airbus-a321neo-fleet-grows-90-2-more-1-a321xlr-years-end/",
-          "feed_url": "https://simpleflying.com/american-airlines-airbus-a321neo-fleet-grows-90-2-more-1-a321xlr-years-end/",
-          "published": "2026-11-19T01:23:53+00:00"
         }
       ]
     }
