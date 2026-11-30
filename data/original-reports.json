@@ -1,6 +1,186 @@
 {
-  "updated": "2026-11-29T10:54:39.998109+00:00",
+  "updated": "2026-11-30T12:12:39.963261+00:00",
   "articles": [
+    {
+      "title": "SAS Drops Service to Seven Destinations Amid Hub‑Centric Strategy",
+      "slug": "sas-drops-service-to-seven-destinations-amid-hub-centric-strategy",
+      "url": "originals/sas-drops-service-to-seven-destinations-amid-hub-centric-strategy.html",
+      "summary": "Scandinavian Airlines (SAS) announced the removal of seven routes from its schedule, reflecting a shift toward Copenhagen and a broader fleet renewal, according to Simple Flying.",
+      "source": "Aviation by Aarav",
+      "published": "2026-11-30T12:08:40.179665+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1920px-se-rur_a320neo_sas_arn_02-1.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "SAS Cancels All Flights To 7 Destinations: See Full List Now",
+          "url": "https://simpleflying.com/sas-cancels-all-flights-to-7-destinations/",
+          "feed_url": "https://simpleflying.com/sas-cancels-all-flights-to-7-destinations/",
+          "published": "2026-11-30T12:00:18+00:00"
+        }
+      ]
+    },
+    {
+      "title": "The Engineering Complexity Gap: Modern Turbofans Versus 1940s Nuclear Technology",
+      "slug": "the-engineering-complexity-gap-modern-turbofans-versus-1940s-nuclear-technology",
+      "url": "originals/the-engineering-complexity-gap-modern-turbofans-versus-1940s-nuclear-technology.html",
+      "summary": "Aviation by Aarav examines the technical hurdles of modern high-bypass turbofan development compared to historical nuclear weapon design.",
+      "source": "Aviation by Aarav",
+      "published": "2026-11-30T12:11:40.290354+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795908436629.png",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Why Building A Turbofan Jet Engine Is Harder Than Building A Nuclear Bomb",
+          "url": "https://simpleflying.com/why-building-turbofan-jet-engine-harder-building-nuclear-bomb/",
+          "feed_url": "https://simpleflying.com/why-building-turbofan-jet-engine-harder-building-nuclear-bomb/",
+          "published": "2026-11-30T12:00:18+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Simple Flying pits CFM LEAP against Pratt & Whitney GTF in new engine power showdown",
+      "slug": "simple-flying-pits-cfm-leap-against-pratt-whitney-gtf-in-new-engine-power-showdown",
+      "url": "originals/simple-flying-pits-cfm-leap-against-pratt-whitney-gtf-in-new-engine-power-showdown.html",
+      "summary": "A Simple Flying video promises a side‑by‑side look at engineering traits, thrust output and airline motivations for choosing between the two leading narrow‑body powerplants.",
+      "source": "Aviation by Aarav",
+      "published": "2026-11-30T12:11:43.524703+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/92_lh_engine-more-power-cfm-leap-pratt-whitney-gtf_h_site-copy.jpg",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "CFM LEAP vs Pratt & Whitney GTF: Which Engine Is REALLY More Powerful?",
+          "url": "https://simpleflying.com/video/cfm-leap-vs-pratt-whitney-gtf-which-engine-is-really-more-powerful/",
+          "feed_url": "https://simpleflying.com/video/cfm-leap-vs-pratt-whitney-gtf-which-engine-is-really-more-powerful/",
+          "published": "2026-11-30T12:00:18+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Emirates’ 777X Programme: Why the Dubai Carrier Leads Global Orders",
+      "slug": "emirates-777x-programme-why-the-dubai-carrier-leads-global-orders",
+      "url": "originals/emirates-777x-programme-why-the-dubai-carrier-leads-global-orders.html",
+      "summary": "Simple Flying reports that Emirates has secured 270 Boeing 777X aircraft – more than double any rival – as part of a long‑term strategy to replace its aging 777‑300ERs and the out‑of‑production A380s, while also becoming the biggest customer for GE’s GE9X engine.",
+      "source": "Aviation by Aarav",
+      "published": "2026-11-30T12:11:47.260385+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795790642104.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "The Real Reason Emirates Has Ordered More Boeing 777Xs Than Any Other Airline",
+          "url": "https://simpleflying.com/real-reason-emirates-ordered-more-boeing-777xs-any-other-airline/",
+          "feed_url": "https://simpleflying.com/real-reason-emirates-ordered-more-boeing-777xs-any-other-airline/",
+          "published": "2026-11-30T09:00:18+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Jetstar to End Melbourne‑Singapore Dreamliner Service and Exit Singapore by Mid‑2027",
+      "slug": "jetstar-to-end-melbourne-singapore-dreamliner-service-and-exit-singapore-by-mid-20",
+      "url": "originals/jetstar-to-end-melbourne-singapore-dreamliner-service-and-exit-singapore-by-mid-20.html",
+      "summary": "The Australian low‑cost carrier will cease its eight‑hour Melbourne‑Changi flights in July 2027 and withdraw all Singapore operations by May 2027, ending a decade‑long presence at the hub.",
+      "source": "Aviation by Aarav",
+      "published": "2026-11-30T12:11:50.628964+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/jetstar-boeing-787-8-flying-into-melbourne.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Jetstar Airways Axes 8-Hour Nonstop Route From Australia: See Map Now",
+          "url": "https://simpleflying.com/jetstar-axes-8-hour-nonstop-route-from-australia/",
+          "feed_url": "https://simpleflying.com/jetstar-axes-8-hour-nonstop-route-from-australia/",
+          "published": "2026-11-30T07:59:18+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Heathrow’s 2026 fee structure makes passenger numbers the biggest cost for Boeing 777 arrivals",
+      "slug": "heathrow-s-2026-fee-structure-makes-passenger-numbers-the-biggest-cost-for-boeing-",
+      "url": "originals/heathrow-s-2026-fee-structure-makes-passenger-numbers-the-biggest-cost-for-boeing-.html",
+      "summary": "Simple Flying explains how the UK capital’s airport charges go beyond traditional landing fees, with passenger‑related fees dwarfing aircraft movement costs for long‑haul 777s.",
+      "source": "Aviation by Aarav",
+      "published": "2026-11-30T12:11:56.963152+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795909031894.png",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Here's How Much London Heathrow Charges Airlines To Land A Boeing 777",
+          "url": "https://simpleflying.com/heres-how-much-london-heathrow-charges-airlines-to-land-a-boeing-777/",
+          "feed_url": "https://simpleflying.com/heres-how-much-london-heathrow-charges-airlines-to-land-a-boeing-777/",
+          "published": "2026-11-30T06:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Defining the World's Busiest Airbus A320: Frequency Versus Flight Duration",
+      "slug": "defining-the-world-s-busiest-airbus-a320-frequency-versus-flight-duration",
+      "url": "originals/defining-the-world-s-busiest-airbus-a320-frequency-versus-flight-duration.html",
+      "summary": "Aviation data analysis reveals that the title of 'busiest' Airbus A320 depends heavily on whether one prioritizes high-frequency short-haul cycles or extended airborne endurance.",
+      "source": "Aviation by Aarav",
+      "published": "2026-11-30T12:12:09.590180+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795617843867.png",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Who Operates The World's Busiest Airbus A320? It Might Not Be Who You Think",
+          "url": "https://simpleflying.com/who-operates-worlds-busiest-airbus-a320/",
+          "feed_url": "https://simpleflying.com/who-operates-worlds-busiest-airbus-a320/",
+          "published": "2026-11-30T02:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Airbus A321neo’s Cabin Flex pushes certified capacity to 244 seats, but airlines stall at 240",
+      "slug": "airbus-a321neo-s-cabin-flex-pushes-certified-capacity-to-244-seats-but-airlines-st",
+      "url": "originals/airbus-a321neo-s-cabin-flex-pushes-certified-capacity-to-244-seats-but-airlines-st.html",
+      "summary": "Simple Flying reports that Airbus’ Cabin Flex redesign raises the A321neo’s maximum certification to 244 passengers, yet operational layouts top out at 240 due to evacuation rules, cabin ergonomics and airline economics.",
+      "source": "Aviation by Aarav",
+      "published": "2026-11-30T12:12:23.367262+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795731750384-1.jpg",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "The Airbus A321neo Seats Up To 244 Passengers With Cabin Flex, But Will Airlines Ever Fly That Many?",
+          "url": "https://simpleflying.com/airbus-a321neo-seats-244-passengers-cabin-flex-airlines-ever-fly-many/",
+          "feed_url": "https://simpleflying.com/airbus-a321neo-seats-244-passengers-cabin-flex-airlines-ever-fly-many/",
+          "published": "2026-11-30T01:00:18+00:00"
+        }
+      ]
+    },
+    {
+      "title": "The Safety Logic Behind Firm Aircraft Touchdowns",
+      "slug": "the-safety-logic-behind-firm-aircraft-touchdowns",
+      "url": "originals/the-safety-logic-behind-firm-aircraft-touchdowns.html",
+      "summary": "While passengers often equate a smooth landing with pilot skill, aviation experts emphasize that a firm touchdown is frequently a deliberate and necessary safety measure.",
+      "source": "Aviation by Aarav",
+      "published": "2026-11-30T12:12:39.963004+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/03/pilots-land.jpg",
+      "category": "Safety",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Why Pilots Sometimes Land Hard On Purpose",
+          "url": "https://simpleflying.com/why-pilots-sometimes-land-hard-on-purpose/",
+          "feed_url": "https://simpleflying.com/why-pilots-sometimes-land-hard-on-purpose/",
+          "published": "2026-11-30T00:30:18+00:00"
+        }
+      ]
+    },
     {
       "title": "Austrian Airlines’ Final Boeing 767‑300ERs Operate Sole Vienna‑Washington Route",
       "slug": "austrian-airlines-final-boeing-767-300ers-operate-sole-vienna-washington-route",
@@ -1818,186 +1998,6 @@
           "url": "https://aviationweek.com/node/4773331",
           "feed_url": "https://aviationweek.com/node/4773331",
           "published": "2025-07-02T09:51:25+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Business Aviation Sector Experiences Growth Amid Increased Industry Event Activity",
-      "slug": "business-aviation-sector-experiences-growth-amid-increased-industry-event-activity",
-      "url": "originals/business-aviation-sector-experiences-growth-amid-increased-industry-event-activity.html",
-      "summary": "Aviation Week highlights the strategic importance of industry gatherings in driving market trends and executive decision-making.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-21T10:09:22.724564+00:00",
-      "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1400&q=85",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Aviation Week",
-          "title": "BCA Special Edition Newsletter",
-          "url": "https://aviationweek.com/node/4740936",
-          "feed_url": "https://aviationweek.com/node/4740936",
-          "published": "2025-03-07T23:30:14+00:00"
-        }
-      ]
-    },
-    {
-      "title": "U.S. Military Awards Multi‑Billion Dollar Contracts for Engine Support and Atmospheric Systems in Early March 2017",
-      "slug": "u-s-military-awards-multi-billion-dollar-contracts-for-engine-support-and-atmosphe",
-      "url": "originals/u-s-military-awards-multi-billion-dollar-contracts-for-engine-support-and-atmosphe.html",
-      "summary": "Aviation Week reports that the U.S. Army, Air Force and Navy announced three major contracts between March 6‑10, 2017, covering an atmospheric sensing system, KC‑10 engine logistics and naval aircraft support, totaling roughly $1.06 billion.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-21T10:09:26.448492+00:00",
-      "image": "https://images.unsplash.com/photo-1542296332-2e4473faf563?auto=format&fit=crop&w=1400&q=85",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Aviation Week",
-          "title": "Selected U.S. Military Contracts for the Week of March 6 - March 10, 2017",
-          "url": "https://aviationweek.com/selected-us-military-contracts-week-march-6-march-10-2017",
-          "feed_url": "https://aviationweek.com/selected-us-military-contracts-week-march-6-march-10-2017",
-          "published": "2017-03-15T01:41:00+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Evaluating Product Realization Strategies in Aerospace Manufacturing",
-      "slug": "evaluating-product-realization-strategies-in-aerospace-manufacturing",
-      "url": "originals/evaluating-product-realization-strategies-in-aerospace-manufacturing.html",
-      "summary": "A look at the evolving methodologies for integrating manufacturing processes into the early stages of aerospace development.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-21T10:10:10.659580+00:00",
-      "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1400&q=85",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Aviation Week",
-          "title": "Product Realization Pop Quiz",
-          "url": "https://aviationweek.com/aerospace/product-realization-pop-quiz-0",
-          "feed_url": "https://aviationweek.com/aerospace/product-realization-pop-quiz-0",
-          "published": "2016-04-18T17:42:07+00:00"
-        }
-      ]
-    },
-    {
-      "title": "United Airlines Accelerates Retirement of Aging Airbus A320 Fleet",
-      "slug": "united-airlines-accelerates-retirement-of-aging-airbus-a320-fleet",
-      "url": "originals/united-airlines-accelerates-retirement-of-aging-airbus-a320-fleet.html",
-      "summary": "United is phasing out its 26‑year‑old A320‑200s in favor of newer A321neo aircraft, citing rising fuel costs, maintenance burdens and a drive for greater operational efficiency.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-20T10:22:17.117125+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/02/shutterstock_2639483453_cropped.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Why United Airlines Doesn't Want Its Airbus A320s Anymore",
-          "url": "https://simpleflying.com/why-united-airlines-doesnt-want-its-airbus-a320-fleet-anymore/",
-          "feed_url": "https://simpleflying.com/why-united-airlines-doesnt-want-its-airbus-a320-fleet-anymore/",
-          "published": "2026-11-20T10:15:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Operational Evolution: The C-130J's Role in Aeromedical Evacuation",
-      "slug": "operational-evolution-the-c-130j-s-role-in-aeromedical-evacuation",
-      "url": "originals/operational-evolution-the-c-130j-s-role-in-aeromedical-evacuation.html",
-      "summary": "Modern automation and structural modifications have refined the C-130J's capacity for critical medical transport missions.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-20T10:22:25.282524+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/the-c-130j-flies-with-3-crew-until-aeromedical-missions-typically-add-2-flight-nurses-3-medical-technicians.jpg",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "The C-130J Flies With 3 Crew Until Aeromedical Missions Typically Add 2 Flight Nurses & 3 Medical Technicians",
-          "url": "https://simpleflying.com/c-130j-flies-3-crew-aeromedical-missions-typically-add-flight-nurses-3-medical-technicians/",
-          "feed_url": "https://simpleflying.com/c-130j-flies-3-crew-aeromedical-missions-typically-add-flight-nurses-3-medical-technicians/",
-          "published": "2026-11-20T09:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Chicago O’Hare’s Eight‑Runway Network Powers Over 2,000 Daily Movements",
-      "slug": "chicago-o-hare-s-eight-runway-network-powers-over-2-000-daily-movements",
-      "url": "originals/chicago-o-hare-s-eight-runway-network-powers-over-2-000-daily-movements.html",
-      "summary": "Simple Flying reports that ORD’s eight runways, most of them in a six‑parallel east‑west layout, enable more than 2,000 aircraft movements each day, making it the world’s busiest airport by movements, though the data remain uncorroborated by other outlets.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-20T10:22:28.898453+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/chicago-o-hare-s-8-active-runways.png",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "How Chicago O’Hare's 8 Active Runways Handle More Than 2,000 Movements A Day",
-          "url": "https://simpleflying.com/how-chicago-ohare-8-runways-move-2000-movements-day/",
-          "feed_url": "https://simpleflying.com/how-chicago-ohare-8-runways-move-2000-movements-day/",
-          "published": "2026-11-20T06:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "American Airlines A319 Returns to Phoenix After Mayday Declared Over Engine Flames",
-      "slug": "american-airlines-a319-returns-to-phoenix-after-mayday-declared-over-engine-flames",
-      "url": "originals/american-airlines-a319-returns-to-phoenix-after-mayday-declared-over-engine-flames.html",
-      "summary": "An American Airlines Airbus A319 bound for Portland declared a Mayday shortly after take‑off from Phoenix when a trailing SkyWest flight reported seeing engine flames; the aircraft landed safely and was withdrawn for inspection, according to Simple Flying.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-20T10:22:35.007461+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/shutterstock_2546398791-1.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "American Airlines Airbus A319 Pilots Declare Mayday After SkyWest Crew Spot Engine Flames",
-          "url": "https://simpleflying.com/american-airlines-airbus-a319-pilots-declare-emergency-skywest-crew-spot-engine-flames/",
-          "feed_url": "https://simpleflying.com/american-airlines-airbus-a319-pilots-declare-emergency-skywest-crew-spot-engine-flames/",
-          "published": "2026-11-20T03:23:45+00:00"
-        }
-      ]
-    },
-    {
-      "title": "GCAP Emerges as Primary Export Contender in Sixth-Generation Fighter Market",
-      "slug": "gcap-emerges-as-primary-export-contender-in-sixth-generation-fighter-market",
-      "url": "originals/gcap-emerges-as-primary-export-contender-in-sixth-generation-fighter-market.html",
-      "summary": "As European and global defense programs face shifting alliances and industrial constraints, the Global Combat Air Programme (GCAP) positions itself as a viable international alternative.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-20T10:22:47.550504+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/06/image-1280x720-67.avif",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Why The GCAP Is The Only 6th-Generation Fighter Jet The Rest Of The World Can Actually Buy",
-          "url": "https://simpleflying.com/gcap-only-6th-generation-fighter-jet-for-export/",
-          "feed_url": "https://simpleflying.com/gcap-only-6th-generation-fighter-jet-for-export/",
-          "published": "2026-11-20T02:45:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "United Airlines Accelerates Starlink Wi‑Fi Retrofit, Leaves Some Aircraft with Legacy Antennas",
-      "slug": "united-airlines-accelerates-starlink-wi-fi-retrofit-leaves-some-aircraft-with-lega",
-      "url": "originals/united-airlines-accelerates-starlink-wi-fi-retrofit-leaves-some-aircraft-with-lega.html",
-      "summary": "United aims to outfit its entire mainline and regional fleet with SpaceX’s Starlink by end‑2027, but the rapid pace has resulted in a mix of new and old inflight connectivity hardware on several planes.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-20T10:22:54.016394+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/united-airlines-starlink-rollout.png",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Too Fast? United Airlines' Starlink Rollout Is So Rapid, Some Planes Still Have Their Old WiFi Antennas",
-          "url": "https://simpleflying.com/too-fast-united-airlines-starlink-rollout-is-so-rapid-some-planes-still-have-their-old-wifi-antennas/",
-          "feed_url": "https://simpleflying.com/too-fast-united-airlines-starlink-rollout-is-so-rapid-some-planes-still-have-their-old-wifi-antennas/",
-          "published": "2026-11-20T02:00:17+00:00"
         }
       ]
     }
