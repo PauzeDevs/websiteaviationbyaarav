@@ -1,6 +1,466 @@
 {
-  "updated": "2026-12-01T19:51:43.950816+00:00",
+  "updated": "2026-12-03T01:01:38.175129+00:00",
   "articles": [
+    {
+      "title": "American Airlines Unveils Personalized Centennial Luggage Tag for Elite AAdvantage Members",
+      "slug": "american-airlines-unveils-personalized-centennial-luggage-tag-for-elite-aadvantage",
+      "url": "originals/american-airlines-unveils-personalized-centennial-luggage-tag-for-elite-aadvantage.html",
+      "summary": "To mark its 100‑year milestone, the carrier is reintroducing a physical elite accessory, printing members’ names on a limited‑edition tag for qualifying frequent flyers.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-03T00:58:19.433388+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/american-airlines-boeing-777.png",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "American Airlines Cut Physical Elite Tags In 2020 & Is Now Printing Members' Names On A Centennial One",
+          "url": "https://simpleflying.com/american-airlines-cut-physical-elite-tags-2020-now-printing-members-names-centennial-one/",
+          "feed_url": "https://simpleflying.com/american-airlines-cut-physical-elite-tags-2020-now-printing-members-names-centennial-one/",
+          "published": "2026-12-02T23:00:18+00:00"
+        }
+      ]
+    },
+    {
+      "title": "DOT Calls for Inspector General Probe of L3Harris and FAA Over Nationwide ATC Outage",
+      "slug": "dot-calls-for-inspector-general-probe-of-l3harris-and-faa-over-nationwide-atc-outa",
+      "url": "originals/dot-calls-for-inspector-general-probe-of-l3harris-and-faa-over-nationwide-atc-outa.html",
+      "summary": "Secretary Sean Duffy has asked the DOT Office of Inspector General to examine alleged contract breaches and misrepresentations by L3Harris, citing a mis‑configured router that contributed to the 13 November communications failure across 17 en‑route centers.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-03T00:58:22.491563+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/Duffy-480x279.jpg",
+      "category": "Safety",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "DOT requests probe of L3Harris and FAA following ATC system failures",
+          "url": "https://www.flightglobal.com/aerospace/2026/12/dot-seeks-probe-of-l3harris-and-faa-following-atc-system-failures/",
+          "feed_url": "https://www.flightglobal.com/aerospace/2026/12/dot-seeks-probe-of-l3harris-and-faa-following-atc-system-failures/",
+          "published": "2026-12-02T21:35:27+00:00"
+        }
+      ]
+    },
+    {
+      "title": "FAA to Pay Nearly $70 Million to Resolve Longstanding ATC Discrimination Lawsuit",
+      "slug": "faa-to-pay-nearly-70-million-to-resolve-longstanding-atc-discrimination-lawsuit",
+      "url": "originals/faa-to-pay-nearly-70-million-to-resolve-longstanding-atc-discrimination-lawsuit.html",
+      "summary": "The Federal Aviation Administration has reached a reported $68.8 million settlement with a class of prospective air‑traffic controllers alleging race‑based hiring discrimination, a case that began in 2015.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-03T00:58:25.315122+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/051525_airfield_southwest_taxiin.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Nearly $70 Million: FAA Agrees To Settle Longstanding ATC Discrimination Lawsuit",
+          "url": "https://simpleflying.com/faa-agrees-settle-longstanding-atc-discrimination-lawsuit/",
+          "feed_url": "https://simpleflying.com/faa-agrees-settle-longstanding-atc-discrimination-lawsuit/",
+          "published": "2026-12-02T21:16:07+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Frontier Airlines Drops Six International Routes as International Share Stagnates",
+      "slug": "frontier-airlines-drops-six-international-routes-as-international-share-stagnates",
+      "url": "originals/frontier-airlines-drops-six-international-routes-as-international-share-stagnates.html",
+      "summary": "Simple Flying reports that Frontier will cease service to four Caribbean and two Mexican destinations, reducing its international footprint to 6% of total flights by December 2026.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-03T00:58:31.077060+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/frontier-a320neo.png",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Frontier Airlines Cancels All Flights To 6 International Destinations: See Full List Now",
+          "url": "https://simpleflying.com/frontier-airlines-cancels-all-flights-to-6-international-destinations/",
+          "feed_url": "https://simpleflying.com/frontier-airlines-cancels-all-flights-to-6-international-destinations/",
+          "published": "2026-12-02T21:00:18+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Design Divergence: Understanding Door Plugs in the Boeing 737 MAX and Airbus A321neo",
+      "slug": "design-divergence-understanding-door-plugs-in-the-boeing-737-max-and-airbus-a321ne",
+      "url": "originals/design-divergence-understanding-door-plugs-in-the-boeing-737-max-and-airbus-a321ne.html",
+      "summary": "A look at how regulatory evacuation standards and fuselage design influence cabin configurations on modern narrowbody aircraft.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-03T00:58:43.587600+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1795906842102.png",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Why The Boeing 737 MAX Has Actual Door Plugs When The Airbus A321neo Doesn't To Hold More Passengers",
+          "url": "https://simpleflying.com/why-boeing-737-max-actual-door-plugs-airbus-a321neo-doesnt-hold-more-passengers/",
+          "feed_url": "https://simpleflying.com/why-boeing-737-max-actual-door-plugs-airbus-a321neo-doesnt-hold-more-passengers/",
+          "published": "2026-12-02T20:00:18+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Orange County Airport to Reclaim Original Name Ahead of LA 2028 Olympics",
+      "slug": "orange-county-airport-to-reclaim-original-name-ahead-of-la-2028-olympics",
+      "url": "originals/orange-county-airport-to-reclaim-original-name-ahead-of-la-2028-olympics.html",
+      "summary": "County supervisors voted 3‑2 to drop the John Wayne moniker, citing Olympic branding opportunities and a $700 million modernization plan, while facing federal pushback and lingering controversy over the actor’s past remarks.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-03T00:58:55.673492+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2530287297-1.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "John Wayne Airport To Be Renamed Over Racial Comments, LA 2028 Olympics Recognition",
+          "url": "https://simpleflying.com/john-wayne-airport-renamed-racial-comments-la-2028-olympics-recognition/",
+          "feed_url": "https://simpleflying.com/john-wayne-airport-renamed-racial-comments-la-2028-olympics-recognition/",
+          "published": "2026-12-02T19:33:49+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Southwest Airlines Adjusts Winter Network with 34 Route Cancellations",
+      "slug": "southwest-airlines-adjusts-winter-network-with-34-route-cancellations",
+      "url": "originals/southwest-airlines-adjusts-winter-network-with-34-route-cancellations.html",
+      "summary": "The carrier is consolidating operations at key hubs while removing service from Chicago O'Hare and Washington Dulles.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-03T00:59:07.549642+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/09/889-southwest-airlines-boeing-737-max-8-harrisonkim1-_-shutterstock.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Southwest Airlines Cancels 34 Routes This Winter: See Full List Now",
+          "url": "https://simpleflying.com/southwest-airlines-cancels-34-routes-this-winter/",
+          "feed_url": "https://simpleflying.com/southwest-airlines-cancels-34-routes-this-winter/",
+          "published": "2026-12-02T19:01:22+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Pilots Cite Operational Flexibility and Crew Comfort as Top Reasons for Favoring the Boeing 787 Dreamliner",
+      "slug": "pilots-cite-operational-flexibility-and-crew-comfort-as-top-reasons-for-favoring-t",
+      "url": "originals/pilots-cite-operational-flexibility-and-crew-comfort-as-top-reasons-for-favoring-t.html",
+      "summary": "A Simple Flying analysis outlines why airline pilots regard the 787 as a superior long‑haul platform, highlighting its performance envelope, cabin environment, and design features that ease fatigue and turbulence exposure.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-03T00:59:10.095266+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/03/pilots-preference.jpg",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "5 Reasons Why Pilots Prefer The Boeing 787 Dreamliner",
+          "url": "https://simpleflying.com/5-reasons-why-pilots-prefer-the-boeing-787/",
+          "feed_url": "https://simpleflying.com/5-reasons-why-pilots-prefer-the-boeing-787/",
+          "published": "2026-12-02T18:30:19+00:00"
+        }
+      ]
+    },
+    {
+      "title": "US Transportation Secretary Rejects Resumption of Military Helicopter Flights Near Reagan National",
+      "slug": "us-transportation-secretary-rejects-resumption-of-military-helicopter-flights-near",
+      "url": "originals/us-transportation-secretary-rejects-resumption-of-military-helicopter-flights-near.html",
+      "summary": "Secretary Sean Duffy confirms no formal requests have been received to lift restrictions imposed following the 2025 mid-air collision.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-03T00:59:22.320062+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/01/115204_crjpotomaccuscoastguard_123289-480x320.jpg",
+      "category": "Safety",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "No plans to resume military helicopter flights near Reagan National airport, says US transportation secretary",
+          "url": "https://www.flightglobal.com/defence/2026/12/no-plans-to-resume-military-helicopter-flights-near-reagan-national-airport-says-us-transportation-secretary/",
+          "feed_url": "https://www.flightglobal.com/defence/2026/12/no-plans-to-resume-military-helicopter-flights-near-reagan-national-airport-says-us-transportation-secretary/",
+          "published": "2026-12-02T18:23:55+00:00"
+        }
+      ]
+    },
+    {
+      "title": "British Airways 787‑10 Grounded After Gearbox Damage Identified in Boston Emergency",
+      "slug": "british-airways-787-10-grounded-after-gearbox-damage-identified-in-boston-emergenc",
+      "url": "originals/british-airways-787-10-grounded-after-gearbox-damage-identified-in-boston-emergenc.html",
+      "summary": "A Canadian Transportation Safety Board notification revealed oil loss and internal gearbox damage in the No. 2 engine of BA‑239, prompting the carrier to replace the powerplant before returning the aircraft to service.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-03T00:59:28.316163+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/boeing_787_british_airways_at_london_heathrow_airport_-enhanced-1796234789913.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Report: Gearbox Damage Found: British Airways Boeing 787-10 Needs A New Engine After Boston Emergency",
+          "url": "https://simpleflying.com/gearbox-damage-found-british-airways-boeing-787-10-needs-a-new-engine-after-boston-emergency/",
+          "feed_url": "https://simpleflying.com/gearbox-damage-found-british-airways-boeing-787-10-needs-a-new-engine-after-boston-emergency/",
+          "published": "2026-12-02T18:22:44+00:00"
+        }
+      ]
+    },
+    {
+      "title": "The Operational Logic Behind End-Around Taxiways",
+      "slug": "the-operational-logic-behind-end-around-taxiways",
+      "url": "originals/the-operational-logic-behind-end-around-taxiways.html",
+      "summary": "Airports are increasingly prioritizing end-around taxiways to streamline ground movement and mitigate the risks associated with runway crossings.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-03T00:59:40.378476+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1795907784429.png",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "EATs: Why Airports Would Rather Have Planes Taxi Around Runways Rather Than Getting Clearance Through It",
+          "url": "https://simpleflying.com/airports-rather-planes-taxi-round-runways-getting-clearance-through/",
+          "feed_url": "https://simpleflying.com/airports-rather-planes-taxi-round-runways-getting-clearance-through/",
+          "published": "2026-12-02T18:00:18+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Premium Economy Narrows Gap with Business Class on Select Global Carriers, Simple Flying Reports",
+      "slug": "premium-economy-narrows-gap-with-business-class-on-select-global-carriers-simple-f",
+      "url": "originals/premium-economy-narrows-gap-with-business-class-on-select-global-carriers-simple-f.html",
+      "summary": "A Simple Flying analysis finds that airlines such as EVA Air, JAL, Emirates, Air New Zealand and Virgin Atlantic are positioning premium economy as a high‑value alternative to business class, especially on long‑haul routes.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-03T00:59:45.512454+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/08/premium-economy.png",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "The Airlines Where Premium Economy Is The Smarter Buy Than Business Class In 2026",
+          "url": "https://simpleflying.com/the-airlines-where-premium-economy-is-the-smarter-buy-than-business-class-in-2026/",
+          "feed_url": "https://simpleflying.com/the-airlines-where-premium-economy-is-the-smarter-buy-than-business-class-in-2026/",
+          "published": "2026-12-02T17:51:16+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Riyadh Air Unveils Cabin Configurations for Upcoming Airbus A321 Fleet",
+      "slug": "riyadh-air-unveils-cabin-configurations-for-upcoming-airbus-a321-fleet",
+      "url": "originals/riyadh-air-unveils-cabin-configurations-for-upcoming-airbus-a321-fleet.html",
+      "summary": "The Saudi Arabian carrier plans to introduce widebody-style amenities to its narrowbody operations, including lie-flat beds and premium economy seating.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-03T00:59:57.925791+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/image_high-1-2-480x270.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "Riyadh Air unveils new A321 cabin designs",
+          "url": "https://www.flightglobal.com/airlines/2026/12/riyadh-air-unveils-new-a321-cabin-designs/",
+          "feed_url": "https://www.flightglobal.com/airlines/2026/12/riyadh-air-unveils-new-a321-cabin-designs/",
+          "published": "2026-12-02T17:33:52+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Finnish Air Force to Replace Learjet 35s with Two Cessna Citation Ascend Jets",
+      "slug": "finnish-air-force-to-replace-learjet-35s-with-two-cessna-citation-ascend-jets",
+      "url": "originals/finnish-air-force-to-replace-learjet-35s-with-two-cessna-citation-ascend-jets.html",
+      "summary": "The defence ministry approved a €36 million contract for two midsize business jets, slated for delivery from 2028, to boost rapid personnel airlift capability.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-03T01:00:09.674693+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/Cessna-Citation-Ascend-scaled-e1796224837570-480x314.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "Finnish air force to field two Citation Ascend business jets in fleet renewal",
+          "url": "https://www.flightglobal.com/defence/2026/12/finnish-air-force-to-field-two-citation-ascend-business-jets-in-fleet-renewalfinnish-air-force-to-field-two-citation-ascend-business-jets/",
+          "feed_url": "https://www.flightglobal.com/defence/2026/12/finnish-air-force-to-field-two-citation-ascend-business-jets-in-fleet-renewalfinnish-air-force-to-field-two-citation-ascend-business-jets/",
+          "published": "2026-12-02T15:26:57+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Boeing Divests Subsidiaries to Become Archer Aviation's Largest Shareholder",
+      "slug": "boeing-divests-subsidiaries-to-become-archer-aviation-s-largest-shareholder",
+      "url": "originals/boeing-divests-subsidiaries-to-become-archer-aviation-s-largest-shareholder.html",
+      "summary": "The aerospace giant has offloaded Wisk, Insitu, and SkyGrid to Archer in a strategic pivot, securing a 20% stake in the air taxi developer.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-03T01:00:21.677677+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/WiskAero_Hollister_FirstFlightGen6_2025_12_16_25-480x320.jpeg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "Boeing becomes biggest Archer shareholder with sale of Wisk, Insitu and SkyGrid",
+          "url": "https://www.flightglobal.com/aerospace/2026/12/boeing-becomes-biggest-archer-shareholder-with-sale-of-wisk-insitu-and-skygrid/",
+          "feed_url": "https://www.flightglobal.com/aerospace/2026/12/boeing-becomes-biggest-archer-shareholder-with-sale-of-wisk-insitu-and-skygrid/",
+          "published": "2026-12-02T15:12:07+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Bombardier Launches First European Paint Shop at London Biggin Hill",
+      "slug": "bombardier-launches-first-european-paint-shop-at-london-biggin-hill",
+      "url": "originals/bombardier-launches-first-european-paint-shop-at-london-biggin-hill.html",
+      "summary": "The Canadian airframe maker has opened a 4,900 sq m two‑bay paint facility at its Biggin Hill service centre, aiming to provide end‑to‑end support for business jets and reduce reliance on third‑party European painters.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-03T01:00:25.038909+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/ZYYAUoAubYBfjYk5qziX-480x360.webp",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "Bombardier adds paint shop at Biggin Hill",
+          "url": "https://www.flightglobal.com/business-general-aviation/2026/12/bombardier-adds-paint-shop-at-biggin-hill/",
+          "feed_url": "https://www.flightglobal.com/business-general-aviation/2026/12/bombardier-adds-paint-shop-at-biggin-hill/",
+          "published": "2026-12-02T14:51:01+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Kopter Nears AW09 Certification as Development of Capability Kits Continues",
+      "slug": "kopter-nears-aw09-certification-as-development-of-capability-kits-continues",
+      "url": "originals/kopter-nears-aw09-certification-as-development-of-capability-kits-continues.html",
+      "summary": "Leonardo Helicopters subsidiary Kopter has submitted final documentation to EASA, with US and Brazilian validation processes now underway.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-03T01:00:37.215319+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/AW09-c-Kopter_Leonardo-Helicopters-480x320.jpg",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "Envelope expansion and kits keep Kopter busy as AW09 closes on certification",
+          "url": "https://www.flightglobal.com/aerospace/2026/12/envelope-expansion-and-kits-keep-kopter-busy-as-aw09-closes-on-certification/",
+          "feed_url": "https://www.flightglobal.com/aerospace/2026/12/envelope-expansion-and-kits-keep-kopter-busy-as-aw09-closes-on-certification/",
+          "published": "2026-12-02T14:14:03+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Milestone Aviation and Airbus Helicopters Sign First‑of‑Its‑Kind Leasing Support Framework",
+      "slug": "milestone-aviation-and-airbus-helicopters-sign-first-of-its-kind-leasing-support-f",
+      "url": "originals/milestone-aviation-and-airbus-helicopters-sign-first-of-its-kind-leasing-support-f.html",
+      "summary": "A new global agreement unveiled at the European Rotors show aims to standardise power‑by‑the‑hour services across Milestone’s fleet of more than 100 Airbus helicopters, simplifying support for lessors and operators alike.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-03T01:00:49.596319+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/Milestone_Air-Center-H225-c-Air-Center-Helicopters-480x360.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "Milestone and Airbus Helicopters ink leasing support deal",
+          "url": "https://www.flightglobal.com/aerospace/2026/12/milestone-and-airbus-helicopters-ink-leasing-support-deal/",
+          "feed_url": "https://www.flightglobal.com/aerospace/2026/12/milestone-and-airbus-helicopters-ink-leasing-support-deal/",
+          "published": "2026-12-02T12:54:03+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Isar Aerospace Announces Development of Heavy-Lift Launch Vehicle",
+      "slug": "isar-aerospace-announces-development-of-heavy-lift-launch-vehicle",
+      "url": "originals/isar-aerospace-announces-development-of-heavy-lift-launch-vehicle.html",
+      "summary": "German space firm targets five-year timeline for new 50-tonne capacity rocket to address global launch market constraints.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-03T01:01:04.746406+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/Isar-aerospace-480x359.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "Isar Aerospace to develop heavy-lift launch vehicle to fly within five years",
+          "url": "https://www.flightglobal.com/space/2026/12/isar-aerospace-to-develop-heavy-lift-launch-vehicle-to-fly-within-five-years/",
+          "feed_url": "https://www.flightglobal.com/space/2026/12/isar-aerospace-to-develop-heavy-lift-launch-vehicle-to-fly-within-five-years/",
+          "published": "2026-12-02T12:34:38+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Slovakia to acquire three Airbus H215 helicopters for firefighting and civil protection",
+      "slug": "slovakia-to-acquire-three-airbus-h215-helicopters-for-firefighting-and-civil-prote",
+      "url": "originals/slovakia-to-acquire-three-airbus-h215-helicopters-for-firefighting-and-civil-prote.html",
+      "summary": "Bratislava will use EU rescEU funds to add three H215 rotorcraft to its interior ministry fleet, aiming to boost response capacity for wildfires, floods and mass‑evacuation missions.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-03T01:01:08.136696+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/H215-firefighting-scaled-e1796212014179-480x342.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "Slovakia to splash out on firefighting-equipped H215 helicopters",
+          "url": "https://www.flightglobal.com/aerospace/2026/12/slovakia-to-splash-out-on-firefighting-equipped-h215-helicopters/",
+          "feed_url": "https://www.flightglobal.com/aerospace/2026/12/slovakia-to-splash-out-on-firefighting-equipped-h215-helicopters/",
+          "published": "2026-12-02T11:58:01+00:00"
+        }
+      ]
+    },
+    {
+      "title": "EHang Advances VT35 eVTOL Development with Ongoing Flight Testing",
+      "slug": "ehang-advances-vt35-evtol-development-with-ongoing-flight-testing",
+      "url": "originals/ehang-advances-vt35-evtol-development-with-ongoing-flight-testing.html",
+      "summary": "The Chinese manufacturer moves toward a December 2025 public debut for its new two-seat autonomous lift-plus-cruise aircraft.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-03T01:01:19.908760+00:00",
+      "image": "https://images.unsplash.com/photo-1506947411487-a56738267384?auto=format&fit=crop&w=1400&q=85",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Aviation Week",
+          "title": "EHang VT35",
+          "url": "https://aviationweek.com/node/4780076",
+          "feed_url": "https://aviationweek.com/node/4780076",
+          "published": "2025-07-29T08:58:34+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Diamond Aircraft Unveils Lift‑and‑Cruise eVTOL V.MO at Zhuhai Airshow",
+      "slug": "diamond-aircraft-unveils-lift-and-cruise-evtol-v-mo-at-zhuhai-airshow",
+      "url": "originals/diamond-aircraft-unveils-lift-and-cruise-evtol-v-mo-at-zhuhai-airshow.html",
+      "summary": "The V.MO, a five‑seat electric vertical‑take‑off and landing aircraft developed by Diamond Aircraft Industries GmbH, combines distributed propulsion with a twin‑boom layout, but certification timelines remain undefined.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-03T01:01:26.329798+00:00",
+      "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1400&q=85",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Aviation Week",
+          "title": "Diamond V.MO",
+          "url": "https://aviationweek.com/node/4773341",
+          "feed_url": "https://aviationweek.com/node/4773341",
+          "published": "2025-07-02T09:55:06+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Zero Gravity Unveils ZG-T6 Tiltrotor eVTOL Concept",
+      "slug": "zero-gravity-unveils-zg-t6-tiltrotor-evtol-concept",
+      "url": "originals/zero-gravity-unveils-zg-t6-tiltrotor-evtol-concept.html",
+      "summary": "The Chinese manufacturer targets a 2028 entry-to-service for its six-passenger electric vertical takeoff and landing aircraft.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-03T01:01:38.174832+00:00",
+      "image": "https://images.unsplash.com/photo-1506947411487-a56738267384?auto=format&fit=crop&w=1400&q=85",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Aviation Week",
+          "title": "Zero Gravity ZG-T6",
+          "url": "https://aviationweek.com/node/4773331",
+          "feed_url": "https://aviationweek.com/node/4773331",
+          "published": "2025-07-02T09:51:25+00:00"
+        }
+      ]
+    },
     {
       "title": "Allegiant Air Deploys Boeing 737 MAX 8‑200 on 40 Seasonal Routes",
       "slug": "allegiant-air-deploys-boeing-737-max-8-200-on-40-seasonal-routes",
@@ -1538,466 +1998,6 @@
           "url": "https://simpleflying.com/airline-premium-seats-selling-out-faster-than-economy/",
           "feed_url": "https://simpleflying.com/airline-premium-seats-selling-out-faster-than-economy/",
           "published": "2026-11-23T09:59:52+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Endeavor Air’s Career Advancement Program Offers Direct Path to Delta After Two Years as Captain",
-      "slug": "endeavor-air-s-career-advancement-program-offers-direct-path-to-delta-after-two-ye",
-      "url": "originals/endeavor-air-s-career-advancement-program-offers-direct-path-to-delta-after-two-ye.html",
-      "summary": "Simple Flying reports that Endeavor Air pilots can become eligible for a streamlined move to Delta Air Lines after 24 months as captain, without a separate interview, while regional pay rates have risen to over $100 per flight hour.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-23T11:07:33.477551+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/endeavor-air.png",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "How Endeavor Air First Officers Reach Delta Air Lines After 24 Months As Captain With No Extra Interview",
-          "url": "https://simpleflying.com/endeavor-air-first-officers-reach-delta-air-lines-24-months-captain-no-extra-interview/",
-          "feed_url": "https://simpleflying.com/endeavor-air-first-officers-reach-delta-air-lines-24-months-captain-no-extra-interview/",
-          "published": "2026-11-23T06:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Private Jet Charter Costs for New York‑Los Angeles Routes Reveal Wide Price Spectrum",
-      "slug": "private-jet-charter-costs-for-new-york-los-angeles-routes-reveal-wide-price-spectr",
-      "url": "originals/private-jet-charter-costs-for-new-york-los-angeles-routes-reveal-wide-price-spectr.html",
-      "summary": "Simple Flying outlines the post‑pandemic surge in private jet demand and provides a detailed look at pricing, airport options and variables that shape the cost of flying between New York and California.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-23T11:07:36.647191+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2025/12/main-image-16_9-11-2.jpeg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "How Much Does It Cost To Fly A Private Jet From New York To California?",
-          "url": "https://simpleflying.com/how-much-does-it-cost-to-fly-a-private-jet-new-york-to-california-2026/",
-          "feed_url": "https://simpleflying.com/how-much-does-it-cost-to-fly-a-private-jet-new-york-to-california-2026/",
-          "published": "2026-11-23T02:45:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Qantas Accelerates Shift from Boeing 737‑800 to Airbus A321XLR Under Project Winton",
-      "slug": "qantas-accelerates-shift-from-boeing-737-800-to-airbus-a321xlr-under-project-winto",
-      "url": "originals/qantas-accelerates-shift-from-boeing-737-800-to-airbus-a321xlr-under-project-winto.html",
-      "summary": "Simple Flying reports that Qantas is replacing its aging 737‑800 fleet with A321XLRs, expanding orders to 48 aircraft and beginning retirements in late 2026 as part of a broader narrow‑body renewal strategy.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-23T11:07:48.587354+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795113640897.png",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Is Qantas Really Replacing Its Boeing 737-800s With Airbus A321XLRs Built For Longer Routes?",
-          "url": "https://simpleflying.com/qantas-replacing-boeing-737-800s-airbus-a321xlrs-longer-routes/",
-          "feed_url": "https://simpleflying.com/qantas-replacing-boeing-737-800s-airbus-a321xlrs-longer-routes/",
-          "published": "2026-11-23T01:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "British Airways Faces Fleet Transition as Boeing 777-200ER Retirement Looms",
-      "slug": "british-airways-faces-fleet-transition-as-boeing-777-200er-retirement-looms",
-      "url": "originals/british-airways-faces-fleet-transition-as-boeing-777-200er-retirement-looms.html",
-      "summary": "While the airline prepares to phase out its aging 777-200ER fleet, a clear replacement strategy for London Heathrow remains unconfirmed.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-23T11:08:00.847590+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/shutterstock_2577719323-1.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "The Aircraft Set To Replace British Airways’ Boeing 777-200ERs At London Heathrow",
-          "url": "https://simpleflying.com/aircraft-set-replace-british-airways-boeing-777-200ers-london-heathrow/",
-          "feed_url": "https://simpleflying.com/aircraft-set-replace-british-airways-boeing-777-200ers-london-heathrow/",
-          "published": "2026-11-23T00:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Air Canada 737 MAX 8 receives TCAS climb advisory after unresponsive Cessna near Palm Springs",
-      "slug": "air-canada-737-max-8-receives-tcas-climb-advisory-after-unresponsive-cessna-near-p",
-      "url": "originals/air-canada-737-max-8-receives-tcas-climb-advisory-after-unresponsive-cessna-near-p.html",
-      "summary": "A routine climb out of Palm Springs International Airport triggered a traffic‑collision‑avoidance warning when a small Cessna failed to respond, prompting the 737 MAX 8 to climb an extra 600 feet before continuing to Vancouver.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-23T11:08:03.971634+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/shutterstock_2122667177_cropped.jpg",
-      "category": "Safety",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Unresponsive Cessna Prompts Air Canada Boeing 737 MAX 8 TCAS Alert Over Palm Springs",
-          "url": "https://simpleflying.com/unresponsive-cessna-prompt-air-canada-boeing-737-max-8-tcas-alert-palm-springs/",
-          "feed_url": "https://simpleflying.com/unresponsive-cessna-prompt-air-canada-boeing-737-max-8-tcas-alert-palm-springs/",
-          "published": "2026-11-22T23:47:08+00:00"
-        }
-      ]
-    },
-    {
-      "title": "The Evolution of Cabin Density: Analyzing 10-Abreast Seating in Modern Widebodies",
-      "slug": "the-evolution-of-cabin-density-analyzing-10-abreast-seating-in-modern-widebodies",
-      "url": "originals/the-evolution-of-cabin-density-analyzing-10-abreast-seating-in-modern-widebodies.html",
-      "summary": "As airlines seek to maximize capacity, the transition to 10-abreast configurations in aircraft originally designed for nine-abreast layouts has sparked debate over passenger comfort and cabin dimensions.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-23T11:08:32.909460+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795178148066-1.jpg",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "How Much Narrower Economy Seats Get When Airlines Fly 10-Abreast Cabins",
-          "url": "https://simpleflying.com/how-much-narrower-economy-seats-airlines-fly-10-abreast-cabins/",
-          "feed_url": "https://simpleflying.com/how-much-narrower-economy-seats-airlines-fly-10-abreast-cabins/",
-          "published": "2026-11-22T23:01:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "San Francisco International Airport Braces for Potential Flooding as King Tides Approach Thanksgiving Travel Surge",
-      "slug": "san-francisco-international-airport-braces-for-potential-flooding-as-king-tides-ap",
-      "url": "originals/san-francisco-international-airport-braces-for-potential-flooding-as-king-tides-ap.html",
-      "summary": "National Weather Service forecasts near‑10‑foot water levels in San Francisco Bay; airport officials warn vulnerable seawall sections could be overtopped, threatening runway and taxiway operations during the holiday rush.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-23T11:08:36.309486+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/shutterstock_2375245409_cropped.jpg",
-      "category": "Safety",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "SFO’s Airfield Will Flood Amid Thanksgiving Rush With 9-Foot Tides Predicted, Officials Say",
-          "url": "https://simpleflying.com/sfo-airfield-flood-thanksgiving-rush-9-foot-tides-predicted-officials/",
-          "feed_url": "https://simpleflying.com/sfo-airfield-flood-thanksgiving-rush-9-foot-tides-predicted-officials/",
-          "published": "2026-11-22T22:47:51+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Simple Flying Ranks the Largest U.S. Air Force Bases by Land Area",
-      "slug": "simple-flying-ranks-the-largest-u-s-air-force-bases-by-land-area",
-      "url": "originals/simple-flying-ranks-the-largest-u-s-air-force-bases-by-land-area.html",
-      "summary": "An overview of the two largest bases detailed in Simple Flying’s recent list, highlighting Fairchild and Kirtland’s acreage, mission sets and strategic importance.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-23T11:08:42.664930+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2025/11/us-airforce.jpg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "The 7 Largest US Air Force Bases By Land Area",
-          "url": "https://simpleflying.com/largest-us-air-force-bases-list/",
-          "feed_url": "https://simpleflying.com/largest-us-air-force-bases-list/",
-          "published": "2026-11-22T22:31:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Air Canada Reports Record Revenue Amidst Strategic Shift to Basic Premium Fares",
-      "slug": "air-canada-reports-record-revenue-amidst-strategic-shift-to-basic-premium-fares",
-      "url": "originals/air-canada-reports-record-revenue-amidst-strategic-shift-to-basic-premium-fares.html",
-      "summary": "While the airline achieved a record $6.984 billion in quarterly revenue, rising fuel costs and the introduction of restrictive business class fares highlight a complex financial landscape.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-23T11:09:05.362923+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/air-canada-posted-a-record-6-984-billion-quarter.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Air Canada Posted A Record $6.984 Billion Quarter While Its Basic Business Class Strips Out Flexibility & eUpgrades",
-          "url": "https://simpleflying.com/air-canada-posted-record-quarter-basic-business-class-strips-flexibility-eupgrades/",
-          "feed_url": "https://simpleflying.com/air-canada-posted-record-quarter-basic-business-class-strips-flexibility-eupgrades/",
-          "published": "2026-11-22T22:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "De Havilland Comet: From Pioneering Jetliner to Cautionary Tale",
-      "slug": "de-havilland-comet-from-pioneering-jetliner-to-cautionary-tale",
-      "url": "originals/de-havilland-comet-from-pioneering-jetliner-to-cautionary-tale.html",
-      "summary": "A review of the Comet’s groundbreaking design, the fatal accidents that exposed metal‑fatigue flaws, and the lasting lessons for modern aviation, based on Simple Flying’s account.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-22T10:09:54.215852+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795112550623.png",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "The Rise & Fall Of The World’s First Commercial Jetliner",
-          "url": "https://simpleflying.com/rise-fall-first-commercial-jetliner/",
-          "feed_url": "https://simpleflying.com/rise-fall-first-commercial-jetliner/",
-          "published": "2026-11-22T08:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Alaska Airlines Crew Distressed After ICE Arrests on Seattle Jet Bridge",
-      "slug": "alaska-airlines-crew-distressed-after-ice-arrests-on-seattle-jet-bridge",
-      "url": "originals/alaska-airlines-crew-distressed-after-ice-arrests-on-seattle-jet-bridge.html",
-      "summary": "Simple Flying reports that a pilot walked off and two flight attendants asked for replacement during boarding of Alaska flight AS1306 after ICE detained two passengers, causing a three‑hour delay.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-22T10:09:57.044223+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/alaska-airlines-boeing-737-max-8-in-seattle.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Alaska Airlines Crew Reportedly Too Shaken To Fly After ICE Arrests On Seattle Jet Bridge",
-          "url": "https://simpleflying.com/alaska-airlines-crew-shaken-ice-arrests-seattle-jet-bridge/",
-          "feed_url": "https://simpleflying.com/alaska-airlines-crew-shaken-ice-arrests-seattle-jet-bridge/",
-          "published": "2026-11-22T05:54:38+00:00"
-        }
-      ]
-    },
-    {
-      "title": "United and American Airlines Clash Over Gate Allocation at Chicago O’Hare",
-      "slug": "united-and-american-airlines-clash-over-gate-allocation-at-chicago-o-hare",
-      "url": "originals/united-and-american-airlines-clash-over-gate-allocation-at-chicago-o-hare.html",
-      "summary": "A rivalry over gate assignments, schedule expansions and federal limits has turned O’Hare into a contested arena for the two legacy carriers, according to Simple Flying.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-22T10:09:59.814526+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/02/vs.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Why United & American Airlines Are Fighting Over The Future Of Chicago O’Hare",
-          "url": "https://simpleflying.com/united-airlines-american-airlines/chicago-o-hare/",
-          "feed_url": "https://simpleflying.com/united-airlines-american-airlines/chicago-o-hare/",
-          "published": "2026-11-22T05:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Airlines Embrace Heavier A321XLR on Sub‑Hour Flights, Citing Fleet Commonality and Range Flexibility",
-      "slug": "airlines-embrace-heavier-a321xlr-on-sub-hour-flights-citing-fleet-commonality-and-",
-      "url": "originals/airlines-embrace-heavier-a321xlr-on-sub-hour-flights-citing-fleet-commonality-and-.html",
-      "summary": "Simple Flying reports that carriers are operating the Airbus A321XLR at its 101.5‑tonne maximum take‑off weight on routes shorter than an hour, accepting the weight penalty for operational benefits despite limited independent verification.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-22T10:10:06.042209+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/101-5-tonne-maximum-takeoff.png",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Why Airlines Accept The Airbus A321XLR's Heavier 101.5-Tonne Maximum Takeoff Weight On Flights Shorter Than An Hour",
-          "url": "https://simpleflying.com/airlines-accept-airbus-a321xlr-heavier-101-tonne-maximum-takeoff-weight-flights-shorter-hour/",
-          "feed_url": "https://simpleflying.com/airlines-accept-airbus-a321xlr-heavier-101-tonne-maximum-takeoff-weight-flights-shorter-hour/",
-          "published": "2026-11-22T02:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Analyzing the Economic Realities of the Airbus A330neo and Boeing 787-9",
-      "slug": "analyzing-the-economic-realities-of-the-airbus-a330neo-and-boeing-787-9",
-      "url": "originals/analyzing-the-economic-realities-of-the-airbus-a330neo-and-boeing-787-9.html",
-      "summary": "Evaluating the competitive landscape between two widebody giants requires looking beyond inflated list prices to understand true market value.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-22T10:10:19.215074+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795178269710.jpg",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "The True Cost Airbus Charges For An A330neo Compared With Boeing's 787-9 Dreamliner",
-          "url": "https://simpleflying.com/true-cost-airbus-charges-a330neo-compared-boeing-787-9-dreamliner/",
-          "feed_url": "https://simpleflying.com/true-cost-airbus-charges-a330neo-compared-boeing-787-9-dreamliner/",
-          "published": "2026-11-22T01:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Delta Keeps ETOPS Certification on Select 737‑900ERs Despite Domestic‑Only Use",
-      "slug": "delta-keeps-etops-certification-on-select-737-900ers-despite-domestic-only-use",
-      "url": "originals/delta-keeps-etops-certification-on-select-737-900ers-despite-domestic-only-use.html",
-      "summary": "Simple Flying reports that Delta Air Lines maintains ETOPS‑180 approval on a portion of its 737‑900ER fleet, a move unusual for aircraft that do not operate transoceanic routes.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-22T10:10:31.244226+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/why-delta-air-lines-quietly-added-etops-certification-to-its-boeing-737-900ers.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Why Delta Air Lines Quietly Added ETOPS Certification To Its Boeing 737-900ERs Even Though They Don't Fly Transatlantic & Pacific Legs",
-          "url": "https://simpleflying.com/why-delta-air-lines-quietly-added-etops-boeing-737-900ers-dont-fly-transatlantic-pacific-legs/",
-          "feed_url": "https://simpleflying.com/why-delta-air-lines-quietly-added-etops-boeing-737-900ers-dont-fly-transatlantic-pacific-legs/",
-          "published": "2026-11-21T23:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Delta Flight Delays Taxiway Departure After Cabin Cat Escapes Kennel at Boston Logan",
-      "slug": "delta-flight-delays-taxiway-departure-after-cabin-cat-escapes-kennel-at-boston-log",
-      "url": "originals/delta-flight-delays-taxiway-departure-after-cabin-cat-escapes-kennel-at-boston-log.html",
-      "summary": "A Delta Air Lines flight bound for Tampa halted on a Boston taxiway for roughly 15 minutes when a cat got loose in the cabin, prompting a brief ATC hold and a light‑hearted exchange with controllers.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-22T10:10:43.738775+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/delta_n868dn_boeing_737-900_atlanta_-_april_2018_49054896001-golden-1795312984926-1.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Delta Air Lines Flight Halts Taxi In Boston After Cat Escapes Kennel, Runs Loose In Cabin",
-          "url": "https://simpleflying.com/delta-air-lines-flight-halts-taxi-boston-cat-escapes-kennel-runs-loose-cabin/",
-          "feed_url": "https://simpleflying.com/delta-air-lines-flight-halts-taxi-boston-cat-escapes-kennel-runs-loose-cabin/",
-          "published": "2026-11-21T21:40:38+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Boeing Faces Continued Production Hurdles and Potential Workforce Reductions",
-      "slug": "boeing-faces-continued-production-hurdles-and-potential-workforce-reductions",
-      "url": "originals/boeing-faces-continued-production-hurdles-and-potential-workforce-reductions.html",
-      "summary": "As the manufacturer struggles to stabilize 737 MAX output, uncertainty remains regarding the scope of future layoffs.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-22T10:10:56.677084+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/row-of-boeing-737-max-airliners-parked-outside-the-renton-factory.jpg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Boeing Weighs More Layoffs As 737 MAX Output Boost Slows",
-          "url": "https://simpleflying.com/boeing-wieighs-more-layoffs-737-max-output-slows/",
-          "feed_url": "https://simpleflying.com/boeing-wieighs-more-layoffs-737-max-output-slows/",
-          "published": "2026-11-21T21:14:01+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Why Commercial Jets Prefer the 35,000‑Foot Band for Cruise",
-      "slug": "why-commercial-jets-prefer-the-35-000-foot-band-for-cruise",
-      "url": "originals/why-commercial-jets-prefer-the-35-000-foot-band-for-cruise.html",
-      "summary": "Simple Flying explains that a blend of aerodynamics, engine efficiency, weather avoidance and operational constraints makes the mid‑upper stratosphere the sweet spot for most airliners, though the analysis rests on a single, uncorroborated source.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-22T10:11:08.617181+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795114698425.jpg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Why Airliners Cruise Around 35,000 Feet Instead Of Flying Lower Or Higher",
-          "url": "https://simpleflying.com/why-airliners-cruise-35000-feet/",
-          "feed_url": "https://simpleflying.com/why-airliners-cruise-35000-feet/",
-          "published": "2026-11-21T21:01:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Boeing 777X Program Faces Multi-Year Delays as Airlines Prepare for Fleet Transitions",
-      "slug": "boeing-777x-program-faces-multi-year-delays-as-airlines-prepare-for-fleet-transiti",
-      "url": "originals/boeing-777x-program-faces-multi-year-delays-as-airlines-prepare-for-fleet-transiti.html",
-      "summary": "With over 600 orders on the books, the Boeing 777-9 remains a critical component of long-haul fleet strategies despite significant certification setbacks.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-22T10:11:22.943610+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795178248341.jpg",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "The Airlines Set To Replace Their Boeing 777s With New 777-9s Throughout The 2030s",
-          "url": "https://simpleflying.com/airlines-replace-boeing-777s-new-7779s-throughout-2030s/",
-          "feed_url": "https://simpleflying.com/airlines-replace-boeing-777s-new-7779s-throughout-2030s/",
-          "published": "2026-11-21T20:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "AutoFlight Europe unveils the V5000 Matrix hybrid‑electric eVTOL",
-      "slug": "autoflight-europe-unveils-the-v5000-matrix-hybrid-electric-evtol",
-      "url": "originals/autoflight-europe-unveils-the-v5000-matrix-hybrid-electric-evtol.html",
-      "summary": "The 10‑seat V5000 Matrix, a lift‑plus‑cruise design with a lavatory and regional focus, has begun flight testing and is targeting CAAC certification, according to Aviation Week.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-22T10:11:26.414273+00:00",
-      "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1400&q=85",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Aviation Week",
-          "title": "Autoflight V5000 Matrix",
-          "url": "https://aviationweek.com/node/4994461",
-          "feed_url": "https://aviationweek.com/node/4994461",
-          "published": "2026-03-31T07:48:56+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Turkey Finalizes $11 Billion Eurofighter Typhoon Acquisition",
-      "slug": "turkey-finalizes-11-billion-eurofighter-typhoon-acquisition",
-      "url": "originals/turkey-finalizes-11-billion-eurofighter-typhoon-acquisition.html",
-      "summary": "Ankara secures deal for 20 new-build combat aircraft with potential for further expansion through second-hand acquisitions.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-22T10:11:39.220399+00:00",
-      "image": "https://aviationweek.com/sites/default/files/2025-10/typhoon_1600px.jpg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Aviation Week",
-          "title": "Turkey Signs $11 Billion Eurofighter Deal",
-          "url": "https://aviationweek.com/defense/aircraft-propulsion/turkey-signs-11-billion-eurofighter-deal",
-          "feed_url": "https://aviationweek.com/defense/aircraft-propulsion/turkey-signs-11-billion-eurofighter-deal",
-          "published": "2025-10-27T18:19:46+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Northrop Grumman’s Project Lotus Unveiled as Potential CCA Prototype",
-      "slug": "northrop-grumman-s-project-lotus-unveiled-as-potential-cca-prototype",
-      "url": "originals/northrop-grumman-s-project-lotus-unveiled-as-potential-cca-prototype.html",
-      "summary": "A previously hidden uncrewed aircraft system spotted at Scaled Composites may be Northrop’s entry for the Air Force’s Collaborative Combat Aircraft Increment 2 program, according to Aviation Week.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-22T10:11:45.111754+00:00",
-      "image": "https://aviationweek.com/sites/default/files/2025-10/screenshot_2025-10-27_scaled_composites_from_gmaps.png",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Aviation Week",
-          "title": "Project Lotus, Northrop Grumman’s Secret Autonomous Aircraft Revealed",
-          "url": "https://aviationweek.com/defense/aircraft-propulsion/project-lotus-northrop-grummans-secret-autonomous-aircraft-revealed",
-          "feed_url": "https://aviationweek.com/defense/aircraft-propulsion/project-lotus-northrop-grummans-secret-autonomous-aircraft-revealed",
-          "published": "2025-10-27T18:05:46+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Second B-21 Raider Test Aircraft Completes Maiden Flight",
-      "slug": "second-b-21-raider-test-aircraft-completes-maiden-flight",
-      "url": "originals/second-b-21-raider-test-aircraft-completes-maiden-flight.html",
-      "summary": "The U.S. Air Force and Northrop Grumman have reached a significant program milestone as a second B-21 flight-test airframe takes to the skies in California.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-22T10:11:57.675647+00:00",
-      "image": "https://aviationweek.com/sites/default/files/2025-09/b21awin_usairforce.jpg",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Aviation Week",
-          "title": "Second B-21 Enters Flight Test In Palmdale",
-          "url": "https://aviationweek.com/defense/aircraft-propulsion/second-b-21-enters-flight-test-palmdale",
-          "feed_url": "https://aviationweek.com/defense/aircraft-propulsion/second-b-21-enters-flight-test-palmdale",
-          "published": "2025-09-11T18:36:44+00:00"
         }
       ]
     }
