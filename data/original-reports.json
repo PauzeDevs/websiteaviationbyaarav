@@ -1,6 +1,366 @@
 {
-  "updated": "2026-12-06T10:47:39.713967+00:00",
+  "updated": "2026-12-07T12:07:12.294947+00:00",
   "articles": [
+    {
+      "title": "NATO adopts streamlined framework to procure Quantum Systems’ Twister VTOL ISR drone",
+      "slug": "nato-adopts-streamlined-framework-to-procure-quantum-systems-twister-vtol-isr-dron",
+      "url": "originals/nato-adopts-streamlined-framework-to-procure-quantum-systems-twister-vtol-isr-dron.html",
+      "summary": "A multi‑year agreement signed through the NATO Support and Procurement Agency will let member states acquire the 3.8 kg electric Twister UAS, offering 90‑minute endurance and a 15 km communications radius for short‑range intelligence, surveillance and reconnaissance missions.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-07T11:59:42.832397+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/Twister-480x290.jpeg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "NATO streamlines procurement path for Quantum Systems’ Twister UAS",
+          "url": "https://www.flightglobal.com/defence/2026/12/nato-streamlines-procurement-path-for-quantum-systems-twister-uas/",
+          "feed_url": "https://www.flightglobal.com/defence/2026/12/nato-streamlines-procurement-path-for-quantum-systems-twister-uas/",
+          "published": "2026-12-07T10:56:42+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Honeywell Aerospace Acquires Reaction Engines’ Intellectual Property",
+      "slug": "honeywell-aerospace-acquires-reaction-engines-intellectual-property",
+      "url": "originals/honeywell-aerospace-acquires-reaction-engines-intellectual-property.html",
+      "summary": "Honeywell Aerospace confirmed it bought the heat‑exchanger and thermal‑management technology of the UK‑based Reaction Engines after the latter entered administration, raising just under £6 million in a PwC‑led sale.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-07T11:59:46.009013+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/06/Hypersonic-transport-c-Reaction-Engines-480x248.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "Honeywell Aerospace snaps up Reaction Engines’ assets",
+          "url": "https://www.flightglobal.com/aerospace/2026/12/honeywell-aerospace-snaps-up-reaction-engines-assets/",
+          "feed_url": "https://www.flightglobal.com/aerospace/2026/12/honeywell-aerospace-snaps-up-reaction-engines-assets/",
+          "published": "2026-12-07T10:36:34+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Boeing 787-9 Dreamliner Operating Costs Projected for 2026",
+      "slug": "boeing-787-9-dreamliner-operating-costs-projected-for-2026",
+      "url": "originals/boeing-787-9-dreamliner-operating-costs-projected-for-2026.html",
+      "summary": "Simple Flying estimates the 787‑9’s variable operating expense at $13,000‑$14,000 per hour, with total costs—including fixed and ownership elements—rising to $15,500‑$22,000 per flight hour, depending on utilization and fuel prices.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-07T11:59:48.935320+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/08/dreamliner-cost-feature-image-shutterstock-simple-flying-20260810-175147.jpg",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "How Much Does A Boeing 787-9 Dreamliner Cost To Operate For One Hour In 2026?",
+          "url": "https://simpleflying.com/how-much-does-boeing-787-cost-operate-2026/",
+          "feed_url": "https://simpleflying.com/how-much-does-boeing-787-cost-operate-2026/",
+          "published": "2026-12-07T10:15:18+00:00"
+        }
+      ]
+    },
+    {
+      "title": "SpiceJet’s Auditor Raises Doubt Over Viability of Turnaround Plan Amid Heavy Losses",
+      "slug": "spicejet-s-auditor-raises-doubt-over-viability-of-turnaround-plan-amid-heavy-losse",
+      "url": "originals/spicejet-s-auditor-raises-doubt-over-viability-of-turnaround-plan-amid-heavy-losse.html",
+      "summary": "FlightGlobal reports that SpiceJet posted a Rs18.4 billion loss for FY 2025‑26 and that its auditor could not verify the feasibility of the airline’s proposed Rs55 billion capital raise, casting uncertainty on the carrier’s going‑concern status.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-07T11:59:55.141676+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/SpiceJet_VT-SLG-c-Md-Shaifuzzaman-Ayon-SA4-480x343.jpeg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "SpiceJet auditor sceptical over turnaround plan as carrier posts heavy loss",
+          "url": "https://www.flightglobal.com/airlines/2026/12/spicejet-auditor-sceptical-over-turnaround-plan-as-carrier-posts-heavy-loss/",
+          "feed_url": "https://www.flightglobal.com/airlines/2026/12/spicejet-auditor-sceptical-over-turnaround-plan-as-carrier-posts-heavy-loss/",
+          "published": "2026-12-07T09:39:08+00:00"
+        }
+      ]
+    },
+    {
+      "title": "British Airways Airbus A320 Fleet Experiences Dual Emergency Diversions",
+      "slug": "british-airways-airbus-a320-fleet-experiences-dual-emergency-diversions",
+      "url": "originals/british-airways-airbus-a320-fleet-experiences-dual-emergency-diversions.html",
+      "summary": "Two separate Airbus A320 aircraft operated by British Airways were forced to divert on Sunday following in-flight emergencies.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-07T12:00:07.311595+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/101-british-airways-airbus-a320-airlinephoto-_-shutterstock.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Two British Airways A320s Declare Emergencies Within Hours As One Loses Cabin Pressure",
+          "url": "https://simpleflying.com/british-airways-two-a320s-emergency-within-hours-cabin-pressure/",
+          "feed_url": "https://simpleflying.com/british-airways-two-a320s-emergency-within-hours-cabin-pressure/",
+          "published": "2026-12-07T09:35:39+00:00"
+        }
+      ]
+    },
+    {
+      "title": "American Airlines crew intervenes to aid passenger’s tight JFK‑Rio connection amid family emergency",
+      "slug": "american-airlines-crew-intervenes-to-aid-passenger-s-tight-jfk-rio-connection-amid",
+      "url": "originals/american-airlines-crew-intervenes-to-aid-passenger-s-tight-jfk-rio-connection-amid.html",
+      "summary": "Pilots of Flight AA4 from Los Angeles to New York contacted ground operations to try to hold a connecting flight to Rio de Janeiro for a distraught traveler heading to see his dying mother, according to Simple Flying.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-07T12:00:20.988549+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/american-airlines-boeing-787-8-taxiing.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "American Airlines Pilots Step In To Help Son Make 6-Minute JFK Connection To See Dying Mother",
+          "url": "https://simpleflying.com/american-airlines-pilots-son-6-minute-jfk-connection-dying-mother/",
+          "feed_url": "https://simpleflying.com/american-airlines-pilots-son-6-minute-jfk-connection-dying-mother/",
+          "published": "2026-12-07T09:33:36+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Divergent Strategies: Comparing the Business Models of Allegiant Air and Frontier Airlines",
+      "slug": "divergent-strategies-comparing-the-business-models-of-allegiant-air-and-frontier-a",
+      "url": "originals/divergent-strategies-comparing-the-business-models-of-allegiant-air-and-frontier-a.html",
+      "summary": "While both carriers operate as ultra-low-cost airlines, their approaches to network design and market competition reveal distinct operational philosophies.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-07T12:02:42.822380+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1795909631351.png",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "The Striking Differences Between Flying On Allegiant Air & Frontier Airlines",
+          "url": "https://simpleflying.com/striking-differences-flying-allegiant-air-frontier-airlines/",
+          "feed_url": "https://simpleflying.com/striking-differences-flying-allegiant-air-frontier-airlines/",
+          "published": "2026-12-07T09:00:18+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Comac Announces Multiple Domestic Orders for C919 and C909 at Airshow China",
+      "slug": "comac-announces-multiple-domestic-orders-for-c919-and-c909-at-airshow-china",
+      "url": "originals/comac-announces-multiple-domestic-orders-for-c919-and-c909-at-airshow-china.html",
+      "summary": "FlightGlobal reports that Air China, Sichuan Airlines, Xizang Airlines, Donghai Group, China Express Airlines and two Chinese lessors placed new orders for Comac’s C919 high‑altitude variant and C909 regional jet during the opening of Airshow China in Zhuhai.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-07T12:02:46.191017+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/Comac-Air-China-signing-480x270.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "Comac kicks off Airshow China with domestic C919 commitments",
+          "url": "https://www.flightglobal.com/airframers/2026/12/comac-kicks-off-airshow-china-with-domestic-c919-commitments/",
+          "feed_url": "https://www.flightglobal.com/airframers/2026/12/comac-kicks-off-airshow-china-with-domestic-c919-commitments/",
+          "published": "2026-12-07T07:35:58+00:00"
+        }
+      ]
+    },
+    {
+      "title": "China showcases advanced rotorcraft at Airshow China, including uncrewed UX2 and tiltrotor prototypes",
+      "slug": "china-showcases-advanced-rotorcraft-at-airshow-china-including-uncrewed-ux2-and-ti",
+      "url": "originals/china-showcases-advanced-rotorcraft-at-airshow-china-including-uncrewed-ux2-and-ti.html",
+      "summary": "At the 2026 Airshow China in Zhuhai, AVIC and United Aircraft displayed a range of new rotorcraft, from the high‑speed uncrewed UX2 to tiltrotor testbeds and upgraded Z‑20 variants, highlighting China’s push toward faster, more versatile vertical‑flight platforms.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-07T12:02:50.517798+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/UX2-zhuhai-480x288.jpeg",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "Chinese rotorcraft advances on display in Zhuhai",
+          "url": "https://www.flightglobal.com/defence/2026/12/chinese-rotorcraft-advances-on-display-in-zhuhai/",
+          "feed_url": "https://www.flightglobal.com/defence/2026/12/chinese-rotorcraft-advances-on-display-in-zhuhai/",
+          "published": "2026-12-07T07:30:01+00:00"
+        }
+      ]
+    },
+    {
+      "title": "AirAsia Group Announces Tiered Carbon Surcharge for International Flights Starting Jan 15 2027",
+      "slug": "airasia-group-announces-tiered-carbon-surcharge-for-international-flights-starting",
+      "url": "originals/airasia-group-announces-tiered-carbon-surcharge-for-international-flights-starting.html",
+      "summary": "Five carriers within the AirAsia Group will levy a MYR 2‑15 fee per passenger on all international services from mid‑January 2027, with proceeds earmarked for carbon credits, SAF and regional R&D, according to FlightGlobal.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-07T12:02:54.007365+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/09/AirAsia-tails-480x320.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "AirAsia to impose carbon ‘surcharge’ from January 2027",
+          "url": "https://www.flightglobal.com/airlines/2026/12/airasia-to-impose-carbon-surcharge-from-january-2027/",
+          "feed_url": "https://www.flightglobal.com/airlines/2026/12/airasia-to-impose-carbon-surcharge-from-january-2027/",
+          "published": "2026-12-07T06:11:08+00:00"
+        }
+      ]
+    },
+    {
+      "title": "American Airlines' Strategic Pivot: A Decade of Airbus Integration",
+      "slug": "american-airlines-strategic-pivot-a-decade-of-airbus-integration",
+      "url": "originals/american-airlines-strategic-pivot-a-decade-of-airbus-integration.html",
+      "summary": "After years of Boeing-centric fleet management, American Airlines has transformed into the world's largest operator of the Airbus A320 family.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-07T12:03:13.801529+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795809725393.png",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Why American Airlines Returned To Airbus After 14 Years Of Boeing Loyalty",
+          "url": "https://simpleflying.com/american-airlines-broke-14-years-loyalty-worlds-largest-airbus-operator/",
+          "feed_url": "https://simpleflying.com/american-airlines-broke-14-years-loyalty-worlds-largest-airbus-operator/",
+          "published": "2026-12-07T06:00:18+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Kratos and Taiwan’s NCSIST complete maiden flight of Mighty Hornet 4 attack drone",
+      "slug": "kratos-and-taiwan-s-ncsist-complete-maiden-flight-of-mighty-hornet-4-attack-drone",
+      "url": "originals/kratos-and-taiwan-s-ncsist-complete-maiden-flight-of-mighty-hornet-4-attack-drone.html",
+      "summary": "FlightGlobal reports that the joint test of the MQM‑178‑based Mighty Hornet 4 at Taiwan’s Jiupeng range was deemed flawless, highlighting a potential low‑cost option for coastal defence amid rising cross‑strait tensions.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-07T12:03:16.868386+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/unnamed-1-480x243.jpg",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "Kratos, NCSIST test new Mighty Hornet 4 attack drone in Taiwan",
+          "url": "https://www.flightglobal.com/defence/2026/12/kratos-ncsist-test-new-mighty-hornet-4-attack-drone-in-taiwan/",
+          "feed_url": "https://www.flightglobal.com/defence/2026/12/kratos-ncsist-test-new-mighty-hornet-4-attack-drone-in-taiwan/",
+          "published": "2026-12-07T04:13:13+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Pan Am’s 1970 New York‑London 747 Ticket Price Compared to Today’s Fares",
+      "slug": "pan-am-s-1970-new-york-london-747-ticket-price-compared-to-today-s-fares",
+      "url": "originals/pan-am-s-1970-new-york-london-747-ticket-price-compared-to-today-s-fares.html",
+      "summary": "A look at how the cost of a round‑trip economy seat on the inaugural Pan Am Boeing 747 service stacks up against contemporary prices, based on Simple Flying’s reporting.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-07T12:03:41.936688+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796218463123.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "How Much A Ticket On Pan Am's Boeing 747 Cost In 1970 Compared With Today",
+          "url": "https://simpleflying.com/how-much-a-ticket-on-pan-ams-boeing-747-cost-in-1970-compared-with-today/",
+          "feed_url": "https://simpleflying.com/how-much-a-ticket-on-pan-ams-boeing-747-cost-in-1970-compared-with-today/",
+          "published": "2026-12-07T01:00:18+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Delta Restores Seasonal Salt Lake City‑Lima Service, Slashing Travel Time to Under Nine Hours",
+      "slug": "delta-restores-seasonal-salt-lake-city-lima-service-slashing-travel-time-to-under-",
+      "url": "originals/delta-restores-seasonal-salt-lake-city-lima-service-slashing-travel-time-to-under-.html",
+      "summary": "The carrier’s daily nonstop Boeing 767‑300ER flights, running Dec 1 2026‑Jan 31 2027, cut the Utah‑Peru journey from up to 20 hours with connections to roughly nine hours nonstop, marking the only direct link between Utah and South America.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-07T12:06:43.775856+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_714737170_cropped.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Delta Air Lines’ Limited-Time Salt Lake City-Peru Flights Cuts Travel Time From 20 To 9 Hours",
+          "url": "https://simpleflying.com/delta-air-lines-limited-time-salt-lake-city-peru-flights-cuts-travel-time-20-9-hours/",
+          "feed_url": "https://simpleflying.com/delta-air-lines-limited-time-salt-lake-city-peru-flights-cuts-travel-time-20-9-hours/",
+          "published": "2026-12-06T23:20:35+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Malaysia’s Search for MH370 Restarts in Southern Indian Ocean",
+      "slug": "malaysia-s-search-for-mh370-restarts-in-southern-indian-ocean",
+      "url": "originals/malaysia-s-search-for-mh370-restarts-in-southern-indian-ocean.html",
+      "summary": "Ocean Infinity has begun a second‑phase sweep of a 5,792‑square‑mile sector, extending Malaysia’s effort to locate the missing Boeing 777 nearly 13 years after it vanished.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-07T12:06:46.888817+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/03/9m-mro_boeing_772_malaysia_-7628566782-_cropped.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Search For Malaysia Airlines Flight MH370 Resumes Nearly 13 Years After It Vanished",
+          "url": "https://simpleflying.com/malaysia-airlines-mh370-search-resumes-nearly-13-years-later/",
+          "feed_url": "https://simpleflying.com/malaysia-airlines-mh370-search-resumes-nearly-13-years-later/",
+          "published": "2026-12-06T23:07:00+00:00"
+        }
+      ]
+    },
+    {
+      "title": "FAA Freezing‑Fog Takeoff Ban Targets A220 Fleet, Hits Major U.S. Carriers",
+      "slug": "faa-freezing-fog-takeoff-ban-targets-a220-fleet-hits-major-u-s-carriers",
+      "url": "originals/faa-freezing-fog-takeoff-ban-targets-a220-fleet-hits-major-u-s-carriers.html",
+      "summary": "The FAA’s new restriction on Airbus A220 operations in freezing fog goes into effect Dec. 14, 2026, grounding the type at several U.S. hubs and mirroring a similar rule already in place in Canada.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-07T12:06:50.324075+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796425687090.png",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "5 Airbus A220 Operators With Cold-Weather Hubs, But Only 2 Fall Under The FAA's Proposed Freezing-Fog Takeoff Rule",
+          "url": "https://simpleflying.com/5-airbus-a220-operators-cold-weather-hubs-2-fall-under-faa-proposed-freezing-fog-takeoff-rule/",
+          "feed_url": "https://simpleflying.com/5-airbus-a220-operators-cold-weather-hubs-2-fall-under-faa-proposed-freezing-fog-takeoff-rule/",
+          "published": "2026-12-06T22:00:18+00:00"
+        }
+      ]
+    },
+    {
+      "title": "JAL Group Partners with ElevationSpace to Advance Orbital Return Capabilities",
+      "slug": "jal-group-partners-with-elevationspace-to-advance-orbital-return-capabilities",
+      "url": "originals/jal-group-partners-with-elevationspace-to-advance-orbital-return-capabilities.html",
+      "summary": "The Japanese carrier will provide operational and structural expertise to support the development of re-entry vehicles for post-ISS space access.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-07T12:07:08.917338+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/ELS-RS-vehicle-c-ElevationSpace-480x327.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "JAL to support space-tech company’s development of return-to-Earth transport",
+          "url": "https://www.flightglobal.com/space/2026/12/jal-to-support-space-tech-companys-development-of-return-to-earth-transport/",
+          "feed_url": "https://www.flightglobal.com/space/2026/12/jal-to-support-space-tech-companys-development-of-return-to-earth-transport/",
+          "published": "2026-12-06T19:01:29+00:00"
+        }
+      ]
+    },
+    {
+      "title": "UAE Business Aviation Shows Early Signs of Recovery After Iran Conflict",
+      "slug": "uae-business-aviation-shows-early-signs-of-recovery-after-iran-conflict",
+      "url": "originals/uae-business-aviation-shows-early-signs-of-recovery-after-iran-conflict.html",
+      "summary": "FlightGlobal reports that the UAE’s private‑jet market, hit hard by the February Iran‑UAE hostilities, is gradually regaining momentum as traffic returns to Dubai’s Al Maktoum Airport and the Middle East Business Aviation Association show proceeds as scheduled.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-07T12:07:12.294635+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/credit-oneinchpunch-shutterstock_1863632449-480x320.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "The UAE’s business aviation market ready to bounce back… yet again",
+          "url": "https://www.flightglobal.com/business-general-aviation/2026/12/the-uaes-business-aviation-market-ready-to-bounce-back-yet-again/",
+          "feed_url": "https://www.flightglobal.com/business-general-aviation/2026/12/the-uaes-business-aviation-market-ready-to-bounce-back-yet-again/",
+          "published": "2026-12-06T01:09:19+00:00"
+        }
+      ]
+    },
     {
       "title": "United Airlines’ 767-400ER Subfleet Remains Locked to Two East‑Coast Hubs in 2026",
       "slug": "united-airlines-767-400er-subfleet-remains-locked-to-two-east-coast-hubs-in-2026",
@@ -1638,366 +1998,6 @@
           "url": "https://simpleflying.com/impressive-transatlantic-us-legs-european-airlines-deploying-airbus-a321lr-xlrs-on-2026/",
           "feed_url": "https://simpleflying.com/impressive-transatlantic-us-legs-european-airlines-deploying-airbus-a321lr-xlrs-on-2026/",
           "published": "2026-11-29T05:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Bomb Threat Prompts Isolation of Southwest 737 at Buffalo Niagara Airport",
-      "slug": "bomb-threat-prompts-isolation-of-southwest-737-at-buffalo-niagara-airport",
-      "url": "originals/bomb-threat-prompts-isolation-of-southwest-737-at-buffalo-niagara-airport.html",
-      "summary": "A napkin‑written warning forced a Southwest Airlines 737‑700 carrying 128 occupants to be parked away from the terminal, while two other inbound flights were rerouted during a busy Thanksgiving travel weekend.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-29T10:53:47.541322+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/southwest-airlines-boeing-737-700-parked.jpg",
-      "category": "Safety",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Southwest Boeing 737 Isolated At Buffalo Airport Over Bomb Threat Written On Napkin",
-          "url": "https://simpleflying.com/southwest-boeing-737-isolated-buffalo-airport-bomb-threat-napkin/",
-          "feed_url": "https://simpleflying.com/southwest-boeing-737-isolated-buffalo-airport-bomb-threat-napkin/",
-          "published": "2026-11-29T04:25:01+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Southwest Airlines Reports $2 Billion Operating Profit Boost from New Ancillary Fees",
-      "slug": "southwest-airlines-reports-2-billion-operating-profit-boost-from-new-ancillary-fee",
-      "url": "originals/southwest-airlines-reports-2-billion-operating-profit-boost-from-new-ancillary-fee.html",
-      "summary": "The carrier's strategic shift toward assigned seating and baggage charges has significantly bolstered its financial performance in 2026.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-29T10:54:00.242764+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/recaro-southwest_interior_hero_credit-tangerine-1.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "How Much Revenue Southwest Airlines Now Makes By Charging For Individual Seats & Bags",
-          "url": "https://simpleflying.com/how-much-revenue-southwest-airlines-now-makes-charging-seats-bag/",
-          "feed_url": "https://simpleflying.com/how-much-revenue-southwest-airlines-now-makes-charging-seats-bag/",
-          "published": "2026-11-29T03:00:12+00:00"
-        }
-      ]
-    },
-    {
-      "title": "345‑Minute ETOPS Opens Long‑Haul Paths for Twin‑Engine Boeing 777s",
-      "slug": "345-minute-etops-opens-long-haul-paths-for-twin-engine-boeing-777s",
-      "url": "originals/345-minute-etops-opens-long-haul-paths-for-twin-engine-boeing-777s.html",
-      "summary": "Simple Flying explains how the extension of ETOPS limits from 60 to 345 minutes enabled the Boeing 777 to replace four‑engine jets on many intercontinental routes, delivering fuel and cost savings for airlines.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-29T10:54:12.334385+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795377295471.png",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "How Did 345-Minute ETOPS Approvals Let Twin-Engine Boeing 777s Fly Routes Once Reserved For 4-Engine Jets?",
-          "url": "https://simpleflying.com/how-345-minute-etops-approvals-twin-engine-boeing-777s-fly-routes-once-reserved-4-engine-jets/",
-          "feed_url": "https://simpleflying.com/how-345-minute-etops-approvals-twin-engine-boeing-777s-fly-routes-once-reserved-4-engine-jets/",
-          "published": "2026-11-29T02:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Alaska Airlines to Retire Boeing 737-700 Passenger Fleet by 2027",
-      "slug": "alaska-airlines-to-retire-boeing-737-700-passenger-fleet-by-2027",
-      "url": "originals/alaska-airlines-to-retire-boeing-737-700-passenger-fleet-by-2027.html",
-      "summary": "The carrier is transitioning its historic 'Milk Run' route to the larger 737-800 as new MAX 10 deliveries enter the domestic network.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-29T10:54:31.150010+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/shutterstock_2640590967_cropped.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "The Aircraft Replacing Alaska Airlines' Boeing 737-700s",
-          "url": "https://simpleflying.com/alaska-airlines-replacing-boeing-737-700s/",
-          "feed_url": "https://simpleflying.com/alaska-airlines-replacing-boeing-737-700s/",
-          "published": "2026-11-29T01:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Positioning Fares Reshape Premium Cabin Booking Strategies",
-      "slug": "positioning-fares-reshape-premium-cabin-booking-strategies",
-      "url": "originals/positioning-fares-reshape-premium-cabin-booking-strategies.html",
-      "summary": "Airlines’ market‑by‑market yield models are prompting travelers to book cheap “positioning” legs to lower business‑class costs, a shift highlighted by Simple Flying.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-29T10:54:33.981360+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/07/why-positioning-fares-are-quietly-becoming-the-smartest-way-to-book-premium-cabins.jpg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Why Positioning Fares Are Quietly Becoming The Smartest Way To Book Premium Cabins",
-          "url": "https://simpleflying.com/positioning-fares-quietly-becoming-smartest-way-book-premium-cabins/",
-          "feed_url": "https://simpleflying.com/positioning-fares-quietly-becoming-smartest-way-book-premium-cabins/",
-          "published": "2026-11-28T23:30:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "FedEx MD‑11 Overruns Miami Runway Amid Rain, Aircraft Under Inspection",
-      "slug": "fedex-md-11-overruns-miami-runway-amid-rain-aircraft-under-inspection",
-      "url": "originals/fedex-md-11-overruns-miami-runway-amid-rain-aircraft-under-inspection.html",
-      "summary": "A FedEx Express MD‑11 skidded off Runway 26R at Miami International Airport on Thanksgiving Eve, prompting FAA investigation and a tow to a maintenance area for checks before returning to service.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-29T10:54:39.997789+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/fedex-md-11-at-chiba-japan.jpg",
-      "category": "Safety",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Overran FedEx MD-11 Undergoing Inspections, Expected To Return To Service Soon",
-          "url": "https://simpleflying.com/overran-fedex-md-11-maintenance-expections-expected-return-service-soon/",
-          "feed_url": "https://simpleflying.com/overran-fedex-md-11-maintenance-expections-expected-return-service-soon/",
-          "published": "2026-11-28T23:28:44+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Delta’s Vintage Airbus A320s Still Fly Under Defunct Northwest Registrations",
-      "slug": "delta-s-vintage-airbus-a320s-still-fly-under-defunct-northwest-registrations",
-      "url": "originals/delta-s-vintage-airbus-a320s-still-fly-under-defunct-northwest-registrations.html",
-      "summary": "Simple Flying reports that Delta’s oldest Airbus A320‑200s retain tail numbers from the now‑defunct Northwest Airlines, highlighting a fleet mix of three‑decade‑old aircraft and modern interiors.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-28T10:47:02.740522+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795376425389.png",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Delta Air Lines’ Oldest Airbuses Have Tail Numbers From An Airline That Doesn’t Exist",
-          "url": "https://simpleflying.com/why-delta-air-lines-oldest-airbuses-tail-numbers-airline-doesnt-exist/",
-          "feed_url": "https://simpleflying.com/why-delta-air-lines-oldest-airbuses-tail-numbers-airline-doesnt-exist/",
-          "published": "2026-11-28T09:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "United Airlines Mobilises Three Flights to Return 500 Texas Students After Macy’s Parade Postponement",
-      "slug": "united-airlines-mobilises-three-flights-to-return-500-texas-students-after-macy-s-",
-      "url": "originals/united-airlines-mobilises-three-flights-to-return-500-texas-students-after-macy-s-.html",
-      "summary": "Following a historic storm‑induced delay of the Macy’s Thanksgiving Day Parade, United Airlines deployed three aircraft from New York to Houston, ferrying the Pearland High School band and color guard home on Saturday night, according to Simple Flying.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-28T10:47:05.465660+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/united-airlines-aircraft-at-chicago-o-hare.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "United Sends 3 Jets To Fly 500 Stranded Texas Students Home After Storm Derails Macy's Parade",
-          "url": "https://simpleflying.com/united-sends-3-jets-fly-stranded-texas-students-home-macys-parade/",
-          "feed_url": "https://simpleflying.com/united-sends-3-jets-fly-stranded-texas-students-home-macys-parade/",
-          "published": "2026-11-28T06:51:01+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Four‑Man Crew Required to Operate the US Air Force’s B‑1 Lancer Bomber",
-      "slug": "four-man-crew-required-to-operate-the-us-air-force-s-b-1-lancer-bomber",
-      "url": "originals/four-man-crew-required-to-operate-the-us-air-force-s-b-1-lancer-bomber.html",
-      "summary": "Simple Flying reports that the B‑1 Lancer relies on two pilots and two weapons‑systems officers to manage its high‑speed, multi‑mission profile, a crew size that reflects the aircraft’s complex systems and ongoing service life.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-28T10:47:08.693178+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/b-1-lancer.png",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "How Many Crew Members Does It Take To Fly A B-1 Lancer?",
-          "url": "https://simpleflying.com/how-many-crew-members-take-b-1-lancer/",
-          "feed_url": "https://simpleflying.com/how-many-crew-members-take-b-1-lancer/",
-          "published": "2026-11-28T06:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Two American Airlines Boeing 737s Sustain Damage in Taxiway Collision at DCA",
-      "slug": "two-american-airlines-boeing-737s-sustain-damage-in-taxiway-collision-at-dca",
-      "url": "originals/two-american-airlines-boeing-737s-sustain-damage-in-taxiway-collision-at-dca.html",
-      "summary": "A ground collision at Ronald Reagan Washington National Airport has grounded two Boeing 737-800 aircraft, resulting in significant flight delays.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-28T10:47:20.696982+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/american-airlines-wingtip-and-tail-reagan-national.jpg",
-      "category": "Safety",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Two American Airlines 737s Collide On Taxiway At Reagan National, One Loses Winglet",
-          "url": "https://simpleflying.com/american-airlines-737s-collide-taxiway-reagan-national-loses-winglet/",
-          "feed_url": "https://simpleflying.com/american-airlines-737s-collide-taxiway-reagan-national-loses-winglet/",
-          "published": "2026-11-28T03:15:04+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Simple Flying Highlights Competitive Pressures and Policy Shifts in Recent Aviation Podcast",
-      "slug": "simple-flying-highlights-competitive-pressures-and-policy-shifts-in-recent-aviatio",
-      "url": "originals/simple-flying-highlights-competitive-pressures-and-policy-shifts-in-recent-aviatio.html",
-      "summary": "A review of Simple Flying’s Episode 311 reveals discussion on American Airlines’ market lag, Air Force One’s record flight, Alaska Airlines’ law‑enforcement changes, a scrapped Boeing 747 hotel concept and criticism of an FAA AI tool.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-28T10:47:23.569313+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/02/sf-podcast-cover.jpg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Episode 311: American Airlines' Lag, Air Force Bridge Jet Record, & More",
-          "url": "https://simpleflying.com/podcast-311/",
-          "feed_url": "https://simpleflying.com/podcast-311/",
-          "published": "2026-11-28T03:12:29+00:00"
-        }
-      ]
-    },
-    {
-      "title": "The Airbus A350: Redefining Long-Haul Passenger Experience Through Cabin Architecture",
-      "slug": "the-airbus-a350-redefining-long-haul-passenger-experience-through-cabin-architectu",
-      "url": "originals/the-airbus-a350-redefining-long-haul-passenger-experience-through-cabin-architectu.html",
-      "summary": "Beyond its aerodynamic efficiency, the Airbus A350 is increasingly recognized for its interior design, which prioritizes passenger comfort and operational flexibility.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-28T10:47:37.367854+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2025/11/a350.jpg",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "The Airbus A350’s Unique Cabin Design That Sets It Apart From Others",
-          "url": "https://simpleflying.com/airbus-a350-unique-cabin-design-that-sets-it-apart-others-how/",
-          "feed_url": "https://simpleflying.com/airbus-a350-unique-cabin-design-that-sets-it-apart-others-how/",
-          "published": "2026-11-28T02:45:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Mid‑Size US Airports Launch Gate Expansions and Unified Security Checkpoints in 2026, Omaha Takes Lead",
-      "slug": "mid-size-us-airports-launch-gate-expansions-and-unified-security-checkpoints-in-20",
-      "url": "originals/mid-size-us-airports-launch-gate-expansions-and-unified-security-checkpoints-in-20.html",
-      "summary": "Simple Flying reports that five medium‑sized U.S. airports are upgrading terminals to add gates and merge security lanes, with Omaha’s $950 million Build OMA program opening four new gates in November 2026.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-28T10:47:40.458012+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795436371481.jpg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "5 Mid-Sized US Airport Projects Quietly Adding Gates & Merging Security Checkpoints In 2026",
-          "url": "https://simpleflying.com/5-mid-sized-us-airport-projects-quietly-adding-gates-merging-security-checkpoints-2026/",
-          "feed_url": "https://simpleflying.com/5-mid-sized-us-airport-projects-quietly-adding-gates-merging-security-checkpoints-2026/",
-          "published": "2026-11-28T02:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Airbus Unveils 2027 A220‑300 High‑Density Variant and Interior Refresh",
-      "slug": "airbus-unveils-2027-a220-300-high-density-variant-and-interior-refresh",
-      "url": "originals/airbus-unveils-2027-a220-300-high-density-variant-and-interior-refresh.html",
-      "summary": "Simple Flying reports that Airbus will introduce a 160‑seat A220‑300 in 2027 and will offer a new Airspace cabin upgrade for both new deliveries and retrofits, though the information remains uncorroborated by other outlets.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-28T10:47:52.872341+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/09/caribbean-island.png",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "The New Airbus A220 Coming In 2027",
-          "url": "https://simpleflying.com/airbus-a220-coming-in-2027/",
-          "feed_url": "https://simpleflying.com/airbus-a220-coming-in-2027/",
-          "published": "2026-11-28T00:30:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Air New Zealand Restores Direct Christchurch-Perth Link",
-      "slug": "air-new-zealand-restores-direct-christchurch-perth-link",
-      "url": "originals/air-new-zealand-restores-direct-christchurch-perth-link.html",
-      "summary": "The carrier resumes seasonal nonstop service between New Zealand's South Island and Western Australia after a five-year hiatus.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-28T10:48:04.749411+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/air-new-zealand-boeing-787-9-in-raro.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Air New Zealand Launches New 7-Hour Nonstop Route In 3 Days: See Map Now",
-          "url": "https://simpleflying.com/air-new-zealand-launches-new-7-hour-nonstop-route-in-3-days/",
-          "feed_url": "https://simpleflying.com/air-new-zealand-launches-new-7-hour-nonstop-route-in-3-days/",
-          "published": "2026-11-28T00:15:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Emirates Leverages Airbus A380’s High Fuel Burn for Slot‑Constrained Hub Advantage",
-      "slug": "emirates-leverages-airbus-a380-s-high-fuel-burn-for-slot-constrained-hub-advantage",
-      "url": "originals/emirates-leverages-airbus-a380-s-high-fuel-burn-for-slot-constrained-hub-advantage.html",
-      "summary": "Simple Flying reports that Emirates continues to operate the fuel‑intensive A380, citing per‑hour consumption of up to 4,600 gallons but arguing that seat‑capacity and hub traffic keep the aircraft economically viable.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-28T10:48:16.882022+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795178209426.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "The Airbus A380 Burns Over 3,000 Gallons An Hour & Still Pays Off For Emirates",
-          "url": "https://simpleflying.com/airbus-a380-burns-3000-gallons-hour-pays-off-emirates/",
-          "feed_url": "https://simpleflying.com/airbus-a380-burns-3000-gallons-hour-pays-off-emirates/",
-          "published": "2026-11-28T00:01:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Boeing’s 1997 McDonnell Douglas Merger: How the MD‑95 Became the Boeing 717",
-      "slug": "boeing-s-1997-mcdonnell-douglas-merger-how-the-md-95-became-the-boeing-717",
-      "url": "originals/boeing-s-1997-mcdonnell-douglas-merger-how-the-md-95-became-the-boeing-717.html",
-      "summary": "Simple Flying outlines the engineering continuity from McDonnell Douglas to Boeing, focusing on the MD‑95’s rebranding as the 717‑200 and its role in Boeing’s post‑merger product line.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-27T11:18:19.467963+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/09/122-delta-air-lines-boeing-717-markus-mainka-_-shutterstock.jpg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "5 McDonnell Douglas Engineering Decisions That Became Permanent Features Of Boeing Aircraft After The 1997 Merger",
-          "url": "https://simpleflying.com/mcdonnell-douglas-designs-survived-at-boeing/",
-          "feed_url": "https://simpleflying.com/mcdonnell-douglas-designs-survived-at-boeing/",
-          "published": "2026-11-27T11:06:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Rolls‑Royce redesign boosts Trent 1000 overhaul interval threefold",
-      "slug": "rolls-royce-redesign-boosts-trent-1000-overhaul-interval-threefold",
-      "url": "originals/rolls-royce-redesign-boosts-trent-1000-overhaul-interval-threefold.html",
-      "summary": "A single‑blade modification announced by Rolls‑Royce is reported to extend the time between heavy overhauls on the Trent 1000 engine used on Boeing 787 Dreamliners, potentially reshaping the 787 power‑plant market.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-27T11:18:22.800882+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/08/boeing-787-engine-1.png",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Rolls-Royce Has Tripled The Time Between Boeing 787 Engine Overhauls With 1 Blade Redesign",
-          "url": "https://simpleflying.com/rolls-royce-tripled-the-time-between-boeing-787-engine-overhauls-1-blade-redesign/",
-          "feed_url": "https://simpleflying.com/rolls-royce-tripled-the-time-between-boeing-787-engine-overhauls-1-blade-redesign/",
-          "published": "2026-11-27T10:15:18+00:00"
         }
       ]
     }
