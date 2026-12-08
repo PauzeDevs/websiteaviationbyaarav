@@ -1,6 +1,366 @@
 {
-  "updated": "2026-12-07T12:07:12.294947+00:00",
+  "updated": "2026-12-08T13:42:18.900108+00:00",
   "articles": [
+    {
+      "title": "FAA Issues Immediate Ban on A220 Takeoffs in Freezing Fog Over Engine Stall Concerns",
+      "slug": "faa-issues-immediate-ban-on-a220-takeoffs-in-freezing-fog-over-engine-stall-concer",
+      "url": "originals/faa-issues-immediate-ban-on-a220-takeoffs-in-freezing-fog-over-engine-stall-concer.html",
+      "summary": "The U.S. regulator has prohibited Airbus A220 departures in freezing fog after identifying a heightened stall risk in its Pratt & Whitney geared turbofan engines, a move that could affect Delta, JetBlue and Breeze operations starting Dec. 14.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-08T13:37:27.735001+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/a220-freezing-takeoff-ban.jpg",
+      "category": "Safety",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "FAA Fast-Tracks Ban On Airbus A220 Takeoffs In Freezing Fog Over Engine Stall Risk",
+          "url": "https://simpleflying.com/video/faa-fast-tracks-ban-on-airbus-a220-takeoffs-in-freezing-fog-over-engine-stall-risk/",
+          "feed_url": "https://simpleflying.com/video/faa-fast-tracks-ban-on-airbus-a220-takeoffs-in-freezing-fog-over-engine-stall-risk/",
+          "published": "2026-12-08T13:34:19+00:00"
+        }
+      ]
+    },
+    {
+      "title": "IATA launches risk‑transfer pilot to lower sustainable aviation fuel costs",
+      "slug": "iata-launches-risk-transfer-pilot-to-lower-sustainable-aviation-fuel-costs",
+      "url": "originals/iata-launches-risk-transfer-pilot-to-lower-sustainable-aviation-fuel-costs.html",
+      "summary": "The airline association teams with manufacturers, lessors, investors and the World Bank to test a financing model that could narrow the price gap between SAF and conventional jet fuel by 2027.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-08T13:37:31.074327+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/MAG-Sustainability-Fuel-01-480x318.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "IATA teams with industry partners on SAF purchasing pilot",
+          "url": "https://www.flightglobal.com/airlines/2026/12/iata-teams-with-industry-partners-on-saf-purchasing-pilot/",
+          "feed_url": "https://www.flightglobal.com/airlines/2026/12/iata-teams-with-industry-partners-on-saf-purchasing-pilot/",
+          "published": "2026-12-08T13:17:56+00:00"
+        }
+      ]
+    },
+    {
+      "title": "High‑Utilization 737 MAX Operators May Reach LEAP‑1B Disk Life Limit Sooner Than Anticipated",
+      "slug": "high-utilization-737-max-operators-may-reach-leap-1b-disk-life-limit-sooner-than-a",
+      "url": "originals/high-utilization-737-max-operators-may-reach-leap-1b-disk-life-limit-sooner-than-a.html",
+      "summary": "Industry analysis of the 10,000‑cycle restriction on the high‑pressure turbine stage‑one disk and its implications for low‑cost carriers operating intensive schedules.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-08T13:37:35.125051+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/cfm-leap-1b-engine.png",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "How Soon Could High-Utilization 737 MAX Operators Hit The LEAP-1B's 10,000-Cycle Disk Limit?",
+          "url": "https://simpleflying.com/how-soon-high-utilization-737-max-operators-hit-leap-1b-10000-cycle-disk-limit/",
+          "feed_url": "https://simpleflying.com/how-soon-high-utilization-737-max-operators-hit-leap-1b-10000-cycle-disk-limit/",
+          "published": "2026-12-08T13:14:01+00:00"
+        }
+      ]
+    },
+    {
+      "title": "flydubai Secures 150 Airbus A321neo Jets in $24 Billion Deal",
+      "slug": "flydubai-secures-150-airbus-a321neo-jets-in-24-billion-deal",
+      "url": "originals/flydubai-secures-150-airbus-a321neo-jets-in-24-billion-deal.html",
+      "summary": "The UAE carrier finalised a firm order for long‑range A321LR and A321XLR variants, marking its first Airbus narrow‑body acquisition and a major win for Airbus in the Middle East market.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-08T13:37:41.603988+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/flydubaia321neo_cropped-enhanced-1796732748077-golden-1796732812562.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Airbus Lands $24 Billion Coup As flydubai Confirms 150-Jet A321neo Order",
+          "url": "https://simpleflying.com/flydubai-confirms-airbus-a321neo-order/",
+          "feed_url": "https://simpleflying.com/flydubai-confirms-airbus-a321neo-order/",
+          "published": "2026-12-08T13:06:01+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Flydubai Secures 150 Airbus A321neo Jets in Long‑Term Fleet Diversification Deal",
+      "slug": "flydubai-secures-150-airbus-a321neo-jets-in-long-term-fleet-diversification-deal",
+      "url": "originals/flydubai-secures-150-airbus-a321neo-jets-in-long-term-fleet-diversification-deal.html",
+      "summary": "Flydubai finalised a purchase of 150 A321LR and A321XLR aircraft, slated for delivery from 2031, marking the carrier’s first major move away from its all‑Boeing narrow‑body fleet, according to FlightGlobal.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-08T13:37:45.044272+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/Flydubai-A321neo-order-480x320.jpeg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "Flydubai firms order for 150 A321neos",
+          "url": "https://www.flightglobal.com/airlines/2026/12/flydubai-firms-order-for-150-a321neos/",
+          "feed_url": "https://www.flightglobal.com/airlines/2026/12/flydubai-firms-order-for-150-a321neos/",
+          "published": "2026-12-08T12:15:18+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Emirates Expands Deployment of High-Capacity 569-Seat Airbus A380",
+      "slug": "emirates-expands-deployment-of-high-capacity-569-seat-airbus-a380",
+      "url": "originals/emirates-expands-deployment-of-high-capacity-569-seat-airbus-a380.html",
+      "summary": "The Dubai-based carrier is transitioning its fleet toward a new 569-seat configuration, marking a shift in its long-haul strategy.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-08T13:37:59.138612+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/emirates-a380-in-manchester-enhanced_cropped-2.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Emirates Launches 3 New A380 Routes On Giant 569-Seat Aircraft: See Full List Now",
+          "url": "https://simpleflying.com/emirates-launches-3-new-a380-routes-on-giant-569-seat-aircraft/",
+          "feed_url": "https://simpleflying.com/emirates-launches-3-new-a380-routes-on-giant-569-seat-aircraft/",
+          "published": "2026-12-08T12:00:19+00:00"
+        }
+      ]
+    },
+    {
+      "title": "UK to Supply Additional Storm Shadow Cruise Missiles to Ukraine, FlightGlobal Reports",
+      "slug": "uk-to-supply-additional-storm-shadow-cruise-missiles-to-ukraine-flightglobal-repor",
+      "url": "originals/uk-to-supply-additional-storm-shadow-cruise-missiles-to-ukraine-flightglobal-repor.html",
+      "summary": "FlightGlobal says the United Kingdom will transfer a new batch of MBDA‑produced Storm Shadow missiles from its stockpile to Kyiv, with deliveries slated to begin next month, reinforcing Ukraine’s long‑range strike capability.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-08T13:38:03.302706+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/typhoon-storm-shadows-1-c-crown-copyright-scaled-e1796726729421-480x320.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "Ukraine to receive further batch of Storm Shadow cruise missiles from the UK",
+          "url": "https://www.flightglobal.com/defence/2026/12/ukraine-to-receive-further-batch-of-storm-shadow-cruise-missiles-from-the-uk/",
+          "feed_url": "https://www.flightglobal.com/defence/2026/12/ukraine-to-receive-further-batch-of-storm-shadow-cruise-missiles-from-the-uk/",
+          "published": "2026-12-08T10:50:00+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Assessing Global Aviation Infrastructure: A Look at Land Area Rankings",
+      "slug": "assessing-global-aviation-infrastructure-a-look-at-land-area-rankings",
+      "url": "originals/assessing-global-aviation-infrastructure-a-look-at-land-area-rankings.html",
+      "summary": "While passenger volume often dominates industry discourse, physical footprint remains a critical metric for long-term operational capacity and expansion.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-08T13:38:19.637254+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2025/12/largestairport.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "The World's 10 Largest Airports In Operation",
+          "url": "https://simpleflying.com/worlds-largest-airports-operation/",
+          "feed_url": "https://simpleflying.com/worlds-largest-airports-operation/",
+          "published": "2026-12-08T10:43:04+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Greenpoint Gains Airbus Cabin Outfitter Approval, Expanding Beyond Boeing",
+      "slug": "greenpoint-gains-airbus-cabin-outfitter-approval-expanding-beyond-boeing",
+      "url": "originals/greenpoint-gains-airbus-cabin-outfitter-approval-expanding-beyond-boeing.html",
+      "summary": "Washington‑state completions firm Greenpoint Technologies, historically a Boeing‑focused specialist, has been added as Airbus’s sixth approved cabin outfitter, a move driven by capacity constraints in the large‑aircraft completion market, according to FlightGlobal.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-08T13:38:22.915412+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/DSC_0562-480x320.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "Boeing completions specialist Greenpoint adds Airbus approval",
+          "url": "https://www.flightglobal.com/business-general-aviation/2026/12/boeing-completions-specialist-greenpoint-adds-airbus-approval/",
+          "feed_url": "https://www.flightglobal.com/business-general-aviation/2026/12/boeing-completions-specialist-greenpoint-adds-airbus-approval/",
+          "published": "2026-12-08T10:38:27+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Qantas’ Missed 777 Opportunity: A Look Back at the 2000 Fleet Decision",
+      "slug": "qantas-missed-777-opportunity-a-look-back-at-the-2000-fleet-decision",
+      "url": "originals/qantas-missed-777-opportunity-a-look-back-at-the-2000-fleet-decision.html",
+      "summary": "An analysis of Qantas’ 2000 aircraft order, its involvement in the Boeing 777 development, and former CEO Alan Joyce’s later regret over not acquiring the type.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-08T13:38:54.781318+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/04/qantas-ceo.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Qantas' CEO Wished He Had A 'Time Machine' To Undo This Boeing Decision",
+          "url": "https://simpleflying.com/qantas-ceo-wants-time-machine-to-undo-boeing-decison/",
+          "feed_url": "https://simpleflying.com/qantas-ceo-wants-time-machine-to-undo-boeing-decison/",
+          "published": "2026-12-08T10:15:18+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Blue Origin’s BE‑7 Engine Completes Record 1‑Hour‑12‑Minute Burn in Qualification Test",
+      "slug": "blue-origin-s-be-7-engine-completes-record-1-hour-12-minute-burn-in-qualification-",
+      "url": "originals/blue-origin-s-be-7-engine-completes-record-1-hour-12-minute-burn-in-qualification-.html",
+      "summary": "Blue Origin demonstrated a 1‑hour‑12‑minute continuous firing of its liquid‑hydrogen/liquid‑oxygen BE‑7 engine, intended for the optional third stage of New Glenn and the Blue Moon lunar lander, according to FlightGlobal.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-08T13:39:01.326948+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/BE-7-72min-test-c-Blue-Origin-480x329.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "BE-7 engine for New Glenn third stage undergoes long-burn tests",
+          "url": "https://www.flightglobal.com/space/2026/12/be-7-engine-for-new-glenn-third-stage-undergoes-long-burn-tests/",
+          "feed_url": "https://www.flightglobal.com/space/2026/12/be-7-engine-for-new-glenn-third-stage-undergoes-long-burn-tests/",
+          "published": "2026-12-08T09:57:25+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Elbe Flugzeugwerke Commences Airspace L Bin Installations for Lufthansa",
+      "slug": "elbe-flugzeugwerke-commences-airspace-l-bin-installations-for-lufthansa",
+      "url": "originals/elbe-flugzeugwerke-commences-airspace-l-bin-installations-for-lufthansa.html",
+      "summary": "The German maintenance firm has expanded its cabin services portfolio by performing the first in-house installation of oversized overhead storage on an Airbus A320.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-08T13:39:20.569170+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/EFW-fitting-c-EFW-480x360.jpeg",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "EFW starts installation of Airspace L overhead bins",
+          "url": "https://www.flightglobal.com/systems-interiors/2026/12/efw-starts-installation-of-airspace-l-overhead-bins/",
+          "feed_url": "https://www.flightglobal.com/systems-interiors/2026/12/efw-starts-installation-of-airspace-l-overhead-bins/",
+          "published": "2026-12-08T09:47:52+00:00"
+        }
+      ]
+    },
+    {
+      "title": "IATA projects airline industry profit to fall to $13.9 billion in 2027 as fuel costs surge",
+      "slug": "iata-projects-airline-industry-profit-to-fall-to-13-9-billion-in-2027-as-fuel-cost",
+      "url": "originals/iata-projects-airline-industry-profit-to-fall-to-13-9-billion-in-2027-as-fuel-cost.html",
+      "summary": "The International Air Transport Association warns that soaring fuel bills and higher non‑fuel expenses will cut net earnings by roughly $7.7 billion next year, with regional disparities widening the outlook.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-08T13:39:27.039768+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/IATA-Owens-Thomsen-Media-Day-480x320.jpeg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "IATA sees airline profits falling further to $13.9bn in 2027 on fuel cost impact",
+          "url": "https://www.flightglobal.com/airlines/2026/12/iata-sees-airline-profits-falling-further-to-13-9bn-in-2027-on-fuel-cost-impact/",
+          "feed_url": "https://www.flightglobal.com/airlines/2026/12/iata-sees-airline-profits-falling-further-to-13-9bn-in-2027-on-fuel-cost-impact/",
+          "published": "2026-12-08T09:01:36+00:00"
+        }
+      ]
+    },
+    {
+      "title": "American Airlines 787 Captain Avoids Jail After Drunk and Cocaine Arrest at Heathrow",
+      "slug": "american-airlines-787-captain-avoids-jail-after-drunk-and-cocaine-arrest-at-heathr",
+      "url": "originals/american-airlines-787-captain-avoids-jail-after-drunk-and-cocaine-arrest-at-heathr.html",
+      "summary": "A 64‑year‑old pilot pleaded guilty to alcohol‑related and drug offenses following a November incident at London Heathrow; a court imposed suspended sentences, sparking discussion on aviation safety protocols.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-08T13:41:31.238167+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/823-american-airlines-boeing-787-9-austin-deppe-_-shutterstock.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "American Airlines 787 Captain Spared Jail After Showing Up Drunk With Cocaine At Heathrow",
+          "url": "https://simpleflying.com/american-airlines-boeing-787-captain-spared-jail-drunk-cocaine-heathrow/",
+          "feed_url": "https://simpleflying.com/american-airlines-boeing-787-captain-spared-jail-drunk-cocaine-heathrow/",
+          "published": "2026-12-08T08:51:33+00:00"
+        }
+      ]
+    },
+    {
+      "title": "German ReFEx Demonstrator Nears First Flight After Years of Delays",
+      "slug": "german-refex-demonstrator-nears-first-flight-after-years-of-delays",
+      "url": "originals/german-refex-demonstrator-nears-first-flight-after-years-of-delays.html",
+      "summary": "DLR’s reusable flight experiment, a 380‑kg hypersonic vehicle, is slated for a vertical launch from Australia in May 2027, aiming to glide back to Earth after a ten‑minute, Mach‑5 trajectory.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-08T13:41:34.959739+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/ReFEx-c-DLR-480x335.jpeg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "German researchers near launch of long-delayed reusable demonstrator craft",
+          "url": "https://www.flightglobal.com/space/2026/12/german-researchers-near-launch-of-long-delayed-reusable-demonstrator-craft/",
+          "feed_url": "https://www.flightglobal.com/space/2026/12/german-researchers-near-launch-of-long-delayed-reusable-demonstrator-craft/",
+          "published": "2026-12-08T08:50:20+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Backup Navigation Systems Keep 140 Flights Afloat During 19‑Minute GPS Jam",
+      "slug": "backup-navigation-systems-keep-140-flights-afloat-during-19-minute-gps-jam",
+      "url": "originals/backup-navigation-systems-keep-140-flights-afloat-during-19-minute-gps-jam.html",
+      "summary": "Simple Flying reports that pilots successfully relied on alternate navigation methods to guide 140 aircraft through a brief GPS‑jamming event, with no safety incidents recorded.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-08T13:41:37.512572+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796111031971.jpg",
+      "category": "Safety",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "What Pilots Do When GPS Fails: The Backups That Carried 140 Aircraft Through 19 Minutes Of Jamming",
+          "url": "https://simpleflying.com/backups-carried-140-aircraft-19-minutes-jamming/",
+          "feed_url": "https://simpleflying.com/backups-carried-140-aircraft-19-minutes-jamming/",
+          "published": "2026-12-08T06:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "title": "China Southern selects CFM Leap‑1A powerplants for expanding A320neo family fleet",
+      "slug": "china-southern-selects-cfm-leap-1a-powerplants-for-expanding-a320neo-family-fleet",
+      "url": "originals/china-southern-selects-cfm-leap-1a-powerplants-for-expanding-a320neo-family-fleet.html",
+      "summary": "The carrier announced a deal for 126 Leap‑1A engines covering 63 Airbus A320neo‑family jets, alongside a new Premier MRO licence that will let it service third‑party engines, FlightGlobal reports.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-08T13:41:50.068931+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/China-Southern-A321neo-480x320.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "China Southern picks CFM to power new A320neo-family aircraft",
+          "url": "https://www.flightglobal.com/aerospace/2026/12/china-southern-picks-cfm-to-power-new-a320neo-family-aircraft/",
+          "feed_url": "https://www.flightglobal.com/aerospace/2026/12/china-southern-picks-cfm-to-power-new-a320neo-family-aircraft/",
+          "published": "2026-12-08T05:39:38+00:00"
+        }
+      ]
+    },
+    {
+      "title": "British Airways Downgrades Royal Jordanian Gold Status Recognition",
+      "slug": "british-airways-downgrades-royal-jordanian-gold-status-recognition",
+      "url": "originals/british-airways-downgrades-royal-jordanian-gold-status-recognition.html",
+      "summary": "In a departure from standard oneworld alliance protocols, British Airways has reclassified Royal Jordanian's Gold Sparrow tier, stripping members of key benefits.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-08T13:42:18.899840+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2454801841-golden_cropped.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "British Airways Breaks oneworld Ranks To Cut Perks For Royal Jordanian Gold Flyers",
+          "url": "https://simpleflying.com/british-airways-breaks-oneworld-ranks-royal-jordanian-gold/",
+          "feed_url": "https://simpleflying.com/british-airways-breaks-oneworld-ranks-royal-jordanian-gold/",
+          "published": "2026-12-08T04:25:43+00:00"
+        }
+      ]
+    },
     {
       "title": "NATO adopts streamlined framework to procure Quantum Systems’ Twister VTOL ISR drone",
       "slug": "nato-adopts-streamlined-framework-to-procure-quantum-systems-twister-vtol-isr-dron",
@@ -1638,366 +1998,6 @@
           "url": "https://simpleflying.com/boeing-lands-first-us-777x-order/",
           "feed_url": "https://simpleflying.com/boeing-lands-first-us-777x-order/",
           "published": "2026-12-01T17:45:36+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Air Transat to End Service to Three European Cities in 2027, Venice Among Them",
-      "slug": "air-transat-to-end-service-to-three-european-cities-in-2027-venice-among-them",
-      "url": "originals/air-transat-to-end-service-to-three-european-cities-in-2027-venice-among-them.html",
-      "summary": "Simple Flying reports that the Canadian leisure carrier will withdraw all flights to three European destinations next year, reshaping its transatlantic network and opening capacity to rivals.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-01T19:50:02.345632+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/10/797-air-transat-airbus-a330-ross-howey-photo-_-shutterstock.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Air Transat Cancels All Flights To 3 European Destinations: See Full List Now",
-          "url": "https://simpleflying.com/air-transat-cancels-all-flights-to-3-european-destinations/",
-          "feed_url": "https://simpleflying.com/air-transat-cancels-all-flights-to-3-european-destinations/",
-          "published": "2026-12-01T17:01:19+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Alaska Airlines Revises Long‑Standing Slogan Amid Fleet Evolution",
-      "slug": "alaska-airlines-revises-long-standing-slogan-amid-fleet-evolution",
-      "url": "originals/alaska-airlines-revises-long-standing-slogan-amid-fleet-evolution.html",
-      "summary": "The carrier removed the word “All” from its nose‑deck tagline, shifting from “Proudly All Boeing” to “Proudly Boeing” as it integrates Hawaiian Airlines and expands its wide‑body fleet.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-01T19:50:14.540830+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795809860850.png",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Why Alaska Airlines Dropped \"Proudly All Boeing\" Even Though Airbus Jets Don't Wear Its Livery",
-          "url": "https://simpleflying.com/why-alaska-airlines-dropped-proudly-all-boeing-even-though-airbus-jets-dont-wear-livery/",
-          "feed_url": "https://simpleflying.com/why-alaska-airlines-dropped-proudly-all-boeing-even-though-airbus-jets-dont-wear-livery/",
-          "published": "2026-12-01T17:01:19+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Air Canada Deploys All-Business Jetz Airbus A320s on Select Commercial Routes",
-      "slug": "air-canada-deploys-all-business-jetz-airbus-a320s-on-select-commercial-routes",
-      "url": "originals/air-canada-deploys-all-business-jetz-airbus-a320s-on-select-commercial-routes.html",
-      "summary": "The airline's specialized charter division, typically reserved for sports teams and corporate clients, is appearing on scheduled commercial service this December.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-01T19:50:28.526331+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/air_canada_jetz_1920x1080.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Air Canada's 70-Seat Airbus A320s Are All-Business: All 4 Routes You Can Book",
-          "url": "https://simpleflying.com/air-canada-70-seat-a320s-all-business-4-routes-you-can-book/",
-          "feed_url": "https://simpleflying.com/air-canada-70-seat-a320s-all-business-4-routes-you-can-book/",
-          "published": "2026-12-01T16:32:36+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Aviation Week Launches Daily BCA Special Edition Newsletter Targeting Business‑Aviation Decision‑Makers",
-      "slug": "aviation-week-launches-daily-bca-special-edition-newsletter-targeting-business-avi",
-      "url": "originals/aviation-week-launches-daily-bca-special-edition-newsletter-targeting-business-avi.html",
-      "summary": "The new BCA Special Edition, distributed by Aviation Week, promises daily event recaps, executive commentary and partnership insights directly from industry shows, aiming to accelerate market awareness among business‑aviation stakeholders.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-01T19:50:34.710350+00:00",
-      "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1400&q=85",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Aviation Week",
-          "title": "BCA Special Edition Newsletter",
-          "url": "https://aviationweek.com/node/4740936",
-          "feed_url": "https://aviationweek.com/node/4740936",
-          "published": "2025-03-07T23:30:14+00:00"
-        }
-      ]
-    },
-    {
-      "title": "U.S. Military Awards Major Logistics and Technology Contracts in Early March 2017",
-      "slug": "u-s-military-awards-major-logistics-and-technology-contracts-in-early-march-2017",
-      "url": "originals/u-s-military-awards-major-logistics-and-technology-contracts-in-early-march-2017.html",
-      "summary": "A review of defense procurement activity reveals significant investments in KC-10 engine support and atmospheric sensing technology.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-01T19:51:40.830861+00:00",
-      "image": "https://images.unsplash.com/photo-1542296332-2e4473faf563?auto=format&fit=crop&w=1400&q=85",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Aviation Week",
-          "title": "Selected U.S. Military Contracts for the Week of March 6 - March 10, 2017",
-          "url": "https://aviationweek.com/selected-us-military-contracts-week-march-6-march-10-2017",
-          "feed_url": "https://aviationweek.com/selected-us-military-contracts-week-march-6-march-10-2017",
-          "published": "2017-03-15T01:41:00+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Aviation Week Highlights Product Realization Quiz Aimed at Aerospace and Defense Firms",
-      "slug": "aviation-week-highlights-product-realization-quiz-aimed-at-aerospace-and-defense-f",
-      "url": "originals/aviation-week-highlights-product-realization-quiz-aimed-at-aerospace-and-defense-f.html",
-      "summary": "The trade publication promotes a new interactive quiz that tests knowledge of product realization, describing it as a process‑driven approach spanning concept to delivery and offering participants a chance to win Amazon gift cards.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-01T19:51:43.950495+00:00",
-      "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1400&q=85",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Aviation Week",
-          "title": "Product Realization Pop Quiz",
-          "url": "https://aviationweek.com/aerospace/product-realization-pop-quiz-0",
-          "feed_url": "https://aviationweek.com/aerospace/product-realization-pop-quiz-0",
-          "published": "2016-04-18T17:42:07+00:00"
-        }
-      ]
-    },
-    {
-      "title": "SAS Drops Service to Seven Destinations Amid Hub‑Centric Strategy",
-      "slug": "sas-drops-service-to-seven-destinations-amid-hub-centric-strategy",
-      "url": "originals/sas-drops-service-to-seven-destinations-amid-hub-centric-strategy.html",
-      "summary": "Scandinavian Airlines (SAS) announced the removal of seven routes from its schedule, reflecting a shift toward Copenhagen and a broader fleet renewal, according to Simple Flying.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-30T12:08:40.179665+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1920px-se-rur_a320neo_sas_arn_02-1.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "SAS Cancels All Flights To 7 Destinations: See Full List Now",
-          "url": "https://simpleflying.com/sas-cancels-all-flights-to-7-destinations/",
-          "feed_url": "https://simpleflying.com/sas-cancels-all-flights-to-7-destinations/",
-          "published": "2026-11-30T12:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "The Engineering Complexity Gap: Modern Turbofans Versus 1940s Nuclear Technology",
-      "slug": "the-engineering-complexity-gap-modern-turbofans-versus-1940s-nuclear-technology",
-      "url": "originals/the-engineering-complexity-gap-modern-turbofans-versus-1940s-nuclear-technology.html",
-      "summary": "Aviation by Aarav examines the technical hurdles of modern high-bypass turbofan development compared to historical nuclear weapon design.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-30T12:11:40.290354+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795908436629.png",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Why Building A Turbofan Jet Engine Is Harder Than Building A Nuclear Bomb",
-          "url": "https://simpleflying.com/why-building-turbofan-jet-engine-harder-building-nuclear-bomb/",
-          "feed_url": "https://simpleflying.com/why-building-turbofan-jet-engine-harder-building-nuclear-bomb/",
-          "published": "2026-11-30T12:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Simple Flying pits CFM LEAP against Pratt & Whitney GTF in new engine power showdown",
-      "slug": "simple-flying-pits-cfm-leap-against-pratt-whitney-gtf-in-new-engine-power-showdown",
-      "url": "originals/simple-flying-pits-cfm-leap-against-pratt-whitney-gtf-in-new-engine-power-showdown.html",
-      "summary": "A Simple Flying video promises a side‑by‑side look at engineering traits, thrust output and airline motivations for choosing between the two leading narrow‑body powerplants.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-30T12:11:43.524703+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/92_lh_engine-more-power-cfm-leap-pratt-whitney-gtf_h_site-copy.jpg",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "CFM LEAP vs Pratt & Whitney GTF: Which Engine Is REALLY More Powerful?",
-          "url": "https://simpleflying.com/video/cfm-leap-vs-pratt-whitney-gtf-which-engine-is-really-more-powerful/",
-          "feed_url": "https://simpleflying.com/video/cfm-leap-vs-pratt-whitney-gtf-which-engine-is-really-more-powerful/",
-          "published": "2026-11-30T12:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Emirates’ 777X Programme: Why the Dubai Carrier Leads Global Orders",
-      "slug": "emirates-777x-programme-why-the-dubai-carrier-leads-global-orders",
-      "url": "originals/emirates-777x-programme-why-the-dubai-carrier-leads-global-orders.html",
-      "summary": "Simple Flying reports that Emirates has secured 270 Boeing 777X aircraft – more than double any rival – as part of a long‑term strategy to replace its aging 777‑300ERs and the out‑of‑production A380s, while also becoming the biggest customer for GE’s GE9X engine.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-30T12:11:47.260385+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795790642104.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "The Real Reason Emirates Has Ordered More Boeing 777Xs Than Any Other Airline",
-          "url": "https://simpleflying.com/real-reason-emirates-ordered-more-boeing-777xs-any-other-airline/",
-          "feed_url": "https://simpleflying.com/real-reason-emirates-ordered-more-boeing-777xs-any-other-airline/",
-          "published": "2026-11-30T09:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Jetstar to End Melbourne‑Singapore Dreamliner Service and Exit Singapore by Mid‑2027",
-      "slug": "jetstar-to-end-melbourne-singapore-dreamliner-service-and-exit-singapore-by-mid-20",
-      "url": "originals/jetstar-to-end-melbourne-singapore-dreamliner-service-and-exit-singapore-by-mid-20.html",
-      "summary": "The Australian low‑cost carrier will cease its eight‑hour Melbourne‑Changi flights in July 2027 and withdraw all Singapore operations by May 2027, ending a decade‑long presence at the hub.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-30T12:11:50.628964+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/jetstar-boeing-787-8-flying-into-melbourne.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Jetstar Airways Axes 8-Hour Nonstop Route From Australia: See Map Now",
-          "url": "https://simpleflying.com/jetstar-axes-8-hour-nonstop-route-from-australia/",
-          "feed_url": "https://simpleflying.com/jetstar-axes-8-hour-nonstop-route-from-australia/",
-          "published": "2026-11-30T07:59:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Heathrow’s 2026 fee structure makes passenger numbers the biggest cost for Boeing 777 arrivals",
-      "slug": "heathrow-s-2026-fee-structure-makes-passenger-numbers-the-biggest-cost-for-boeing-",
-      "url": "originals/heathrow-s-2026-fee-structure-makes-passenger-numbers-the-biggest-cost-for-boeing-.html",
-      "summary": "Simple Flying explains how the UK capital’s airport charges go beyond traditional landing fees, with passenger‑related fees dwarfing aircraft movement costs for long‑haul 777s.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-30T12:11:56.963152+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795909031894.png",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Here's How Much London Heathrow Charges Airlines To Land A Boeing 777",
-          "url": "https://simpleflying.com/heres-how-much-london-heathrow-charges-airlines-to-land-a-boeing-777/",
-          "feed_url": "https://simpleflying.com/heres-how-much-london-heathrow-charges-airlines-to-land-a-boeing-777/",
-          "published": "2026-11-30T06:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Defining the World's Busiest Airbus A320: Frequency Versus Flight Duration",
-      "slug": "defining-the-world-s-busiest-airbus-a320-frequency-versus-flight-duration",
-      "url": "originals/defining-the-world-s-busiest-airbus-a320-frequency-versus-flight-duration.html",
-      "summary": "Aviation data analysis reveals that the title of 'busiest' Airbus A320 depends heavily on whether one prioritizes high-frequency short-haul cycles or extended airborne endurance.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-30T12:12:09.590180+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795617843867.png",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Who Operates The World's Busiest Airbus A320? It Might Not Be Who You Think",
-          "url": "https://simpleflying.com/who-operates-worlds-busiest-airbus-a320/",
-          "feed_url": "https://simpleflying.com/who-operates-worlds-busiest-airbus-a320/",
-          "published": "2026-11-30T02:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Airbus A321neo’s Cabin Flex pushes certified capacity to 244 seats, but airlines stall at 240",
-      "slug": "airbus-a321neo-s-cabin-flex-pushes-certified-capacity-to-244-seats-but-airlines-st",
-      "url": "originals/airbus-a321neo-s-cabin-flex-pushes-certified-capacity-to-244-seats-but-airlines-st.html",
-      "summary": "Simple Flying reports that Airbus’ Cabin Flex redesign raises the A321neo’s maximum certification to 244 passengers, yet operational layouts top out at 240 due to evacuation rules, cabin ergonomics and airline economics.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-30T12:12:23.367262+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795731750384-1.jpg",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "The Airbus A321neo Seats Up To 244 Passengers With Cabin Flex, But Will Airlines Ever Fly That Many?",
-          "url": "https://simpleflying.com/airbus-a321neo-seats-244-passengers-cabin-flex-airlines-ever-fly-many/",
-          "feed_url": "https://simpleflying.com/airbus-a321neo-seats-244-passengers-cabin-flex-airlines-ever-fly-many/",
-          "published": "2026-11-30T01:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "The Safety Logic Behind Firm Aircraft Touchdowns",
-      "slug": "the-safety-logic-behind-firm-aircraft-touchdowns",
-      "url": "originals/the-safety-logic-behind-firm-aircraft-touchdowns.html",
-      "summary": "While passengers often equate a smooth landing with pilot skill, aviation experts emphasize that a firm touchdown is frequently a deliberate and necessary safety measure.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-30T12:12:39.963004+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/03/pilots-land.jpg",
-      "category": "Safety",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Why Pilots Sometimes Land Hard On Purpose",
-          "url": "https://simpleflying.com/why-pilots-sometimes-land-hard-on-purpose/",
-          "feed_url": "https://simpleflying.com/why-pilots-sometimes-land-hard-on-purpose/",
-          "published": "2026-11-30T00:30:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Austrian Airlines’ Final Boeing 767‑300ERs Operate Sole Vienna‑Washington Route",
-      "slug": "austrian-airlines-final-boeing-767-300ers-operate-sole-vienna-washington-route",
-      "url": "originals/austrian-airlines-final-boeing-767-300ers-operate-sole-vienna-washington-route.html",
-      "summary": "The carrier’s remaining 767‑300ERs, tail numbers OE‑LAE and OE‑LAY, sustain a single daily transatlantic service to Washington Dulles, with retirement slated for December 2026.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-29T10:53:36.039974+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/1795371559617.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Austrian Airlines’ Last Boeing 767s: Where To Track Them Before They Retire",
-          "url": "https://simpleflying.com/austrian-airlines-last-boeing-767s-track/",
-          "feed_url": "https://simpleflying.com/austrian-airlines-last-boeing-767s-track/",
-          "published": "2026-11-29T08:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Qantas Boeing 787‑9 Returns to Melbourne After Debris Detected on Take‑off Runway",
-      "slug": "qantas-boeing-787-9-returns-to-melbourne-after-debris-detected-on-take-off-runway",
-      "url": "originals/qantas-boeing-787-9-returns-to-melbourne-after-debris-detected-on-take-off-runway.html",
-      "summary": "A Melbourne‑Dallas service (QF21) turned back after an airside safety vehicle spotted runway debris that investigators linked to the departing Dreamliner, prompting an eight‑hour flight that ended with the aircraft grounded for checks.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-29T10:53:38.561438+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/qantas-boeing-787-9-on-approach.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Dallas-Bound Qantas Boeing 787 Flies 8.5 Hours To Nowhere After Shedding Debris On Takeoff",
-          "url": "https://simpleflying.com/qantas-boeing-787-dallas-flight-to-nowhere-shedding-runway-debris/",
-          "feed_url": "https://simpleflying.com/qantas-boeing-787-dallas-flight-to-nowhere-shedding-runway-debris/",
-          "published": "2026-11-29T06:45:30+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Iberia and Aer Lingus Deploy A321LR/XLR on Long‑Haul Transatlantic Routes in 2026",
-      "slug": "iberia-and-aer-lingus-deploy-a321lr-xlr-on-long-haul-transatlantic-routes-in-2026",
-      "url": "originals/iberia-and-aer-lingus-deploy-a321lr-xlr-on-long-haul-transatlantic-routes-in-2026.html",
-      "summary": "European carriers are using Airbus’s narrow‑body A321LR and A321XLR to open nonstop services from Spain and Ireland to major U.S. gateways, with Iberia targeting hub airports and Aer Lingus focusing on underserved markets, according to Simple Flying.",
-      "source": "Aviation by Aarav",
-      "published": "2026-11-29T10:53:41.691654+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/our-aircraft-a321-neo-lr-banner.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "The Impressive Nonstop Transatlantic US Legs European Airlines Are Deploying Their A321LRs & XLRs On In 2026",
-          "url": "https://simpleflying.com/impressive-transatlantic-us-legs-european-airlines-deploying-airbus-a321lr-xlrs-on-2026/",
-          "feed_url": "https://simpleflying.com/impressive-transatlantic-us-legs-european-airlines-deploying-airbus-a321lr-xlrs-on-2026/",
-          "published": "2026-11-29T05:00:17+00:00"
         }
       ]
     }
