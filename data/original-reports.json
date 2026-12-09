@@ -1,6 +1,266 @@
 {
-  "updated": "2026-12-08T13:42:18.900108+00:00",
+  "updated": "2026-12-09T15:23:43.759499+00:00",
   "articles": [
+    {
+      "title": "Air Canada to Launch First Boeing 787‑10 Services from Toronto to London",
+      "slug": "air-canada-to-launch-first-boeing-787-10-services-from-toronto-to-london",
+      "url": "originals/air-canada-to-launch-first-boeing-787-10-services-from-toronto-to-london.html",
+      "summary": "Canada’s flag carrier has announced its inaugural routes for the 332‑seat Boeing 787‑10, slated to begin in February 2027 with daily flights between Toronto and London Heathrow.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-09T15:22:05.954792+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/air-canada-787-10-on-the-ground-mock-up1.jpeg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Air Canada Adds 1st-Ever Boeing 787-10 Routes: See Full List Now",
+          "url": "https://simpleflying.com/air-canada-adds-1st-ever-boeing-787-10-routes/",
+          "feed_url": "https://simpleflying.com/air-canada-adds-1st-ever-boeing-787-10-routes/",
+          "published": "2026-12-09T15:00:18+00:00"
+        }
+      ]
+    },
+    {
+      "title": "European Airport Fees per A320neo Passenger Reveal Wide Gaps, Simple Flying Reports",
+      "slug": "european-airport-fees-per-a320neo-passenger-reveal-wide-gaps-simple-flying-reports",
+      "url": "originals/european-airport-fees-per-a320neo-passenger-reveal-wide-gaps-simple-flying-reports.html",
+      "summary": "Simple Flying’s analysis of GP Aviation Intelligence data shows Budapest charging the highest total turnaround fee for an A320neo, while Lisbon records the lowest, highlighting cost disparities across eight major European hubs.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-09T15:22:09.466197+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796067603481.png",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "8 European Airports Ranked By Airline Charges Per Passenger",
+          "url": "https://simpleflying.com/8-european-airports-airline-charged-passenger-budapest-biggest-turnaround-top-list/",
+          "feed_url": "https://simpleflying.com/8-european-airports-airline-charged-passenger-budapest-biggest-turnaround-top-list/",
+          "published": "2026-12-09T15:00:18+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Emirates to Operate One‑Off A380 Service to Brussels, Belgium’s 111th Busiest Airport",
+      "slug": "emirates-to-operate-one-off-a380-service-to-brussels-belgium-s-111th-busiest-airpo",
+      "url": "originals/emirates-to-operate-one-off-a380-service-to-brussels-belgium-s-111th-busiest-airpo.html",
+      "summary": "The UAE carrier will deploy an Airbus A380 on a single Dubai‑Brussels run on 10 March 2027, marking its third special visit to the European hub.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-09T15:22:12.784040+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/786-emirates-airbus-a380-kamilpetran-_-shutterstock-1.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Emirates Unveils Rare A380 Flight To World's 111th-Busiest Airport: See Map Now",
+          "url": "https://simpleflying.com/emirates-unveils-rare-a380-flight-to-worlds-111th-busiest-airport/",
+          "feed_url": "https://simpleflying.com/emirates-unveils-rare-a380-flight-to-worlds-111th-busiest-airport/",
+          "published": "2026-12-09T14:31:19+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Software Outage Disrupts Japanese Air Travel, Affecting 15,000 JAL Passengers",
+      "slug": "software-outage-disrupts-japanese-air-travel-affecting-15-000-jal-passengers",
+      "url": "originals/software-outage-disrupts-japanese-air-travel-affecting-15-000-jal-passengers.html",
+      "summary": "A technical failure in Amadeus systems caused widespread delays and cancellations across Japan's major carriers, though officials confirm the incident was not a security breach.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-09T15:22:25.091883+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/406-japan-airlines-boeing-777-300-fasttailwind-_-shutterstock.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "15,000 JAL Flyers Hit As Software Glitch Triggers Chaos At Japanese Airports",
+          "url": "https://simpleflying.com/japan-flight-disruption-cancelations-amadeus-software-issue/",
+          "feed_url": "https://simpleflying.com/japan-flight-disruption-cancelations-amadeus-software-issue/",
+          "published": "2026-12-09T14:28:05+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Malaysia Airlines Signs Deal for Up to 16 Boeing 787‑10 Dreamliners, Plans A350 Phase‑out",
+      "slug": "malaysia-airlines-signs-deal-for-up-to-16-boeing-787-10-dreamliners-plans-a350-pha",
+      "url": "originals/malaysia-airlines-signs-deal-for-up-to-16-boeing-787-10-dreamliners-plans-a350-pha.html",
+      "summary": "Simple Flying reports that Malaysia Airlines has agreed to purchase ten firm 787‑10 aircraft with six additional options, targeting deliveries from 2032‑2035 and selecting Rolls‑Royce Trent 1000 engines, while signalling an early retirement of its A350 fleet.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-09T15:22:28.740407+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/787-malaysia.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Retiring A350s Already!? Malaysia Airlines Chooses Dreamliners For Next Widebodies",
+          "url": "https://simpleflying.com/video/retiring-a350s-already-malaysia-airlines-chooses-dreamliners-for-next-widebodies/",
+          "feed_url": "https://simpleflying.com/video/retiring-a350s-already-malaysia-airlines-chooses-dreamliners-for-next-widebodies/",
+          "published": "2026-12-09T13:29:20+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Frontier Airlines Shifts Strategy: From High-Density Economy to Premium Offerings",
+      "slug": "frontier-airlines-shifts-strategy-from-high-density-economy-to-premium-offerings",
+      "url": "originals/frontier-airlines-shifts-strategy-from-high-density-economy-to-premium-offerings.html",
+      "summary": "As the carrier prepares to introduce its first-ever first-class cabin, it balances a legacy of ultra-low-cost efficiency with new passenger comfort initiatives.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-09T15:22:41.360700+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796249082687.png",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Tight Fit? Frontier Airlines Flies Its Airbus A320neos With 186 Seats & No Recline",
+          "url": "https://simpleflying.com/frontier-airlines-flies-airbus-a320neos-186-seats-no-recline/",
+          "feed_url": "https://simpleflying.com/frontier-airlines-flies-airbus-a320neos-186-seats-no-recline/",
+          "published": "2026-12-09T13:24:59+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Flight Attendants Identify First‑Time Flyers by Subtle Behaviors, Report Says",
+      "slug": "flight-attendants-identify-first-time-flyers-by-subtle-behaviors-report-says",
+      "url": "originals/flight-attendants-identify-first-time-flyers-by-subtle-behaviors-report-says.html",
+      "summary": "Cabin crew rely on a handful of observable cues—such as boarding‑pass handling, seat‑belt habits and seat‑finding struggles—to recognize passengers on their inaugural flight and offer extra assistance.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-09T15:22:44.445426+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1795907562513.png",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "5 Tell-Tale Signs Flight Attendants Notice When Its A Passenger's 1st Time Flying",
+          "url": "https://simpleflying.com/5-tell-tale-signs-flight-attendants-notice-passenger-1st-time-flying/",
+          "feed_url": "https://simpleflying.com/5-tell-tale-signs-flight-attendants-notice-passenger-1st-time-flying/",
+          "published": "2026-12-09T12:31:49+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Qantas Expands Capacity on Sydney-Bengaluru Route Amid Growing India-Australia Demand",
+      "slug": "qantas-expands-capacity-on-sydney-bengaluru-route-amid-growing-india-australia-dem",
+      "url": "originals/qantas-expands-capacity-on-sydney-bengaluru-route-amid-growing-india-australia-dem.html",
+      "summary": "The Australian flag carrier is set to increase capacity by 42% on its long-haul service to India's tech hub, supported by a strategic partnership with IndiGo.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-09T15:22:56.338380+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/qantas-a330-200-awaiting-take-off-from-sydney-enhanced_cropped-1.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Qantas' Surprising 12-Hour Nonstop Australia Flights: Why This Route Exists",
+          "url": "https://simpleflying.com/qantas-surprising-12-hour-nonstop-flights/",
+          "feed_url": "https://simpleflying.com/qantas-surprising-12-hour-nonstop-flights/",
+          "published": "2026-12-09T11:00:19+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Albert Whitted Airport Highlights Simple Flying’s Survey of America’s Ten Oldest Continuously Operating Airfields",
+      "slug": "albert-whitted-airport-highlights-simple-flying-s-survey-of-america-s-ten-oldest-c",
+      "url": "originals/albert-whitted-airport-highlights-simple-flying-s-survey-of-america-s-ten-oldest-c.html",
+      "summary": "Simple Flying’s Dec 9, 2026 feature ranks ten U.S. airports that have operated without interruption since the pioneer era; the article’s only detailed profile is of St. Petersburg’s Albert Whitted Airport, opened in 1929 and still serving general aviation today.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-09T15:23:00.049524+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2025/11/the-united-states-10-oldest-airports-still-in-operation.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "The United States' 10 Oldest Airports Still In Operation",
+          "url": "https://simpleflying.com/us-oldest-airports-operational-today/",
+          "feed_url": "https://simpleflying.com/us-oldest-airports-operational-today/",
+          "published": "2026-12-09T10:16:18+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Runway Incursion Incident Reported at New York JFK Involving Delta and American Airlines Aircraft",
+      "slug": "runway-incursion-incident-reported-at-new-york-jfk-involving-delta-and-american-ai",
+      "url": "originals/runway-incursion-incident-reported-at-new-york-jfk-involving-delta-and-american-ai.html",
+      "summary": "A Delta Connection regional jet halted its crossing of a runway after an American Airlines Airbus A321 was cleared for takeoff on the same strip shortly thereafter.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-09T15:23:12.555496+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/079-american-airlines-airbus-a321-_-wikipedia.jpg",
+      "category": "Safety",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "American A321 Cleared For Takeoff 22 Seconds After Delta Jet Told To Cross Same JFK Runway",
+          "url": "https://simpleflying.com/american-a321-cleared-takeoff-22-seconds-delta-jfk-runway/",
+          "feed_url": "https://simpleflying.com/american-a321-cleared-takeoff-22-seconds-delta-jfk-runway/",
+          "published": "2026-12-09T09:39:18+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Aviation Week Announces BCA Special Edition Newsletter Targeting Business Aviation Event Attendees",
+      "slug": "aviation-week-announces-bca-special-edition-newsletter-targeting-business-aviation",
+      "url": "originals/aviation-week-announces-bca-special-edition-newsletter-targeting-business-aviation.html",
+      "summary": "The trade publication introduces a daily, show‑floor‑focused newsletter aimed at delivering real‑time recaps, executive insights and partnership news to business aviation professionals during industry events.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-09T15:23:25.561290+00:00",
+      "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1400&q=85",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Aviation Week",
+          "title": "BCA Special Edition Newsletter",
+          "url": "https://aviationweek.com/node/4740936",
+          "feed_url": "https://aviationweek.com/node/4740936",
+          "published": "2025-03-07T23:30:14+00:00"
+        }
+      ]
+    },
+    {
+      "title": "U.S. Military Awards Multi‑Billion Dollar Contracts for Engine Support, Atmospheric Sensing, and Naval Aircraft Services",
+      "slug": "u-s-military-awards-multi-billion-dollar-contracts-for-engine-support-atmospheric-",
+      "url": "originals/u-s-military-awards-multi-billion-dollar-contracts-for-engine-support-atmospheric-.html",
+      "summary": "Aviation Week reports that the Army, Air Force and Navy announced contracts worth over $1.06 billion during the week of March 6‑10 2017, covering a new atmospheric system, KC‑10 engine logistics and naval aircraft support.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-09T15:23:32.123886+00:00",
+      "image": "https://images.unsplash.com/photo-1542296332-2e4473faf563?auto=format&fit=crop&w=1400&q=85",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Aviation Week",
+          "title": "Selected U.S. Military Contracts for the Week of March 6 - March 10, 2017",
+          "url": "https://aviationweek.com/selected-us-military-contracts-week-march-6-march-10-2017",
+          "feed_url": "https://aviationweek.com/selected-us-military-contracts-week-march-6-march-10-2017",
+          "published": "2017-03-15T01:41:00+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Evaluating Product Realization Strategies in Aerospace Manufacturing",
+      "slug": "evaluating-product-realization-strategies-in-aerospace-manufacturing",
+      "url": "originals/evaluating-product-realization-strategies-in-aerospace-manufacturing.html",
+      "summary": "Aviation Week explores the integration of manufacturing processes into the early development lifecycle to enhance program execution.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-09T15:23:43.759001+00:00",
+      "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1400&q=85",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Aviation Week",
+          "title": "Product Realization Pop Quiz",
+          "url": "https://aviationweek.com/aerospace/product-realization-pop-quiz-0",
+          "feed_url": "https://aviationweek.com/aerospace/product-realization-pop-quiz-0",
+          "published": "2016-04-18T17:42:07+00:00"
+        }
+      ]
+    },
     {
       "title": "FAA Issues Immediate Ban on A220 Takeoffs in Freezing Fog Over Engine Stall Concerns",
       "slug": "faa-issues-immediate-ban-on-a220-takeoffs-in-freezing-fog-over-engine-stall-concer",
@@ -1738,266 +1998,6 @@
           "url": "https://www.flightglobal.com/aerospace/2026/12/envelope-expansion-and-kits-keep-kopter-busy-as-aw09-closes-on-certification/",
           "feed_url": "https://www.flightglobal.com/aerospace/2026/12/envelope-expansion-and-kits-keep-kopter-busy-as-aw09-closes-on-certification/",
           "published": "2026-12-02T14:14:03+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Milestone Aviation and Airbus Helicopters Sign First‑of‑Its‑Kind Leasing Support Framework",
-      "slug": "milestone-aviation-and-airbus-helicopters-sign-first-of-its-kind-leasing-support-f",
-      "url": "originals/milestone-aviation-and-airbus-helicopters-sign-first-of-its-kind-leasing-support-f.html",
-      "summary": "A new global agreement unveiled at the European Rotors show aims to standardise power‑by‑the‑hour services across Milestone’s fleet of more than 100 Airbus helicopters, simplifying support for lessors and operators alike.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-03T01:00:49.596319+00:00",
-      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/Milestone_Air-Center-H225-c-Air-Center-Helicopters-480x360.jpg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "FlightGlobal",
-          "title": "Milestone and Airbus Helicopters ink leasing support deal",
-          "url": "https://www.flightglobal.com/aerospace/2026/12/milestone-and-airbus-helicopters-ink-leasing-support-deal/",
-          "feed_url": "https://www.flightglobal.com/aerospace/2026/12/milestone-and-airbus-helicopters-ink-leasing-support-deal/",
-          "published": "2026-12-02T12:54:03+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Isar Aerospace Announces Development of Heavy-Lift Launch Vehicle",
-      "slug": "isar-aerospace-announces-development-of-heavy-lift-launch-vehicle",
-      "url": "originals/isar-aerospace-announces-development-of-heavy-lift-launch-vehicle.html",
-      "summary": "German space firm targets five-year timeline for new 50-tonne capacity rocket to address global launch market constraints.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-03T01:01:04.746406+00:00",
-      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/Isar-aerospace-480x359.jpg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "FlightGlobal",
-          "title": "Isar Aerospace to develop heavy-lift launch vehicle to fly within five years",
-          "url": "https://www.flightglobal.com/space/2026/12/isar-aerospace-to-develop-heavy-lift-launch-vehicle-to-fly-within-five-years/",
-          "feed_url": "https://www.flightglobal.com/space/2026/12/isar-aerospace-to-develop-heavy-lift-launch-vehicle-to-fly-within-five-years/",
-          "published": "2026-12-02T12:34:38+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Slovakia to acquire three Airbus H215 helicopters for firefighting and civil protection",
-      "slug": "slovakia-to-acquire-three-airbus-h215-helicopters-for-firefighting-and-civil-prote",
-      "url": "originals/slovakia-to-acquire-three-airbus-h215-helicopters-for-firefighting-and-civil-prote.html",
-      "summary": "Bratislava will use EU rescEU funds to add three H215 rotorcraft to its interior ministry fleet, aiming to boost response capacity for wildfires, floods and mass‑evacuation missions.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-03T01:01:08.136696+00:00",
-      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/H215-firefighting-scaled-e1796212014179-480x342.jpg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "FlightGlobal",
-          "title": "Slovakia to splash out on firefighting-equipped H215 helicopters",
-          "url": "https://www.flightglobal.com/aerospace/2026/12/slovakia-to-splash-out-on-firefighting-equipped-h215-helicopters/",
-          "feed_url": "https://www.flightglobal.com/aerospace/2026/12/slovakia-to-splash-out-on-firefighting-equipped-h215-helicopters/",
-          "published": "2026-12-02T11:58:01+00:00"
-        }
-      ]
-    },
-    {
-      "title": "EHang Advances VT35 eVTOL Development with Ongoing Flight Testing",
-      "slug": "ehang-advances-vt35-evtol-development-with-ongoing-flight-testing",
-      "url": "originals/ehang-advances-vt35-evtol-development-with-ongoing-flight-testing.html",
-      "summary": "The Chinese manufacturer moves toward a December 2025 public debut for its new two-seat autonomous lift-plus-cruise aircraft.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-03T01:01:19.908760+00:00",
-      "image": "https://images.unsplash.com/photo-1506947411487-a56738267384?auto=format&fit=crop&w=1400&q=85",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Aviation Week",
-          "title": "EHang VT35",
-          "url": "https://aviationweek.com/node/4780076",
-          "feed_url": "https://aviationweek.com/node/4780076",
-          "published": "2025-07-29T08:58:34+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Diamond Aircraft Unveils Lift‑and‑Cruise eVTOL V.MO at Zhuhai Airshow",
-      "slug": "diamond-aircraft-unveils-lift-and-cruise-evtol-v-mo-at-zhuhai-airshow",
-      "url": "originals/diamond-aircraft-unveils-lift-and-cruise-evtol-v-mo-at-zhuhai-airshow.html",
-      "summary": "The V.MO, a five‑seat electric vertical‑take‑off and landing aircraft developed by Diamond Aircraft Industries GmbH, combines distributed propulsion with a twin‑boom layout, but certification timelines remain undefined.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-03T01:01:26.329798+00:00",
-      "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1400&q=85",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Aviation Week",
-          "title": "Diamond V.MO",
-          "url": "https://aviationweek.com/node/4773341",
-          "feed_url": "https://aviationweek.com/node/4773341",
-          "published": "2025-07-02T09:55:06+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Zero Gravity Unveils ZG-T6 Tiltrotor eVTOL Concept",
-      "slug": "zero-gravity-unveils-zg-t6-tiltrotor-evtol-concept",
-      "url": "originals/zero-gravity-unveils-zg-t6-tiltrotor-evtol-concept.html",
-      "summary": "The Chinese manufacturer targets a 2028 entry-to-service for its six-passenger electric vertical takeoff and landing aircraft.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-03T01:01:38.174832+00:00",
-      "image": "https://images.unsplash.com/photo-1506947411487-a56738267384?auto=format&fit=crop&w=1400&q=85",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Aviation Week",
-          "title": "Zero Gravity ZG-T6",
-          "url": "https://aviationweek.com/node/4773331",
-          "feed_url": "https://aviationweek.com/node/4773331",
-          "published": "2025-07-02T09:51:25+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Allegiant Air Deploys Boeing 737 MAX 8‑200 on 40 Seasonal Routes",
-      "slug": "allegiant-air-deploys-boeing-737-max-8-200-on-40-seasonal-routes",
-      "url": "originals/allegiant-air-deploys-boeing-737-max-8-200-on-40-seasonal-routes.html",
-      "summary": "The Las‑Vegas carrier will operate 995 flights between December 2026 and March 2027, adding nearly 189,000 seats on routes that previously used Airbus A319/A320 aircraft, according to Simple Flying.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-01T19:49:05.490718+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/allegiant-air-boeing-737-max.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Allegiant Air Adds 40 New Boeing 737 MAX Routes: See Full List Now",
-          "url": "https://simpleflying.com/allegiant-air-adds-40-new-737-max-8-routes/",
-          "feed_url": "https://simpleflying.com/allegiant-air-adds-40-new-737-max-8-routes/",
-          "published": "2026-12-01T19:30:19+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Airbus A321neo’s Stretch Design Increases Tail‑Strike Risk, Simple Flying Reports",
-      "slug": "airbus-a321neo-s-stretch-design-increases-tail-strike-risk-simple-flying-reports",
-      "url": "originals/airbus-a321neo-s-stretch-design-increases-tail-strike-risk-simple-flying-reports.html",
-      "summary": "An analysis of Simple Flying’s findings shows the stretched A321neo is more prone to tail strikes than its predecessors and rivals, with Boeing employing physical safeguards on comparable 737 models.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-01T19:49:08.588668+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/airbus-a321neo-1.png",
-      "category": "Safety",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Why The Airbus A321neo Can Tail Strike Easier Compared To Other Aircraft Of Its Size",
-          "url": "https://simpleflying.com/why-airbus-a321neo-tail-strike-easier-compared-other-aircraft-size/",
-          "feed_url": "https://simpleflying.com/why-airbus-a321neo-tail-strike-easier-compared-other-aircraft-size/",
-          "published": "2026-12-01T19:30:19+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Qantas 787‑9 Dreamliner Returns to Sydney After 6½‑Hour Flight to Nowhere",
-      "slug": "qantas-787-9-dreamliner-returns-to-sydney-after-6-hour-flight-to-nowhere",
-      "url": "originals/qantas-787-9-dreamliner-returns-to-sydney-after-6-hour-flight-to-nowhere.html",
-      "summary": "A Qantas Boeing 787‑9 operating flight QF27 from Sydney to Santiago aborted its trans‑Pacific leg on Dec 1, 2026, after a mechanical issue forced a return to Sydney, marking the airline’s second lengthy “flight to nowhere” in four days.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-01T19:49:12.072153+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2640424999_cropped.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Not Again: Santiago-Bound Qantas Boeing 787 Flies 6.5 Hours To Nowhere For 2nd Time In 4 Days",
-          "url": "https://simpleflying.com/qantas-boeing-787-santiago-flight-to-nowhere-2nd-time-4-days/",
-          "feed_url": "https://simpleflying.com/qantas-boeing-787-santiago-flight-to-nowhere-2nd-time-4-days/",
-          "published": "2026-12-01T19:07:52+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Delta to Reinstate Boston‑Reykjavik Service, Creating Shortest U.S. Transatlantic Route",
-      "slug": "delta-to-reinstate-boston-reykjavik-service-creating-shortest-u-s-transatlantic-ro",
-      "url": "originals/delta-to-reinstate-boston-reykjavik-service-creating-shortest-u-s-transatlantic-ro.html",
-      "summary": "Delta Air Lines will launch daily Boston‑Keflavik flights on 12 April 2027, reviving a 2021‑era Boeing 757‑200 service and establishing the shortest transatlantic sector among U.S. carriers, according to Simple Flying.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-01T19:49:15.534381+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/10/delta-air-lines-boeing-757-1.png",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Delta Air Lines Unveils Shortest Transatlantic Flights In 6 Years: See Map Now",
-          "url": "https://simpleflying.com/delta-air-lines-unveils-shortest-transatlantic-flights-for-6-years/",
-          "feed_url": "https://simpleflying.com/delta-air-lines-unveils-shortest-transatlantic-flights-for-6-years/",
-          "published": "2026-12-01T19:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Evaluating Premium Transpacific Travel: A Focus on All Nippon Airways",
-      "slug": "evaluating-premium-transpacific-travel-a-focus-on-all-nippon-airways",
-      "url": "originals/evaluating-premium-transpacific-travel-a-focus-on-all-nippon-airways.html",
-      "summary": "As ultra-long-haul routes demand higher standards of comfort, carriers are reimagining the business class cabin as a private, residential space.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-01T19:49:35.041506+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/04/5-airlines-with-the-world-s-best-business-class-seats-for-transpacific-flights.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "5 Airlines With The World's Best Business Class Seats For Transpacific Flights",
-          "url": "https://simpleflying.com/5-airlines-with-worlds-best-business-class-seats-for-transpacific-flights/",
-          "feed_url": "https://simpleflying.com/5-airlines-with-worlds-best-business-class-seats-for-transpacific-flights/",
-          "published": "2026-12-01T18:31:20+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Cathay Pacific to Open First East Coast Lounge at JFK Terminal 6 on Dec 15, 2026",
-      "slug": "cathay-pacific-to-open-first-east-coast-lounge-at-jfk-terminal-6-on-dec-15-2026",
-      "url": "originals/cathay-pacific-to-open-first-east-coast-lounge-at-jfk-terminal-6-on-dec-15-2026.html",
-      "summary": "The Hong‑Kong carrier will shift from Terminal 8 to the newly built Terminal 6, debuting a premium lounge and dedicated check‑in podium for its top‑tier passengers.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-01T19:49:38.572929+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/cathay-pacific-jfk-lounge_1-credit-cathay-1.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Cathay Pacific Unveils 1st-Ever NYC Lounge Ahead Of JFK Terminal 6 Move In 2 Weeks",
-          "url": "https://simpleflying.com/cathay-pacific-1st-ever-nyc-lounge-jfk-terminal-6-move-2-weeks/",
-          "feed_url": "https://simpleflying.com/cathay-pacific-1st-ever-nyc-lounge-jfk-terminal-6-move-2-weeks/",
-          "published": "2026-12-01T18:01:19+00:00"
-        }
-      ]
-    },
-    {
-      "title": "FedEx Secures First US Order for Boeing 777X Freighter",
-      "slug": "fedex-secures-first-us-order-for-boeing-777x-freighter",
-      "url": "originals/fedex-secures-first-us-order-for-boeing-777x-freighter.html",
-      "summary": "The logistics giant plans to modernize its long-haul fleet with an order for eight 777-8F aircraft and eight additional 777 freighters.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-01T19:49:55.934978+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/04/breaking-news.jpg",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Breaking: Boeing Lands First US 777X Order",
-          "url": "https://simpleflying.com/boeing-lands-first-us-777x-order/",
-          "feed_url": "https://simpleflying.com/boeing-lands-first-us-777x-order/",
-          "published": "2026-12-01T17:45:36+00:00"
         }
       ]
     }
