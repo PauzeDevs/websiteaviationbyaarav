@@ -1,6 +1,246 @@
 {
-  "updated": "2026-12-10T17:19:34.716745+00:00",
+  "updated": "2026-12-11T18:37:08.243426+00:00",
   "articles": [
+    {
+      "title": "Southwest Airlines Mulls Introduction of True First‑Class Cabin Within Two Years, CEO Indicates",
+      "slug": "southwest-airlines-mulls-introduction-of-true-first-class-cabin-within-two-years-c",
+      "url": "originals/southwest-airlines-mulls-introduction-of-true-first-class-cabin-within-two-years-c.html",
+      "summary": "Southwest CEO Bob Jordan told a New York aviation forum that a decision on adding a premium cabin could be reached within 24 months, though no commitment has been made and details remain undefined.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-11T18:35:15.400227+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797008395862.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Southwest Airlines Could Decide On Introducing A “True First Class” In 2 Years, CEO Says",
+          "url": "https://simpleflying.com/southwest-airlines-decide-introducing-true-first-class-2-years-ceo/",
+          "feed_url": "https://simpleflying.com/southwest-airlines-decide-introducing-true-first-class-2-years-ceo/",
+          "published": "2026-12-11T17:57:21+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Singapore Changi Airport Hit by Data Breach Exposing Passport Details of 1.7 Million Passengers",
+      "slug": "singapore-changi-airport-hit-by-data-breach-exposing-passport-details-of-1-7-milli",
+      "url": "originals/singapore-changi-airport-hit-by-data-breach-exposing-passport-details-of-1-7-milli.html",
+      "summary": "The airport confirmed a cyber‑attack detected on Dec 6, 2026, but said operations and flight safety remain unaffected while urging travelers to stay alert for phishing and identity‑theft attempts.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-11T18:35:18.477454+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/changi_airport_singapore-enhanced-1797007355358.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Hackers Steal Passport Details Of 1.7 Million Passengers From The World's Best Airport",
+          "url": "https://simpleflying.com/changi-airport-hack-passport-details-1-7-million-passengers/",
+          "feed_url": "https://simpleflying.com/changi-airport-hack-passport-details-1-7-million-passengers/",
+          "published": "2026-12-11T17:49:53+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Arctic Airways: Why Commercial Flights Prefer the North Over the Antarctic",
+      "slug": "arctic-airways-why-commercial-flights-prefer-the-north-over-the-antarctic",
+      "url": "originals/arctic-airways-why-commercial-flights-prefer-the-north-over-the-antarctic.html",
+      "summary": "An analysis of the geographic, economic and safety factors that make trans‑Arctic routes viable while Antarctic crossings remain absent from scheduled airline schedules, based on Simple Flying reporting.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-11T18:35:21.433450+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2025/12/why-do-planes-fly-over-the-arctic-but-not-antarctic.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Why Do Planes Fly Over The Arctic But Not The Antarctic?",
+          "url": "https://simpleflying.com/why-planes-fly-over-the-arctic-but-not-the-antarctic/",
+          "feed_url": "https://simpleflying.com/why-planes-fly-over-the-arctic-but-not-the-antarctic/",
+          "published": "2026-12-11T17:37:53+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Emirates Extends Premium Economy to All 12 U.S. Gateways via Boeing 777‑300ER Retrofit",
+      "slug": "emirates-extends-premium-economy-to-all-12-u-s-gateways-via-boeing-777-300er-retro",
+      "url": "originals/emirates-extends-premium-economy-to-all-12-u-s-gateways-via-boeing-777-300er-retro.html",
+      "summary": "The carrier’s $5 billion fleet modernization reaches the halfway point as the airline equips its Dubai‑Washington service with a four‑class 777‑300ER, bringing a 24‑seat premium‑economy cabin to every U.S. destination.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-11T18:35:26.326803+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2718886987-1.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Emirates Brings Premium Economy To All 12 US Gateways With Its Latest Boeing 777 Retrofit",
+          "url": "https://simpleflying.com/emirates-premium-economy-all-12-us-gateways-boeing-777/",
+          "feed_url": "https://simpleflying.com/emirates-premium-economy-all-12-us-gateways-boeing-777/",
+          "published": "2026-12-11T17:32:01+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Evaluating the Boeing 777-8F: Payload and Range Dynamics in Modern Cargo Operations",
+      "slug": "evaluating-the-boeing-777-8f-payload-and-range-dynamics-in-modern-cargo-operations",
+      "url": "originals/evaluating-the-boeing-777-8f-payload-and-range-dynamics-in-modern-cargo-operations.html",
+      "summary": "As Boeing refines the performance metrics of its 777X-based freighter, operators are navigating the complex trade-offs between structural capacity and long-haul reach.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-11T18:36:14.768540+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796426367269.png",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "How Far Can The Boeing 777-8F Fly With A Full Load?",
+          "url": "https://simpleflying.com/how-far-boeing-777-8f-fly-full-load/",
+          "feed_url": "https://simpleflying.com/how-far-boeing-777-8f-fly-full-load/",
+          "published": "2026-12-11T17:00:19+00:00"
+        }
+      ]
+    },
+    {
+      "title": "MV-22 Ospreys Serve as Advance Support for Presidential Trips, Not Primary Transport",
+      "slug": "mv-22-ospreys-serve-as-advance-support-for-presidential-trips-not-primary-transpor",
+      "url": "originals/mv-22-ospreys-serve-as-advance-support-for-presidential-trips-not-primary-transpor.html",
+      "summary": "Marine Helicopter Squadron One deploys tilt‑rotor aircraft days ahead of Air Force One to secure landing zones and move staff, while traditional helicopters remain the president's exclusive aerial platform.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-11T18:36:17.887546+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796420538030.png",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Why MV-22 Ospreys Often Fly To The President's Destination Hours Or Days Before Air Force One Arrives",
+          "url": "https://simpleflying.com/why-mv-22-osprey-often-fly-president-destination-hours-days-before-air-force-arrives/",
+          "feed_url": "https://simpleflying.com/why-mv-22-osprey-often-fly-president-destination-hours-days-before-air-force-arrives/",
+          "published": "2026-12-11T16:00:20+00:00"
+        }
+      ]
+    },
+    {
+      "title": "United launches first nonstop US‑Sapporo service and pairs debut with mileage‑auction Polaris experience",
+      "slug": "united-launches-first-nonstop-us-sapporo-service-and-pairs-debut-with-mileage-auct",
+      "url": "originals/united-launches-first-nonstop-us-sapporo-service-and-pairs-debut-with-mileage-auct.html",
+      "summary": "United Airlines begins direct flights from San Francisco to Sapporo, marking the carrier’s inaugural link to the Japanese city, while offering MileagePlus members a chance to bid miles for a nine‑night Polaris trip featuring a meet‑and‑greet with travel‑show host Phil Rosenthal.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-11T18:36:21.063476+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/simpleflying-boeing-787-9-united-airlines-1797006974718.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "United Airlines Marks Its 1st-Ever Sapporo Flights By Auctioning A Polaris Trip For Miles",
+          "url": "https://simpleflying.com/united-airlines-sapporo-polaris-miles-auction-somebody-feed-phil/",
+          "feed_url": "https://simpleflying.com/united-airlines-sapporo-polaris-miles-auction-somebody-feed-phil/",
+          "published": "2026-12-11T15:14:32+00:00"
+        }
+      ]
+    },
+    {
+      "title": "United Airlines Suspends Washington‑Dulles to Reykjavik Service After Single Summer Season",
+      "slug": "united-airlines-suspends-washington-dulles-to-reykjavik-service-after-single-summe",
+      "url": "originals/united-airlines-suspends-washington-dulles-to-reykjavik-service-after-single-summe.html",
+      "summary": "United’s daily Boeing 757‑200 flights between Dulles and Keflavik, launched in May 2026, were withdrawn in September 2026 following low load factors and a brief operational window, according to Simple Flying.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-11T18:36:24.617997+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/10/757-1.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Gone After Just 5 Months: United Airlines Cancels 6-Hour Transatlantic Route",
+          "url": "https://simpleflying.com/gone-after-just-5-months-united-airlines-cancels-6-hour-transatlantic-route/",
+          "feed_url": "https://simpleflying.com/gone-after-just-5-months-united-airlines-cancels-6-hour-transatlantic-route/",
+          "published": "2026-12-11T15:01:18+00:00"
+        }
+      ]
+    },
+    {
+      "title": "United Airlines Evaluates Risks of 'Twilight' Overnight Bag Drop Service",
+      "slug": "united-airlines-evaluates-risks-of-twilight-overnight-bag-drop-service",
+      "url": "originals/united-airlines-evaluates-risks-of-twilight-overnight-bag-drop-service.html",
+      "summary": "As United Airlines expands its early luggage check-in pilot, the carrier faces a complex trade-off between terminal efficiency and passenger logistical vulnerability during winter operations.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-11T18:36:37.030165+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796418987558.png",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "The Problem United Airlines Might Run Into With Its New \"Twilight Bag Drop\" After Piloting It This Year",
+          "url": "https://simpleflying.com/problem-united-airlines-run-int-new-twilight-bag-drop-piloting-this-year/",
+          "feed_url": "https://simpleflying.com/problem-united-airlines-run-int-new-twilight-bag-drop-piloting-this-year/",
+          "published": "2026-12-11T15:01:18+00:00"
+        }
+      ]
+    },
+    {
+      "title": "British Airways Boeing 777 Diverts to Newfoundland Amid Medical Emergency, Prompting Extended Delay",
+      "slug": "british-airways-boeing-777-diverts-to-newfoundland-amid-medical-emergency-promptin",
+      "url": "originals/british-airways-boeing-777-diverts-to-newfoundland-amid-medical-emergency-promptin.html",
+      "summary": "A BA 777‑200ER operating from Kingston to London Gatwick was forced to land in St. John's, Canada, after a serious medical situation arose onboard, resulting in an overnight hold and a significant schedule disruption, according to Simple Flying.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-11T18:36:43.927390+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2734794847_cropped.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Transatlantic BA Boeing 777 Flight Faces 3rd Heavy Delay In A Week After Medical Diversion",
+          "url": "https://simpleflying.com/british-airways-boeing-777-transatlantic-diversion/",
+          "feed_url": "https://simpleflying.com/british-airways-boeing-777-transatlantic-diversion/",
+          "published": "2026-12-11T14:32:48+00:00"
+        }
+      ]
+    },
+    {
+      "title": "EHang Advances VT35 eVTOL Development with Ongoing Flight Testing",
+      "slug": "ehang-advances-vt35-evtol-development-with-ongoing-flight-testing",
+      "url": "originals/ehang-advances-vt35-evtol-development-with-ongoing-flight-testing.html",
+      "summary": "The autonomous lift-plus-cruise aircraft has completed assembly as the manufacturer targets a public debut later this year.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-11T18:36:56.357265+00:00",
+      "image": "https://images.unsplash.com/photo-1506947411487-a56738267384?auto=format&fit=crop&w=1400&q=85",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Aviation Week",
+          "title": "EHang VT35",
+          "url": "https://aviationweek.com/node/4780076",
+          "feed_url": "https://aviationweek.com/node/4780076",
+          "published": "2025-07-29T08:58:34+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Zero Gravity Aircraft unveils ZG‑T6 tilt‑rotor eVTOL concept",
+      "slug": "zero-gravity-aircraft-unveils-zg-t6-tilt-rotor-evtol-concept",
+      "url": "originals/zero-gravity-aircraft-unveils-zg-t6-tilt-rotor-evtol-concept.html",
+      "summary": "Aviation Week reports that the Chinese‑certified ZG‑T6 aims for a 2028 entry into service, featuring six electric tilt‑rotors and a carbon‑fiber cabin for a pilot plus five passengers.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-11T18:37:08.243154+00:00",
+      "image": "https://images.unsplash.com/photo-1506947411487-a56738267384?auto=format&fit=crop&w=1400&q=85",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Aviation Week",
+          "title": "Zero Gravity ZG-T6",
+          "url": "https://aviationweek.com/node/4773331",
+          "feed_url": "https://aviationweek.com/node/4773331",
+          "published": "2025-07-02T09:51:25+00:00"
+        }
+      ]
+    },
     {
       "title": "Air Canada to Launch Vancouver‑Sapporo Nonstop Service This December",
       "slug": "air-canada-to-launch-vancouver-sapporo-nonstop-service-this-december",
@@ -1758,246 +1998,6 @@
           "url": "https://aviationweek.com/node/4994461",
           "feed_url": "https://aviationweek.com/node/4994461",
           "published": "2026-03-31T07:48:56+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Turkey Secures £8 Billion Eurofighter Typhoon Contract, First Major Export Since 2017",
-      "slug": "turkey-secures-8-billion-eurofighter-typhoon-contract-first-major-export-since-201",
-      "url": "originals/turkey-secures-8-billion-eurofighter-typhoon-contract-first-major-export-since-201.html",
-      "summary": "An agreement for 20 new‑build Eurofighter jets, with potential follow‑on purchases of 24 second‑hand aircraft, marks Turkey’s return to European combat‑aircraft procurement.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-04T03:32:49.918415+00:00",
-      "image": "https://aviationweek.com/sites/default/files/2025-10/typhoon_1600px.jpg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Aviation Week",
-          "title": "Turkey Signs $11 Billion Eurofighter Deal",
-          "url": "https://aviationweek.com/defense/aircraft-propulsion/turkey-signs-11-billion-eurofighter-deal",
-          "feed_url": "https://aviationweek.com/defense/aircraft-propulsion/turkey-signs-11-billion-eurofighter-deal",
-          "published": "2025-10-27T18:19:46+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Northrop Grumman Unveils Secret Autonomous Aircraft Project Lotus",
-      "slug": "northrop-grumman-unveils-secret-autonomous-aircraft-project-lotus",
-      "url": "originals/northrop-grumman-unveils-secret-autonomous-aircraft-project-lotus.html",
-      "summary": "A newly identified uncrewed aircraft system, developed at the Scaled Composites facility, emerges as a potential contender for the U.S. Air Force’s CCA program.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-04T03:33:05.553316+00:00",
-      "image": "https://aviationweek.com/sites/default/files/2025-10/screenshot_2025-10-27_scaled_composites_from_gmaps.png",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Aviation Week",
-          "title": "Project Lotus, Northrop Grumman’s Secret Autonomous Aircraft Revealed",
-          "url": "https://aviationweek.com/defense/aircraft-propulsion/project-lotus-northrop-grummans-secret-autonomous-aircraft-revealed",
-          "feed_url": "https://aviationweek.com/defense/aircraft-propulsion/project-lotus-northrop-grummans-secret-autonomous-aircraft-revealed",
-          "published": "2025-10-27T18:05:46+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Second B-21 Raider Test Aircraft Takes Flight from Palmdale",
-      "slug": "second-b-21-raider-test-aircraft-takes-flight-from-palmdale",
-      "url": "originals/second-b-21-raider-test-aircraft-takes-flight-from-palmdale.html",
-      "summary": "Aviation Week reports that a second B-21 Raider entered flight‑test on 11 September 2025, expanding the program’s airborne fleet and moving the aircraft toward operational evaluation.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-04T03:33:08.776867+00:00",
-      "image": "https://aviationweek.com/sites/default/files/2025-09/b21awin_usairforce.jpg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Aviation Week",
-          "title": "Second B-21 Enters Flight Test In Palmdale",
-          "url": "https://aviationweek.com/defense/aircraft-propulsion/second-b-21-enters-flight-test-palmdale",
-          "feed_url": "https://aviationweek.com/defense/aircraft-propulsion/second-b-21-enters-flight-test-palmdale",
-          "published": "2025-09-11T18:36:44+00:00"
-        }
-      ]
-    },
-    {
-      "title": "American Airlines Unveils Personalized Centennial Luggage Tag for Elite AAdvantage Members",
-      "slug": "american-airlines-unveils-personalized-centennial-luggage-tag-for-elite-aadvantage",
-      "url": "originals/american-airlines-unveils-personalized-centennial-luggage-tag-for-elite-aadvantage.html",
-      "summary": "To mark its 100‑year milestone, the carrier is reintroducing a physical elite accessory, printing members’ names on a limited‑edition tag for qualifying frequent flyers.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-03T00:58:19.433388+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/american-airlines-boeing-777.png",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "American Airlines Cut Physical Elite Tags In 2020 & Is Now Printing Members' Names On A Centennial One",
-          "url": "https://simpleflying.com/american-airlines-cut-physical-elite-tags-2020-now-printing-members-names-centennial-one/",
-          "feed_url": "https://simpleflying.com/american-airlines-cut-physical-elite-tags-2020-now-printing-members-names-centennial-one/",
-          "published": "2026-12-02T23:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "DOT Calls for Inspector General Probe of L3Harris and FAA Over Nationwide ATC Outage",
-      "slug": "dot-calls-for-inspector-general-probe-of-l3harris-and-faa-over-nationwide-atc-outa",
-      "url": "originals/dot-calls-for-inspector-general-probe-of-l3harris-and-faa-over-nationwide-atc-outa.html",
-      "summary": "Secretary Sean Duffy has asked the DOT Office of Inspector General to examine alleged contract breaches and misrepresentations by L3Harris, citing a mis‑configured router that contributed to the 13 November communications failure across 17 en‑route centers.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-03T00:58:22.491563+00:00",
-      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/Duffy-480x279.jpg",
-      "category": "Safety",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "FlightGlobal",
-          "title": "DOT requests probe of L3Harris and FAA following ATC system failures",
-          "url": "https://www.flightglobal.com/aerospace/2026/12/dot-seeks-probe-of-l3harris-and-faa-following-atc-system-failures/",
-          "feed_url": "https://www.flightglobal.com/aerospace/2026/12/dot-seeks-probe-of-l3harris-and-faa-following-atc-system-failures/",
-          "published": "2026-12-02T21:35:27+00:00"
-        }
-      ]
-    },
-    {
-      "title": "FAA to Pay Nearly $70 Million to Resolve Longstanding ATC Discrimination Lawsuit",
-      "slug": "faa-to-pay-nearly-70-million-to-resolve-longstanding-atc-discrimination-lawsuit",
-      "url": "originals/faa-to-pay-nearly-70-million-to-resolve-longstanding-atc-discrimination-lawsuit.html",
-      "summary": "The Federal Aviation Administration has reached a reported $68.8 million settlement with a class of prospective air‑traffic controllers alleging race‑based hiring discrimination, a case that began in 2015.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-03T00:58:25.315122+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/051525_airfield_southwest_taxiin.jpg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Nearly $70 Million: FAA Agrees To Settle Longstanding ATC Discrimination Lawsuit",
-          "url": "https://simpleflying.com/faa-agrees-settle-longstanding-atc-discrimination-lawsuit/",
-          "feed_url": "https://simpleflying.com/faa-agrees-settle-longstanding-atc-discrimination-lawsuit/",
-          "published": "2026-12-02T21:16:07+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Frontier Airlines Drops Six International Routes as International Share Stagnates",
-      "slug": "frontier-airlines-drops-six-international-routes-as-international-share-stagnates",
-      "url": "originals/frontier-airlines-drops-six-international-routes-as-international-share-stagnates.html",
-      "summary": "Simple Flying reports that Frontier will cease service to four Caribbean and two Mexican destinations, reducing its international footprint to 6% of total flights by December 2026.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-03T00:58:31.077060+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/frontier-a320neo.png",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Frontier Airlines Cancels All Flights To 6 International Destinations: See Full List Now",
-          "url": "https://simpleflying.com/frontier-airlines-cancels-all-flights-to-6-international-destinations/",
-          "feed_url": "https://simpleflying.com/frontier-airlines-cancels-all-flights-to-6-international-destinations/",
-          "published": "2026-12-02T21:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Design Divergence: Understanding Door Plugs in the Boeing 737 MAX and Airbus A321neo",
-      "slug": "design-divergence-understanding-door-plugs-in-the-boeing-737-max-and-airbus-a321ne",
-      "url": "originals/design-divergence-understanding-door-plugs-in-the-boeing-737-max-and-airbus-a321ne.html",
-      "summary": "A look at how regulatory evacuation standards and fuselage design influence cabin configurations on modern narrowbody aircraft.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-03T00:58:43.587600+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1795906842102.png",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Why The Boeing 737 MAX Has Actual Door Plugs When The Airbus A321neo Doesn't To Hold More Passengers",
-          "url": "https://simpleflying.com/why-boeing-737-max-actual-door-plugs-airbus-a321neo-doesnt-hold-more-passengers/",
-          "feed_url": "https://simpleflying.com/why-boeing-737-max-actual-door-plugs-airbus-a321neo-doesnt-hold-more-passengers/",
-          "published": "2026-12-02T20:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Orange County Airport to Reclaim Original Name Ahead of LA 2028 Olympics",
-      "slug": "orange-county-airport-to-reclaim-original-name-ahead-of-la-2028-olympics",
-      "url": "originals/orange-county-airport-to-reclaim-original-name-ahead-of-la-2028-olympics.html",
-      "summary": "County supervisors voted 3‑2 to drop the John Wayne moniker, citing Olympic branding opportunities and a $700 million modernization plan, while facing federal pushback and lingering controversy over the actor’s past remarks.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-03T00:58:55.673492+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2530287297-1.jpg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "John Wayne Airport To Be Renamed Over Racial Comments, LA 2028 Olympics Recognition",
-          "url": "https://simpleflying.com/john-wayne-airport-renamed-racial-comments-la-2028-olympics-recognition/",
-          "feed_url": "https://simpleflying.com/john-wayne-airport-renamed-racial-comments-la-2028-olympics-recognition/",
-          "published": "2026-12-02T19:33:49+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Southwest Airlines Adjusts Winter Network with 34 Route Cancellations",
-      "slug": "southwest-airlines-adjusts-winter-network-with-34-route-cancellations",
-      "url": "originals/southwest-airlines-adjusts-winter-network-with-34-route-cancellations.html",
-      "summary": "The carrier is consolidating operations at key hubs while removing service from Chicago O'Hare and Washington Dulles.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-03T00:59:07.549642+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/09/889-southwest-airlines-boeing-737-max-8-harrisonkim1-_-shutterstock.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Southwest Airlines Cancels 34 Routes This Winter: See Full List Now",
-          "url": "https://simpleflying.com/southwest-airlines-cancels-34-routes-this-winter/",
-          "feed_url": "https://simpleflying.com/southwest-airlines-cancels-34-routes-this-winter/",
-          "published": "2026-12-02T19:01:22+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Pilots Cite Operational Flexibility and Crew Comfort as Top Reasons for Favoring the Boeing 787 Dreamliner",
-      "slug": "pilots-cite-operational-flexibility-and-crew-comfort-as-top-reasons-for-favoring-t",
-      "url": "originals/pilots-cite-operational-flexibility-and-crew-comfort-as-top-reasons-for-favoring-t.html",
-      "summary": "A Simple Flying analysis outlines why airline pilots regard the 787 as a superior long‑haul platform, highlighting its performance envelope, cabin environment, and design features that ease fatigue and turbulence exposure.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-03T00:59:10.095266+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/03/pilots-preference.jpg",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "5 Reasons Why Pilots Prefer The Boeing 787 Dreamliner",
-          "url": "https://simpleflying.com/5-reasons-why-pilots-prefer-the-boeing-787/",
-          "feed_url": "https://simpleflying.com/5-reasons-why-pilots-prefer-the-boeing-787/",
-          "published": "2026-12-02T18:30:19+00:00"
-        }
-      ]
-    },
-    {
-      "title": "US Transportation Secretary Rejects Resumption of Military Helicopter Flights Near Reagan National",
-      "slug": "us-transportation-secretary-rejects-resumption-of-military-helicopter-flights-near",
-      "url": "originals/us-transportation-secretary-rejects-resumption-of-military-helicopter-flights-near.html",
-      "summary": "Secretary Sean Duffy confirms no formal requests have been received to lift restrictions imposed following the 2025 mid-air collision.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-03T00:59:22.320062+00:00",
-      "image": "https://www.flightglobal.com/wp-content/uploads/2026/01/115204_crjpotomaccuscoastguard_123289-480x320.jpg",
-      "category": "Safety",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "FlightGlobal",
-          "title": "No plans to resume military helicopter flights near Reagan National airport, says US transportation secretary",
-          "url": "https://www.flightglobal.com/defence/2026/12/no-plans-to-resume-military-helicopter-flights-near-reagan-national-airport-says-us-transportation-secretary/",
-          "feed_url": "https://www.flightglobal.com/defence/2026/12/no-plans-to-resume-military-helicopter-flights-near-reagan-national-airport-says-us-transportation-secretary/",
-          "published": "2026-12-02T18:23:55+00:00"
         }
       ]
     }
