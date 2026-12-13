@@ -1,6 +1,206 @@
 {
-  "updated": "2026-12-12T17:16:19.281809+00:00",
+  "updated": "2026-12-13T16:33:47.455533+00:00",
   "articles": [
+    {
+      "title": "Return-to-Base Flights Surge as Airlines Opt for Fuel‑Heavy Turnbacks",
+      "slug": "return-to-base-flights-surge-as-airlines-opt-for-fuel-heavy-turnbacks",
+      "url": "originals/return-to-base-flights-surge-as-airlines-opt-for-fuel-heavy-turnbacks.html",
+      "summary": "Simple Flying’s flight‑tracker data shows 37 scheduled services spent three‑plus hours aloft before returning to their departure airports between August and early December 2026, revealing a strategic preference for fuel‑cost over passenger disruption.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-13T16:32:34.231466+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797096037120.png",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Why Would A Plane Fly For 10 Hours And Land Where It Started? We Tracked 37 Flights To Nowhere",
+          "url": "https://simpleflying.com/longest-flights-to-nowhere-since-august-2026/",
+          "feed_url": "https://simpleflying.com/longest-flights-to-nowhere-since-august-2026/",
+          "published": "2026-12-13T16:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "title": "American Airlines’ 165‑Aircraft Airbus Order Shapes Fleet Strategy Amid Boeing Delays",
+      "slug": "american-airlines-165-aircraft-airbus-order-shapes-fleet-strategy-amid-boeing-dela",
+      "url": "originals/american-airlines-165-aircraft-airbus-order-shapes-fleet-strategy-amid-boeing-dela.html",
+      "summary": "Simple Flying reports that American Airlines’ firm order for 165 A320‑family jets will drive most of its narrow‑body growth, while Boeing deliveries are pushed to 2029 or later, forcing a reliance on Airbus to modernise the fleet.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-13T16:32:38.543739+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/american_airlines_a321neo_bright_1920x1080.avif",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "American Airlines Has 165 Airbus A320-Family Jets On Order: Here's What We Know",
+          "url": "https://simpleflying.com/american-airlines-165-airbus-a320-family-jets-on-order/",
+          "feed_url": "https://simpleflying.com/american-airlines-165-airbus-a320-family-jets-on-order/",
+          "published": "2026-12-13T15:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Copa Airlines Flight to Boston Disrupted by Passenger Claiming Pilot Authority",
+      "slug": "copa-airlines-flight-to-boston-disrupted-by-passenger-claiming-pilot-authority",
+      "url": "originals/copa-airlines-flight-to-boston-disrupted-by-passenger-claiming-pilot-authority.html",
+      "summary": "A passenger dressed as a pilot ignored crew instructions, asserted control over a Boeing 737‑800, and prompted the flight crew to request police presence at the destination, according to Simple Flying.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-13T16:32:41.246898+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/copa-airlines-boeing-737-above-the-runway-1.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Pilots Request Police After Man Dressed As Pilot On Boston-Bound 737 Insists He's \"In Charge\"",
+          "url": "https://simpleflying.com/copa-airlines-passenger-dressed-as-pilot-737-boston-police/",
+          "feed_url": "https://simpleflying.com/copa-airlines-passenger-dressed-as-pilot-737-boston-police/",
+          "published": "2026-12-13T14:29:59+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Airbus A330’s Design Flexibility Fuels Its Enduring Appeal",
+      "slug": "airbus-a330-s-design-flexibility-fuels-its-enduring-appeal",
+      "url": "originals/airbus-a330-s-design-flexibility-fuels-its-enduring-appeal.html",
+      "summary": "A look at how shared architecture, adaptable systems and strategic choices have kept the A330 relevant across passenger, cargo and special‑mission roles since its 1987 debut.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-13T16:32:47.216653+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1795909347785.png",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Why Airbus Built The A330 With Versatility In Its DNA",
+          "url": "https://simpleflying.com/why-airbus-built-a330-versatility-dna/",
+          "feed_url": "https://simpleflying.com/why-airbus-built-a330-versatility-dna/",
+          "published": "2026-12-13T14:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "title": "FAA Issues Throttle Quadrant Replacement Order for Airbus A220 Following In‑Flight Thrust‑Control Failure",
+      "slug": "faa-issues-throttle-quadrant-replacement-order-for-airbus-a220-following-in-flight",
+      "url": "originals/faa-issues-throttle-quadrant-replacement-order-for-airbus-a220-following-in-flight.html",
+      "summary": "The Federal Aviation Administration has mandated replacement of throttle quadrants on certain A220 jets after an incident left pilots unable to reduce thrust on one engine, a move that follows a separate directive banning A220 take‑offs in freezing fog, both issued within the same week.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-13T16:32:59.391370+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/a220-throttlejam.jpg",
+      "category": "Safety",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Mid-Flight Throttle Jam Triggers FAA's Second Airbus A220 Safety Order In A Week",
+          "url": "https://simpleflying.com/video/mid-flight-throttle-jam-triggers-faa-s-second-airbus-a220-safety-order-in-a-week/",
+          "feed_url": "https://simpleflying.com/video/mid-flight-throttle-jam-triggers-faa-s-second-airbus-a220-safety-order-in-a-week/",
+          "published": "2026-12-13T13:32:17+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Emirates Adjusts Fleet Strategy by Removing Airbus A380 from Dubai-Jeddah Route",
+      "slug": "emirates-adjusts-fleet-strategy-by-removing-airbus-a380-from-dubai-jeddah-route",
+      "url": "originals/emirates-adjusts-fleet-strategy-by-removing-airbus-a380-from-dubai-jeddah-route.html",
+      "summary": "The Dubai-based carrier has cancelled plans to redeploy its flagship double-decker aircraft on the short-haul service to Saudi Arabia, opting to maintain Boeing 777-300ER operations instead.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-13T16:33:15.534597+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/632-emirates-airbus-a380-toni-m-_-shutterstock.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Emirates Cancels Every A380 Flight On This 3-Hour Route: See Map Now",
+          "url": "https://simpleflying.com/emirates-cancels-every-a380-flight-on-3-hour-route-see-map-now/",
+          "feed_url": "https://simpleflying.com/emirates-cancels-every-a380-flight-on-3-hour-route-see-map-now/",
+          "published": "2026-12-13T13:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "title": "US Scope Clauses Keep Embraer’s E175‑E2 Grounded for Regional Airlines",
+      "slug": "us-scope-clauses-keep-embraer-s-e175-e2-grounded-for-regional-airlines",
+      "url": "originals/us-scope-clauses-keep-embraer-s-e175-e2-grounded-for-regional-airlines.html",
+      "summary": "Union‑mandated limits on seat count and maximum take‑off weight prevent the updated Embraer E175‑E2 from finding customers in the United States, the world’s largest regional‑jet market.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-13T16:33:20.551592+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796426187919.png",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "The Embraer E175's 76-Seat & 86,000-Lb Cap Is The True Explainer Behind No US Airline Being Able To Fly Its Successor",
+          "url": "https://simpleflying.com/embraer-e175-76-seat-86000-lb-cap-true-explainer-no-us-airline-fly-successor/",
+          "feed_url": "https://simpleflying.com/embraer-e175-76-seat-86000-lb-cap-true-explainer-no-us-airline-fly-successor/",
+          "published": "2026-12-13T13:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Allegiant Air to Conclude Chicago Midway Operations by January 2027",
+      "slug": "allegiant-air-to-conclude-chicago-midway-operations-by-january-2027",
+      "url": "originals/allegiant-air-to-conclude-chicago-midway-operations-by-january-2027.html",
+      "summary": "After a six-year tenure, the low-cost carrier is withdrawing from the Chicago market, ending a service footprint that once reached 58 monthly flights.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-13T16:33:32.206819+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796421016298.png",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Allegiant Air's Chicago Flights Went From 58 To Zero & Now It's Exiting For Good",
+          "url": "https://simpleflying.com/why-allegiant-air-chicago-flights-50-zero-exiting-good/",
+          "feed_url": "https://simpleflying.com/why-allegiant-air-chicago-flights-50-zero-exiting-good/",
+          "published": "2026-12-13T12:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "title": "General Electric GEnx Engine Cost Dynamics for Boeing’s 787 Dreamliner and 747‑8",
+      "slug": "general-electric-genx-engine-cost-dynamics-for-boeing-s-787-dreamliner-and-747-8",
+      "url": "originals/general-electric-genx-engine-cost-dynamics-for-boeing-s-787-dreamliner-and-747-8.html",
+      "summary": "An overview of the GEnx’s role, pricing complexities and market implications based on Simple Flying’s recent reporting.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-13T16:33:35.644049+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797095694828.png",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "How Much A General Electric GEnx Engine Costs For The Boeing 787 Dreamliner & 747-8",
+          "url": "https://simpleflying.com/how-much-general-electric-genx-engine-costs-boeing-787-dreamliner-747-8/",
+          "feed_url": "https://simpleflying.com/how-much-general-electric-genx-engine-costs-boeing-787-dreamliner-747-8/",
+          "published": "2026-12-13T11:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "title": "AutoFlight Unveils V5000 Matrix eVTOL with Regional Ambitions",
+      "slug": "autoflight-unveils-v5000-matrix-evtol-with-regional-ambitions",
+      "url": "originals/autoflight-unveils-v5000-matrix-evtol-with-regional-ambitions.html",
+      "summary": "The newly revealed 10-seat hybrid-electric aircraft marks a shift toward longer-duration regional air mobility.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-13T16:33:47.454834+00:00",
+      "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1400&q=85",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Aviation Week",
+          "title": "Autoflight V5000 Matrix",
+          "url": "https://aviationweek.com/node/4994461",
+          "feed_url": "https://aviationweek.com/node/4994461",
+          "published": "2026-03-31T07:48:56+00:00"
+        }
+      ]
+    },
     {
       "title": "Frontier Airlines Leverages New Airbus Fleet to Sustain Ultra‑Low‑Cost Model",
       "slug": "frontier-airlines-leverages-new-airbus-fleet-to-sustain-ultra-low-cost-model",
@@ -1798,206 +1998,6 @@
           "url": "https://simpleflying.com/edelweiss-operte-flights-swiss-branded-airbus-a220s-zurich-next-summer/",
           "feed_url": "https://simpleflying.com/edelweiss-operte-flights-swiss-branded-airbus-a220s-zurich-next-summer/",
           "published": "2026-12-05T23:05:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Engine Certification Tests Use Controlled Explosives to Simulate Blade Failure, Simple Flying Reports",
-      "slug": "engine-certification-tests-use-controlled-explosives-to-simulate-blade-failure-sim",
-      "url": "originals/engine-certification-tests-use-controlled-explosives-to-simulate-blade-failure-sim.html",
-      "summary": "A detailed look at the destructive testing mandated by the FAA, where engineers deliberately detonate turbine blades to verify containment and mount integrity before a turbofan enters commercial service.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-06T10:47:25.596352+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1795808927162.png",
-      "category": "Safety",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Why Engine Manufacturers Actually Detonate Engines During Rigorous Testing Phases",
-          "url": "https://simpleflying.com/engine-manufacturers-detonate-engines-rigorous-testing-phases/",
-          "feed_url": "https://simpleflying.com/engine-manufacturers-detonate-engines-rigorous-testing-phases/",
-          "published": "2026-12-05T23:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "KLM Implements Strategic Cancellations Amid Fleet Availability Challenges",
-      "slug": "klm-implements-strategic-cancellations-amid-fleet-availability-challenges",
-      "url": "originals/klm-implements-strategic-cancellations-amid-fleet-availability-challenges.html",
-      "summary": "The Dutch flag carrier is reducing its long-haul schedule through the end of December as supply chain constraints and maintenance backlogs impact fleet readiness.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-06T10:47:39.713678+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_4244557173-1.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "KLM Cancels Over 90 Intercontinental Flights For December Due To Aircraft Availability Woes",
-          "url": "https://simpleflying.com/klm-cancels-over-90-intercontinental-flights-december-aircraft-availability/",
-          "feed_url": "https://simpleflying.com/klm-cancels-over-90-intercontinental-flights-december-aircraft-availability/",
-          "published": "2026-12-05T21:17:57+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Delta CEO’s Preference for Main‑Cabin Seats Highlights Hands‑On Leadership",
-      "slug": "delta-ceo-s-preference-for-main-cabin-seats-highlights-hands-on-leadership",
-      "url": "originals/delta-ceo-s-preference-for-main-cabin-seats-highlights-hands-on-leadership.html",
-      "summary": "Delta’s chief executive Ed Bastian frequently chooses economy‑class travel to observe frontline operations, a practice described by Simple Flying as central to his management philosophy.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-05T11:05:13.546089+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2025/11/delta-air-lines-own-ceo-often-doesn-t-fly-in-premium-cabins-here-s-why.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Delta Air Lines’ Own CEO Often Doesn’t Fly In Premium Cabins: Here’s Why",
-          "url": "https://simpleflying.com/why-delta-air-lines-own-ceo-doesnt-fly-in-premium-cabins/",
-          "feed_url": "https://simpleflying.com/why-delta-air-lines-own-ceo-doesnt-fly-in-premium-cabins/",
-          "published": "2026-12-05T10:15:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "American and United Keep Legacy Boeing 777s Flying Amid Production Constraints",
-      "slug": "american-and-united-keep-legacy-boeing-777s-flying-amid-production-constraints",
-      "url": "originals/american-and-united-keep-legacy-boeing-777s-flying-amid-production-constraints.html",
-      "summary": "Both carriers continue to operate 30‑year‑old 777‑200/200ER aircraft, citing limited wide‑body supply, cost efficiency and operational flexibility, while postponing any 777X orders.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-05T11:05:16.989439+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1795910188749.png",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Why American & United Airlines Are Holding On To Their Ancient Boeing 777s For As Long As Possible",
-          "url": "https://simpleflying.com/why-american-united-airlines-holding-on-ancient-boeing-777s-long-possible/",
-          "feed_url": "https://simpleflying.com/why-american-united-airlines-holding-on-ancient-boeing-777s-long-possible/",
-          "published": "2026-12-05T09:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Delta passenger alleges crew threatened removal after filming seat‑punching dispute on Seoul‑Atlanta flight",
-      "slug": "delta-passenger-alleges-crew-threatened-removal-after-filming-seat-punching-disput",
-      "url": "originals/delta-passenger-alleges-crew-threatened-removal-after-filming-seat-punching-disput.html",
-      "summary": "A traveler on a 14‑hour Delta Airbus A350‑900 reports that a fellow passenger repeatedly struck the back of his seat, prompting crew warnings of a possible diversion and removal, a claim reported solely by Simple Flying.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-05T11:05:20.086476+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/delta-air-lines-airbus-a350-900-on-the-runway.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Delta Crew Under Fire For Threatening To Kick Off Flyer Who Filmed Man Punching His Seat",
-          "url": "https://simpleflying.com/delta-crew-under-fire-threatening-kick-off-passenger-filmed-man-punching-seat/",
-          "feed_url": "https://simpleflying.com/delta-crew-under-fire-threatening-kick-off-passenger-filmed-man-punching-seat/",
-          "published": "2026-12-05T08:12:09+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Airlines Operate New Business-Class Suites with Open Privacy Doors Amid Certification Hurdles",
-      "slug": "airlines-operate-new-business-class-suites-with-open-privacy-doors-amid-certificat",
-      "url": "originals/airlines-operate-new-business-class-suites-with-open-privacy-doors-amid-certificat.html",
-      "summary": "Major carriers such as KLM, Lufthansa, United, American and JetBlue are temporarily leaving privacy doors open or omitting them entirely on the latest business‑class cabins, a workaround attributed to outdated safety regulations, according to Simple Flying.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-05T11:05:23.289193+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/07/major-airline.jpg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Why Major Airlines Are Flying New Business Class Suites With The Privacy Doors Locked Open",
-          "url": "https://simpleflying.com/major-airlines-flying-new-business-class-suites-privacy-doors-locked-open/",
-          "feed_url": "https://simpleflying.com/major-airlines-flying-new-business-class-suites-privacy-doors-locked-open/",
-          "published": "2026-12-05T06:30:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Operational Constraints: Examining the Takeoff Performance of Boeing 737-900ER and MAX 9",
-      "slug": "operational-constraints-examining-the-takeoff-performance-of-boeing-737-900er-and-",
-      "url": "originals/operational-constraints-examining-the-takeoff-performance-of-boeing-737-900er-and-.html",
-      "summary": "Aviation by Aarav analyzes why the stretched 737 variants require extended runway lengths at high-altitude and high-temperature airports.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-05T11:05:38.298569+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1795906331023.png",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Why The Boeing 737-900ER & MAX 9 Have Extremely Long Takeoff Rolls In Places Like Denver & Mexico City",
-          "url": "https://simpleflying.com/why-boeing-737-900er-max-9-extremely-long-takeoff-rolls-places-denver-mexico-city/",
-          "feed_url": "https://simpleflying.com/why-boeing-737-900er-max-9-extremely-long-takeoff-rolls-places-denver-mexico-city/",
-          "published": "2026-12-05T06:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "US DOT Moves to Prohibit Airline Fees for Seating Children with Parents",
-      "slug": "us-dot-moves-to-prohibit-airline-fees-for-seating-children-with-parents",
-      "url": "originals/us-dot-moves-to-prohibit-airline-fees-for-seating-children-with-parents.html",
-      "summary": "The Transportation Department is set to finalize a rule that would stop U.S. carriers from charging families for keeping children under 13 beside an adult when adjacent seats are available, according to Simple Flying.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-05T11:05:41.191497+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/frontier-airlines-a320-denver.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "US DOT Set To Ban Airlines From Making Parents Pay To Sit With Their Young Kids",
-          "url": "https://simpleflying.com/us-dot-ban-airlines-charging-parents-sit-with-young-kids/",
-          "feed_url": "https://simpleflying.com/us-dot-ban-airlines-charging-parents-sit-with-young-kids/",
-          "published": "2026-12-05T05:33:54+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Princess Juliana International Airport’s Runway Leaves Wide‑body Pilots No Margin for Error",
-      "slug": "princess-juliana-international-airport-s-runway-leaves-wide-body-pilots-no-margin-",
-      "url": "originals/princess-juliana-international-airport-s-runway-leaves-wide-body-pilots-no-margin-.html",
-      "summary": "The 7,546‑foot strip at SXM forces heavy jets into precise glidepaths and immediate gear‑down tactics, with geography and jet‑blast hazards compounding the challenge.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-05T11:05:54.068558+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1795908208962.png",
-      "category": "Safety",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "The Island Airport Famously Giving Widebody Pilots Zero Room For Floating",
-          "url": "https://simpleflying.com/island-airport-famously-giving-widebody-pilots-zero-room-floating/",
-          "feed_url": "https://simpleflying.com/island-airport-famously-giving-widebody-pilots-zero-room-floating/",
-          "published": "2026-12-05T02:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Norse Atlantic Fleet Status Remains Uncertain Amidst Legal and Insolvency Proceedings",
-      "slug": "norse-atlantic-fleet-status-remains-uncertain-amidst-legal-and-insolvency-proceedi",
-      "url": "originals/norse-atlantic-fleet-status-remains-uncertain-amidst-legal-and-insolvency-proceedi.html",
-      "summary": "Following the airline's bankruptcy filing, the status of its 12 Boeing 787-9 Dreamliners remains in flux as the carrier contests lease termination notices issued by major lessors.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-05T11:06:06.497993+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/norse-atlantic-787-9.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Does A Lease Termination Notice Mean Norse Atlantic's 12 Boeing 787-9s Have Been Repossessed?",
-          "url": "https://simpleflying.com/lease-termination-notice-norse-atlantic-12-boeing-787-9s-repossessed/",
-          "feed_url": "https://simpleflying.com/lease-termination-notice-norse-atlantic-12-boeing-787-9s-repossessed/",
-          "published": "2026-12-05T01:00:18+00:00"
         }
       ]
     }

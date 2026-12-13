@@ -1,95 +1,25 @@
 {
-  "updated": "2026-12-12T17:14:12.620312+00:00",
+  "updated": "2026-12-13T16:32:21.786461+00:00",
   "articles": [
     {
-      "title": "How Exactly Does Frontier Airlines Keep Fares Low Even Though It Flies Some Of The Newest Airbus Jets?",
-      "slug": "how-exactly-does-frontier-airlines-keep-fares-low-even-though-it-flies-some-of-the-newest-",
-      "url": "https://simpleflying.com/how-frontier-airlines-keep-fares-low-even-though-flies-newest-airbus-jets/",
-      "summary": "Frontier Airlines operates some of the newest jets available while keeping its fares low.",
+      "title": "Why Would A Plane Fly For 10 Hours And Land Where It Started? We Tracked 37 Flights To Nowhere",
+      "slug": "why-would-a-plane-fly-for-10-hours-and-land-where-it-started-we-tracked-37-flights-to-nowh",
+      "url": "https://simpleflying.com/longest-flights-to-nowhere-since-august-2026/",
+      "summary": "Fall's longest U-turns in the sky from around the world.",
       "source": "Simple Flying",
-      "published": "2026-12-12T17:00:17+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1795906495238.png",
+      "published": "2026-12-13T16:00:17+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797096037120.png",
+      "category": "Airlines"
+    },
+    {
+      "title": "American Airlines Has 165 Airbus A320-Family Jets On Order: Here's What We Know",
+      "slug": "american-airlines-has-165-airbus-a320-family-jets-on-order-here-s-what-we-know",
+      "url": "https://simpleflying.com/american-airlines-165-airbus-a320-family-jets-on-order/",
+      "summary": "Why AA is putting America's top planemaker on the back burner.",
+      "source": "Simple Flying",
+      "published": "2026-12-13T15:00:17+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/american_airlines_a321neo_bright_1920x1080.avif",
       "category": "Aircraft"
-    },
-    {
-      "title": "Delta Air Lines Flies 163 Boeing 737-900ERs, More Than Any Other Aircraft Type In Its Mainline Fleet",
-      "slug": "delta-air-lines-flies-163-boeing-737-900ers-more-than-any-other-aircraft-type-in-its-mainl",
-      "url": "https://simpleflying.com/delta-air-lines-boeing-737-900er-largest-fleet-type/",
-      "summary": "Why a stretched single-aisle is the backbone of the world's third-largest fleet.",
-      "source": "Simple Flying",
-      "published": "2026-12-12T16:00:17+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/n861dn_-_sea-_2022-05-27.jpg",
-      "category": "Aircraft"
-    },
-    {
-      "title": "Why Quad-Engine Freighters Like The Boeing 747F Face New Flight Planning Complexities Under The UK's Proposed EDTO Rules",
-      "slug": "why-quad-engine-freighters-like-the-boeing-747f-face-new-flight-planning-complexities-unde",
-      "url": "https://simpleflying.com/why-quad-engine-freighters-boeing-747f-new-flight-planning-complexities-uk-edto-rules/",
-      "summary": "UK EDTO rules could reshape Boeing 747F flight planning, making cargo fire suppression, diversion limits and airport availability crucial.",
-      "source": "Simple Flying",
-      "published": "2026-12-12T15:00:18+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796426485857.png",
-      "category": "Aircraft"
-    },
-    {
-      "title": "Wizz Air Suddenly Cancels 10 London Routes: See Full List Now",
-      "slug": "wizz-air-suddenly-cancels-10-london-routes-see-full-list-now",
-      "url": "https://simpleflying.com/wizz-air-cancels-10-uk-routes/",
-      "summary": "This comes as the low-cost carrier is adding more routes from its two UK hubs.",
-      "source": "Simple Flying",
-      "published": "2026-12-12T14:30:12+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/772-wizz-air-airbus-a321-insectworld-_-shutterstock.jpg",
-      "category": "Airlines"
-    },
-    {
-      "title": "Plane For Payroll: Why Early Southwest Airlines Crews Learned To Turnaround Flights In 10 Minutes",
-      "slug": "plane-for-payroll-why-early-southwest-airlines-crews-learned-to-turnaround-flights-in-10-m",
-      "url": "https://simpleflying.com/why-early-southwest-airlines-crews-learned-turnaround-flights-10-minutes/",
-      "summary": "Legal battles put Southwest in extreme financial hardship, necessitating a revolutionary turnaround strategy.",
-      "source": "Simple Flying",
-      "published": "2026-12-12T14:00:18+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796249493342.png",
-      "category": "Airlines"
-    },
-    {
-      "title": "Iberia Cancels All Flights On 7 International Routes: See Full List Now",
-      "slug": "iberia-cancels-all-flights-on-7-international-routes-see-full-list-now",
-      "url": "https://simpleflying.com/iberia-international-cuts/",
-      "summary": "Most of the services in question are short-haul.",
-      "source": "Simple Flying",
-      "published": "2026-12-12T14:00:18+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/396-iberia-airbus-a320neo-craig-russell-_-shutterstock.jpg",
-      "category": "Airlines"
-    },
-    {
-      "title": "Southwest Airlines' New 6-Hour Alaska Route Is Flopping: Here's Why",
-      "slug": "southwest-airlines-new-6-hour-alaska-route-is-flopping-here-s-why",
-      "url": "https://simpleflying.com/video/southwest-airlines-new-6-hour-alaska-route-is-flopping-here-s-why/",
-      "summary": "Southwest Airlines has not flown to Alaska for long. The increasingly evolving hybrid operator's first service to the state was on May 15, 2026. Two routes were available from the get-go, with flights from Las Vegas and Denver, both of which are major cities for Southwest.",
-      "source": "Simple Flying",
-      "published": "2026-12-12T13:31:18+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/southwest-alaska-flop.jpg",
-      "category": "Airlines"
-    },
-    {
-      "title": "227 Flights & 100 Different Airbus A380s: What This Frequent Flyer Has Learned About The World's Largest Passenger Jet",
-      "slug": "227-flights-100-different-airbus-a380s-what-this-frequent-flyer-has-learned-about-the-worl",
-      "url": "https://simpleflying.com/227-flights-100-airbus-a380s-passenger-perspective/",
-      "summary": "We caught up with this Airbus A380 superfan.",
-      "source": "Simple Flying",
-      "published": "2026-12-12T13:00:17+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/airbus-a380-superfan.jpg",
-      "category": "Aircraft"
-    },
-    {
-      "title": "Why American Airlines Keeps Its Largest Maintenance Base 250 Miles From Its Fort Worth Hub",
-      "slug": "why-american-airlines-keeps-its-largest-maintenance-base-250-miles-from-its-fort-worth-hub",
-      "url": "https://simpleflying.com/american-airlines-keeps-maintenance-base-250-miles-from-fort-worth-hub/",
-      "summary": "From it's wartime roots, Tulsa Tech Ops remains essential to the airline.",
-      "source": "Simple Flying",
-      "published": "2026-12-12T12:26:03+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/06/250-miles-airlines.jpg",
-      "category": "Airlines"
     },
     {
       "title": "American Airlines 737 Declares Emergency As Pilots Shut Down Engine Stuck At High Thrust",
@@ -97,9 +27,79 @@
       "url": "https://simpleflying.com/american-airlines-boeing-737-runaway-engine-overspeed-emergency/",
       "summary": "The uncontrollable high thrust forced the crew to declare an emergency.",
       "source": "Simple Flying",
-      "published": "2026-12-12T12:15:22+00:00",
+      "published": "2026-12-13T14:51:46+00:00",
       "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/735-american-airlines-boeing-737-800-robin-guess-_-shutterstock.jpg",
       "category": "Safety"
+    },
+    {
+      "title": "Pilots Request Police After Man Dressed As Pilot On Boston-Bound 737 Insists He's \"In Charge\"",
+      "slug": "pilots-request-police-after-man-dressed-as-pilot-on-boston-bound-737-insists-he-s-in-charg",
+      "url": "https://simpleflying.com/copa-airlines-passenger-dressed-as-pilot-737-boston-police/",
+      "summary": "A dispute over lavatory access escalated after a passenger made an extraordinary claim to cabin crew.",
+      "source": "Simple Flying",
+      "published": "2026-12-13T14:29:59+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/copa-airlines-boeing-737-above-the-runway-1.jpg",
+      "category": "Aircraft"
+    },
+    {
+      "title": "Why Airbus Built The A330 With Versatility In Its DNA",
+      "slug": "why-airbus-built-the-a330-with-versatility-in-its-dna",
+      "url": "https://simpleflying.com/why-airbus-built-a330-versatility-dna/",
+      "summary": "How did the Airbus A330 become one of aviation’s most versatile widebodies? Its remarkable evolution holds some surprising answers.",
+      "source": "Simple Flying",
+      "published": "2026-12-13T14:00:17+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1795909347785.png",
+      "category": "Aircraft"
+    },
+    {
+      "title": "Mid-Flight Throttle Jam Triggers FAA's Second Airbus A220 Safety Order In A Week",
+      "slug": "mid-flight-throttle-jam-triggers-faa-s-second-airbus-a220-safety-order-in-a-week",
+      "url": "https://simpleflying.com/video/mid-flight-throttle-jam-triggers-faa-s-second-airbus-a220-safety-order-in-a-week/",
+      "summary": "The Federal Aviation Administration (FAA) has ordered throttle quadrant replacements on certain Airbus A220 aircraft after an in-flight incident left pilots unable to reduce thrust from one of the jet's engines. The order was issued within the same week as an earlier Airbus A220 safety directive that prohibits the twin-engine jet from taking off in freezing fog conditions.",
+      "source": "Simple Flying",
+      "published": "2026-12-13T13:32:17+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/a220-throttlejam.jpg",
+      "category": "Safety"
+    },
+    {
+      "title": "Emirates Cancels Every A380 Flight On This 3-Hour Route: See Map Now",
+      "slug": "emirates-cancels-every-a380-flight-on-this-3-hour-route-see-map-now",
+      "url": "https://simpleflying.com/emirates-cancels-every-a380-flight-on-3-hour-route-see-map-now/",
+      "summary": "The airline was set to redeploy the type on the route on march 28, 2027.",
+      "source": "Simple Flying",
+      "published": "2026-12-13T13:00:17+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/632-emirates-airbus-a380-toni-m-_-shutterstock.jpg",
+      "category": "Airlines"
+    },
+    {
+      "title": "The Embraer E175's 76-Seat & 86,000-Lb Cap Is The True Explainer Behind No US Airline Being Able To Fly Its Successor",
+      "slug": "the-embraer-e175-s-76-seat-86-000-lb-cap-is-the-true-explainer-behind-no-us-airline-being-",
+      "url": "https://simpleflying.com/embraer-e175-76-seat-86000-lb-cap-true-explainer-no-us-airline-fly-successor/",
+      "summary": "Why the Embraer E175-E2 refuses to sell.",
+      "source": "Simple Flying",
+      "published": "2026-12-13T13:00:17+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796426187919.png",
+      "category": "Airlines"
+    },
+    {
+      "title": "Allegiant Air's Chicago Flights Went From 58 To Zero & Now It's Exiting For Good",
+      "slug": "allegiant-air-s-chicago-flights-went-from-58-to-zero-now-it-s-exiting-for-good",
+      "url": "https://simpleflying.com/why-allegiant-air-chicago-flights-50-zero-exiting-good/",
+      "summary": "Allegiant Air is ending all service at Chicago Midway, a six-year presence that began in May 2020 with four routes.",
+      "source": "Simple Flying",
+      "published": "2026-12-13T12:00:17+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796421016298.png",
+      "category": "Airlines"
+    },
+    {
+      "title": "How Much A General Electric GEnx Engine Costs For The Boeing 787 Dreamliner & 747-8",
+      "slug": "how-much-a-general-electric-genx-engine-costs-for-the-boeing-787-dreamliner-747-8",
+      "url": "https://simpleflying.com/how-much-general-electric-genx-engine-costs-boeing-787-dreamliner-747-8/",
+      "summary": "The GEnx engine is a key cost driver for both the 787 and 747-8, although getting into the weeds helps understand these costs better.",
+      "source": "Simple Flying",
+      "published": "2026-12-13T11:00:17+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797095694828.png",
+      "category": "Aircraft"
     },
     {
       "title": "Autoflight V5000 Matrix",
@@ -202,22 +202,92 @@
       "category": "Aircraft"
     },
     {
+      "title": "NSG, Kerala Police conduct joint counter-hijack drill at Thiruvananthapuram airport - The Hindu",
+      "slug": "nsg-kerala-police-conduct-joint-counter-hijack-drill-at-thiruvananthapuram-airport-the-hin",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcVl4bEtyd3dBRlpoMkdCbGluQm9KOGgwNU8tcTFyWmpPOXFnMm5FUTV5TlE4ZnJCNDIwOGpXa2t2cU1oa3c4YzNwZUZaekQtRm1VdkczY1I2WGg0QUcteWZhQ05IRjdhNk9TN0puaVJHQWpzeG1SSW5KSEwyaldwNkJxZkVfcmlZRlBuYkRzZlhneUV4WWR6YjNyTXZRaUY5RURaaUdiV3RhWENsNGxGc2d6QjcyZmJCZnM0QkkzRlBmS0xnb1BETFp1ZzdpTUxFMXJSMjF4X0dnZUpVUkMwS1hR0gHoAUFVX3lxTE81ekQ1YmszV0psWU0tRXIyZDZEUWtQVHJsdUhnZl9WTDJ4TmJDRXcyVTRfRFlQX3RCRFNPcVJNWW9lNU12WjdDS0xjOXBfTkxITEp3T2dNSlpOZkVxc3Y2T1I5VWVtOFFybXpya1M3S3FZaWs3a0MzeF9fUFNxYWpVWndPaWFOR0N3c2pIVVgtWTZfWXJnZmJuQ2NFZl9mdWhkbHM1VW4zM0hteUZBMG02ZmtXLTRCaEdZNV8yQ2RhSi0xRzdUNmR1WGdUWmk4WDRNQzZYQlZZTGNTTHNTQzdEcnFXWWNoSFA?oc=5",
+      "summary": "NSG, Kerala Police conduct joint counter-hijack drill at Thiruvananthapuram airport The Hindu",
+      "source": "Google News",
+      "published": "2026-12-13T14:06:36+00:00",
+      "image": "",
+      "category": "Industry"
+    },
+    {
+      "title": "DGCA asks airlines to strengthen preparedness to deal with IT system outages - BusinessLine",
+      "slug": "dgca-asks-airlines-to-strengthen-preparedness-to-deal-with-it-system-outages-businessline",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPN1ZQNG1fRFdURXNqZmN2SHlrel9QRkNpdXpFRnpvM1I3OGhxMUpxeWRzTndGOVh0UWd0akZZQUs1WWFEQ0FtN2h6dW5rRENIeGR6TGVzdnNSMWREOWRJSTQwNnBOc3lmRTIyYUpUMDlPQ09UV1V3MFFPa0FhRGJGQXlpNFNlNmkwZkFKNjVUXzdDck9xT2M0TjBKRkhhWjlrNTFIdGVCSk1LLWo1NkNkbWVUNGlxY3lybnBJcjBMWFpDNkhsc2Y1R3lUUms3VXZfRDJtMDlmUEpjUnVteFpmamZvWVk0d9IB7AFBVV95cUxONDdULXhmb0pNc01iTWh4X0tGenVFNG5ZQVd1clpJX0dXLTg2NWkyZk5McVNyTlRIYmxWbDZlb1pwVERsN2VyYmdsbndGWmdOUnA5aF8tWi1xdkh6Qjc5VEdMVjdhNi11NDlLWUFqeExELUdOOUpYaGxMQWt0OUtnNC1hRDQ5UmQ4UVdodURjYThBQ2JfdGRzamVrSU0xcEVWaUx4Njd3YXAtbkxtamZZeTdHRFVXN0xoQTNFUEhFb3FLQlpuS0xoMFhTR2xCRFhWcEZYSXBXcGZ4UHJWOFd2eGo5TTBDZEhkMlhDbQ?oc=5",
+      "summary": "DGCA asks airlines to strengthen preparedness to deal with IT system outages BusinessLine",
+      "source": "Google News",
+      "published": "2026-12-13T10:53:06+00:00",
+      "image": "",
+      "category": "India"
+    },
+    {
+      "title": "DGCA mandates airlines to enhance IT outage preparedness - Rediff.com",
+      "slug": "dgca-mandates-airlines-to-enhance-it-outage-preparedness-rediff-com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUEEwZnhsQUtJREJTS2VxdmNLZ2cyTDdWdHhIdUVfM05ubURHTFY5NV9CRGJqMDNjdHQ0SGpNRHpHeUxpRlhXR0JvUDZHbTZyWkVJQTFxNFg3OGU1TjRZNDFIeW1SZHRxTy1kVXA4anU3c2h4aVYxTEJVSzg5bWtmSHBjMFlvRkQ0bWdwbTQzbmVaM0xsZDhGNWlxemZ0TTQyX1dSZDBiRdIBqgFBVV95cUxPZXhUYlJaQ0RsU3Z5YW1jamtUMVJwdVZZSnd4OTVJUGd0eUt6LVE3MWVXcjZwUm9Bc3dxaURhWUVScTREdkw2bnJoT3U0cEtmSmR1Q0lVZHZPRWZOR3pSX2s2dnpmUHlUZDNEN3NJbE53T3dlQVdRZ21sWEFRZGhQWlpNZE84UzJNWmpBcFNNTGlTaVBQTXNYOFNyMjA1SnNqWjd2ekx2eHZEUQ?oc=5",
+      "summary": "DGCA mandates airlines to enhance IT outage preparedness Rediff.com",
+      "source": "Google News",
+      "published": "2026-12-13T10:33:52+00:00",
+      "image": "",
+      "category": "India"
+    },
+    {
+      "title": "UK Withdraws Offer to Sell India Second-Hand C-130J Aircraft - India News Network",
+      "slug": "uk-withdraws-offer-to-sell-india-second-hand-c-130j-aircraft-india-news-network",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeTBxY3FnN1dwRThHQTJzNTBDSlNQeVdPZFJ0cHNtUXV4dXFabGZycjVnb1ZYYzIwdi1QeHIxaG4xdXBvRVFPU1FHazJTLUF4TWVhR0xHVmRSbmVYSEFlTlZ5Ry13Tlo1VWZSdkRLLUEwMHprVHhCNXJQcWpUME00eHU3UE9lb3BQaHIxeC1nVEtRSjdMU2JtbzZmZ1pMWE83MVdlUw?oc=5",
+      "summary": "UK Withdraws Offer to Sell India Second-Hand C-130J Aircraft India News Network",
+      "source": "Google News",
+      "published": "2026-12-13T10:06:28+00:00",
+      "image": "",
+      "category": "India"
+    },
+    {
+      "title": "DGCA Issues Advisory To Airlines On IT Outages, Seeks Stronger Contingency Plans - NDTV Profit",
+      "slug": "dgca-issues-advisory-to-airlines-on-it-outages-seeks-stronger-contingency-plans-ndtv-profi",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdDF2WTgySTRtN0pnSUlhSDlrNWg2SVZhMEhreUxyX0tzZXVjYkFwNjhRd1BpeUlWZWVta1lwTWIwVGozeFctTHBVbTQ4ekoxYWs1dVB0aGs0XzZMWkx4SXhjUHRZenpOZ1NIRjdHUm8zWW93Vmp2U1BpZkFiUk1KcjZTM241NzFhTVp0bnBUcUNBM2hQaDlCbG9mTDVYbTFYSmdtenRwSktKNVVhYXUzV2JLVjZhQVYwSlVHMGF3?oc=5",
+      "summary": "DGCA Issues Advisory To Airlines On IT Outages, Seeks Stronger Contingency Plans NDTV Profit",
+      "source": "Google News",
+      "published": "2026-12-13T09:39:31+00:00",
+      "image": "",
+      "category": "India"
+    },
+    {
+      "title": "IT system outage: What DGCA told airlines on dealing with possible disruptions — ‘Inform within two hours’ - Livemint",
+      "slug": "it-system-outage-what-dgca-told-airlines-on-dealing-with-possible-disruptions-inform-withi",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNa3BjeVpnRmVjNFBleGc5Z0xHWVdpdWdsdU1LYzBXY0RoTHppN3I3QUZPS29pN0NjdEJIRlEySEY2UTVITlU1X2wyNWZaS1VFdTlVQjloRldjT2JSNGg1cmJBMVhUeXpEdjN6NUlRc2NjZV96d3dEaTltTVhqSFotUmJQczU2SDZvVUtiOVEyckF3MWpUcEl0VHBfempSNjNTYm1kMFRLZlBKc1BNa0o2TTlEdXZ6OU9Lc3BBVlZ5Z0hhYTJYQWw0Q1NpazFtOHFxYzFfVll1S0swVkRmM3RmTjFqbWliZWo1ZTdvTVln0gHzAUFVX3lxTFBrTWtUZkF5bEdTeDBBM3pNSEpnalV2d3ZORHNKN0NqWG9FeFVfRG4yazRURDVZT1h2aVB0akJacl9RUGdBWFNjaTYzSEZkMWJxY2FSbWcya01vRnNsSGNjWlBZc01nYWVRaXRXa19hOEdsT0E3LTNxOFZHQVFYV3hHNHA5bC00OHY3cER1Mng0VFZjakNSSHNYOFM1R08wMUt3SGhVLVV0bzBBcWVKRnpDeVNqdS1UOXdGbU45UGNVcXBUQTBFZ3Rtc0x0bU5YMlZRbm5JQTczUzhfa0UtVWY1WTVPb1Y5QW1CQUEzQWJkdFQyYw?oc=5",
+      "summary": "IT system outage: What DGCA told airlines on dealing with possible disruptions — ‘Inform within two hours’ Livemint",
+      "source": "Google News",
+      "published": "2026-12-13T09:29:28+00:00",
+      "image": "",
+      "category": "India"
+    },
+    {
+      "title": "160 non-scheduled aircraft movements within 5 days in Jaipur airport - Rediff.com",
+      "slug": "160-non-scheduled-aircraft-movements-within-5-days-in-jaipur-airport-rediff-com",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUlpTaFpHRmV4aThra3hDX0tuVW1raXVfUkQwdHl6NzIzM2hYWUNIZmlPbnFHbFBvVmgyMktpMEpaVVdvR3dKbVZBN3JsMGx0QUZIaDd5Z0lHbG0zZThBSTF1djZPNnQtY0xMTVhQck01ZzZSNkFFZ25IZ2NQbTZaSWFHLV9jTW5oSU41OU0zaGgwaUdFVURKX3hMODNJaGZVellCVEM4VUV2MHAtZEF1UC1RSzVHSWYzQW1EelBuLS1aQzhGdW52WTZUcUNCZkVWNWRDNENWUGZwUkVYbEU5SGVydzFOdw?oc=5",
+      "summary": "160 non-scheduled aircraft movements within 5 days in Jaipur airport Rediff.com",
+      "source": "Google News",
+      "published": "2026-12-13T08:42:02+00:00",
+      "image": "",
+      "category": "Aircraft"
+    },
+    {
+      "title": "Frankfurt Airport workers die after malaria infection - DW.com",
+      "slug": "frankfurt-airport-workers-die-after-malaria-infection-dw-com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOODFrb1lWZWp3V3BoYkNrLVlzbktaSDhIeHdIeElBTkxueXAtMzlGVU03d3Vvb3QxWjllbWsyekwyNlJIOWNjUU1hOWhQNTBxcEFFb21xSkhTSmtrai14UTFtSklQZFJsUGxyanFhM3pub2Y3Y3F2NElvWndjOFN4YV9oT01PU0RBa0p5X1R0d9IBjwFBVV95cUxObXNxaEhsNXpYNkRCekU2bDJNZE96bFZnaXRwZ3NTNHpCY3ZsTzhQYmZWMDc1RnNkVWxBNDdmMFprRmJXVVhmODBqS1JGM1V2MTR4Y0djc3RyX1RLVWZBejd6TUtMUUdiUXptUC0yVDE0MnZrXzYzNEZxSlpjbDJxVzJQZWVrV3h3Zlh0bURkVQ?oc=5",
+      "summary": "Frankfurt Airport workers die after malaria infection DW.com",
+      "source": "Google News",
+      "published": "2026-12-12T18:48:56+00:00",
+      "image": "",
+      "category": "Industry"
+    },
+    {
       "title": "ATC officer, IndiGo cockpit crew responsible for 2024 Mumbai airport runway incident: AAIB - The New Indian Express",
       "slug": "atc-officer-indigo-cockpit-crew-responsible-for-2024-mumbai-airport-runway-incident-aaib-t",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWVktd25tS2lRUFEwNW93REJHT0VaVExTdVBHdmxpSFNsYW1kRW5YR3hCWGVOZHp3RGUzVTBpWm5xZzNWUkZoY1d4VWk1X3ZlWFMwbElMbHBjeG1WY05FMEdzLTFoXzl1VklRVnJkczNaT3VJV2trTW5rVU5oX0Y3RTE5bjNTUkpLN0NYWmYtelc1WVdUQjJ0bEdxU1NYTFlnemkyOFVESmlMZWNqM3hIQkFiNURwMF9uU21YT0MtZS13Snl4TDZ0cXFNTGU1U3dJLUlLVzF30gHjAUFVX3lxTE9mT0laTlo4VjRLcXp1YXZUdU5CcEptU284ellCallhRUhyeWZnWVhTVnVVZEhiX2JXQ2FieDVFZ040b0tpOXJhVlVBdlltX3NnSGc3ZzQxS1lEcGhnWUEtb045RW1ZMDRpTG1PUU9NTWlGaVlwRmN1Q05Vb3gtV0JrTVhpcnRsRHJKaGllSDJCUGRWaHBLQjU4U0tHXzI5SHRoZ1pZai1WajJJZ3F2TlNKTnJLYUZJLUJqemh5UFRyV0JCS1dXbksyYTRIR1R6S19jY3BEbGtNekd6MUhXc19DSlBF?oc=5",
       "summary": "ATC officer, IndiGo cockpit crew responsible for 2024 Mumbai airport runway incident: AAIB The New Indian Express",
       "source": "Google News",
       "published": "2026-12-12T17:00:14+00:00",
-      "image": "",
-      "category": "India"
-    },
-    {
-      "title": "Worker dies after speeding airport vehicle rams work-trolley on Indore runway - The New Indian Express",
-      "slug": "worker-dies-after-speeding-airport-vehicle-rams-work-trolley-on-indore-runway-the-new-indi",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbWR6WjZDc0VRcWdybmtSa2wwanV0Q3RJRjg3anRJVVBXRUtQX2poQjR4TXJQUW1BVXBZUVVJS2VsZW1wSEhmU3l3dW9waDRrVWRwNnkzVDloWUt2M3ZiUXF5WWZCSkZ0cThIWjRxTjdCeUlZc1BMX1FwVHlhclBBakFNNmp6cmJIbzdoWm5EcF9qWmFybzFxaUpVRVZWZlBNMGx2bkRnUlVEUE9KNVdDZDQxak1HTmZlRzl5aVZEUlpnQV9KV3dnRVQ4bnFLRGRFM01yMWxUQmp5UFdZ0gHqAUFVX3lxTE8xV1c5X1pFTnBnS1BYT3NVWjJyQjFLQ3BUalFYWFBNZ1RtWm1CYkVDV29ycDl5VVJWWFJfYWFVVG4zWElvak1hTWFyMkRCcGMtcGxJb0Y3bVFSNkVJTE8tTm9PTkJOcUluVGpHMWdvaFlsRGhzZWJjYVRPV1VHdVlxbTlualRhTzFhZGhBdXNGLTA5enhsNDdSTW1EWjFDQS1CeTRVM2xEYm83VEdwckZTRXBKR3hnX3ZsbjJmclpNLTR2MGxzMnc2RDhCUGRZc3FnLXdLeFRNX0ZsNm0wRXVSZWswOHhwcjJGdw?oc=5",
-      "summary": "Worker dies after speeding airport vehicle rams work-trolley on Indore runway The New Indian Express",
-      "source": "Google News",
-      "published": "2026-12-12T16:16:33+00:00",
       "image": "",
       "category": "India"
     },
@@ -232,42 +302,22 @@
       "category": "Aircraft"
     },
     {
-      "title": "Air India Group gears up with extensive measures to minimise fog-related flight disruptions - The New Indian Express",
-      "slug": "air-india-group-gears-up-with-extensive-measures-to-minimise-fog-related-flight-disruption",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMHNibXgyOVUzaGlVcGUwcDVjRTlFR2dsaW01aFBseFFIeU9iQjM2OUdFQ1phal9kX3VocldXczZyVHdaSV9jMXBpVzJVWDRRVTFRMGVydG9pWDhOZW43bTlPblNER29kYU8xOE9DTENqeXpCZGRyZUVWVG1yWEF1bW03YUQtMGtyWXEtcmZySmFQUTlzOUp0M09aR2hTVmdvOTl3VW9WUEw4V05obkJ3dDFUUDRIdVpFRjZKUmFmS2xUVlJ2UTJfR1BNb3lCSE85ZzJqVERXSlQ2QdIB5wFBVV95cUxPYWM5UGxkQ3Y2SWNscVRCNlVjNDlTTF9ZeTgwWk5jb3ZpYzUzME5xelVtbkR3M3lUMklDUkZITldjbENBRVRQQ1p1eHlUc3VheFlWQ05hMk5hOUZ3aXJCdTdtZHdrNEY0cDhvR2l6YndlbUo0Y3hkWnBSclAxWmMtQmhNbko5YUFWeVZ3Yk5MRURXcDBpdUhMMTNVV011ckx0N01sSjcyYk11M0lTTGY3WkhDUlc0dGpIcGdqNTAzWDZhbmJnSDNtT0l1MFlfd0ZBVlc2anlJcUNnYzl5UFUyS1FDS1JVWEU?oc=5",
-      "summary": "Air India Group gears up with extensive measures to minimise fog-related flight disruptions The New Indian Express",
+      "title": "Woman Boards Flight To Toronto On Another Person's Passport At Delhi Airport - NDTV",
+      "slug": "woman-boards-flight-to-toronto-on-another-person-s-passport-at-delhi-airport-ndtv",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd0ZVUnFMc1p5a21aNUdYVXhzdlNFVmtFcXBDVzBSLTVURVo4Njd0Q2lsb3VkNkJQY3RublFOUE9ZdXAyLVRHRFR5WmdRTHFHMkRXM09LYV95dGdodk1ZTVVuVjJQMnlqTnZkYnRhdVhmT3JsWlh1U0JqdVZBb3Ruc1dsWkozQXFoaGFybWJnNndLUjNyd1p3b0U5OVpYbVk1MWM3TnZScW1KeG5EcEZ2dnlZWlp1TDDSAb8BQVVfeXFMTWtVWVA4amdTM2lhSlNlYmVpcHpFWWU2OUVmTFBNenIwMnM5Mll0cUVSd2l5SmtfV1AzVFg5V2ZHOWlrY3VUeDRDSmtVYzZCcmxMck9Ed1JtVnlMam5zOVJ3M3RlWmR2U1kycW5KUDhxdjIwVGRsQ2tNQUI5TldudmNlMjFudGZVQ1FQa0puaU1jQ1JNaEJoS3VnaTBLX0Q5SlVOc3ZCZEp3VTQwcS11Y0ltdkdUdzJ1a3k2TTlUNTg?oc=5",
+      "summary": "Woman Boards Flight To Toronto On Another Person's Passport At Delhi Airport NDTV",
       "source": "Google News",
-      "published": "2026-12-12T15:13:26+00:00",
+      "published": "2026-12-12T15:16:13+00:00",
       "image": "",
       "category": "India"
     },
     {
-      "title": "Airline cyber attacks: Ryanair, Jet2, Virgin Atlantic face customer info leak - The Times of India",
-      "slug": "airline-cyber-attacks-ryanair-jet2-virgin-atlantic-face-customer-info-leak-the-times-of-in",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTTJkcjRNSm9ySzNvd1V4ZnBmZDBIMjdlOHVaa1NUZEhsUHFkM1JxMUhUZGNZMGhvYVJQZE9fbnVKLWwzT3k4SFdweG04cUI4Wi0zWllOSGlGNy1LdExPWWtTZHlNY20zQTNSZ3F4ZUlTekdMNmlPTnNLNUNJOHBKbjQ2RU0zeDFNa182N2M2RENrQmhmdWtxNXJlZmx4NFR0MUg1bjJVUjFtV0FncURURjF1SnR4alFkY3R2WC1rY19NcV91b1VkM2pKcU83REpsNnNFN21iV3RybGx1ZlHSAeMBQVVfeXFMT3A0VnJmM2pfV2V4UFpaTGN1UExRWGwwREx5YzJSd1hKbnZrUUVJamV4aEIyYWRIZkFrSV96UXU5TGQxR1lqQ2Z6MzhWbUhuRlVKS1hCaW9JR0ppTE5jZ0VQUFlrTHNZU29CRGVoc29KSW05N2MwMWwwUFRubXVjN1J3eFlQVkM4TERYTi1xMVIxUjhlSFFCbkVtWV9wUzFWMEswTm1najNwM0dTWlM3LW5XcDRndlJ2QXN5RUFuWFBDQ3FnT3cyQW1yQWRPZEg1WXEzYnR5azlNUVNfZGp2aXBGdkk?oc=5",
-      "summary": "Airline cyber attacks: Ryanair, Jet2, Virgin Atlantic face customer info leak The Times of India",
+      "title": "DGCA puts airlines on alert over IT outages, seeks backup plans to prevent flight disruptions - The Tribune",
+      "slug": "dgca-puts-airlines-on-alert-over-it-outages-seeks-backup-plans-to-prevent-flight-disruptio",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYUwxWVNsQ0ZNX1RtSE9HZzVQQ0dvLWhubjhxSHEtRkl4UkV6djJuTDBrQXpJbGg4QVpiMGxHZTY5NDNPNThtaTJIQ2JMRkNhUS0wdW5jQ3VXdWpLbnZSZ1VEOVI0MzRlVWJ1ZVJ0bHE3OVRrb2hoTmxKanhGTURIX09tOEJlc0Mwc3h0T2NLN2JEQ0l0N1N4UUtHUUl2YVVMMUxkQ0kzbndMTnd3VWh5cW1VVXcyUXcyNUh0RWdOeVplbEVNWjJUdDR0ZHZ6d9IB0gFBVV95cUxQLXhnQjgtdjcxeFpaY3lBWW83blBuOFlQRFIzQTNLU2gzZUF6ZXJoczA4dElSbTRnUllqRmVOVUM5b1hLMHhuS2FUMXl0VUl1RjJPYlp3dGFxUTlvS2h1eUNRcUNSb29ZbWhKVy1XSlNUMVgxNDJ1UTBWbTR1LXBDMWREeHZVbXQ1V1VELWtPcXBJUFFJbnA4alMtM2pnZmEzQzI3b05CLWRRQ3pNSm1ZaGRQby1DNkNETzBIOVdzUVE1NnZreWRxMzJ4bDUzV0FWRnc?oc=5",
+      "summary": "DGCA puts airlines on alert over IT outages, seeks backup plans to prevent flight disruptions The Tribune",
       "source": "Google News",
-      "published": "2026-12-12T15:12:00+00:00",
-      "image": "",
-      "category": "India"
-    },
-    {
-      "title": "Drill tests emergency preparedness at Coimbatore airport - The Hindu",
-      "slug": "drill-tests-emergency-preparedness-at-coimbatore-airport-the-hindu",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdG1QOUczdGVNZFl0S1dLbElKcG5KLUMzaTlPZGNQRnFoc1ZRX242dmVrNEJEWVBxQWFDakdPOXRndkl0eTJKd3NkMGU1WEVuZUlPdERRTW82aGVkTHIydjZKdTZUdzFNRXZvNVBhbjU5WVZEbGJadkFmOHZCblloY2pKa2VtbWhLdVItQy1lUUw2VFcyd1F5STN0ZjBYVlNRQ1VjdzVLdDBOVkRPeUpFZHNIRXdSeUMzNV90cjJzWThyUdIByAFBVV95cUxNaGpwUW1KbFVFUEl3UEhZMWhBeUxVakVFT3IzVXpvS1pPeEdGeE00ZXA1SWw2Q19UMkp5VU5xckRYeEZBTnhXRmpmMHpRNWRpSXNHM1lNVVF4dTY2MHRqOWRabTM0OUZKZ0JfdnVoeE5ma3MwY2IyeWtFWjloMWMwd2FaLUtkWk1EZEM4RnlydTJJckRXQkZSWFJ6Z1djSW9CelNpam1uWUF0OXlvWjlqdDg1WXNubDFqM0tvU1VwMC1pd185OTdwaA?oc=5",
-      "summary": "Drill tests emergency preparedness at Coimbatore airport The Hindu",
-      "source": "Google News",
-      "published": "2026-12-12T12:44:43+00:00",
-      "image": "",
-      "category": "Safety"
-    },
-    {
-      "title": "11 months at sea: Why US aircraft carriers are staying deployed longer - The Times of India",
-      "slug": "11-months-at-sea-why-us-aircraft-carriers-are-staying-deployed-longer-the-times-of-india",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZEFWRjFWVGJ2LVdiVVctc2FCTjZENThvLURXRnFtS1lGb3RQUzZWM201c05Gd1B2bnpNcjduSnNXdTFlZGNpemJxWUZ5MW44WjFXQmxsTjhkbk5nN0hIUGxlUmhTUWNqM3l1NW5qODFLeDhGVlZER040WEt2TDE2M1FTQTV4SG5xbWEtSVlWZFJ1YVVyeHJrekwxNE42RXFDLTlWYV8wdXQtQU5DamV0eUNndlc1Q3hEN1FuUmtfdWhaZHRCRXcyNVFBVlYzRkFralBFSW1aT2hFWkJpUVo5MzZBNjktNmtO0gHuAUFVX3lxTE5kd0RpcEtGS0FFTjAyNk1va0pNS2JlYWpnbFVneG5FcVdmREY1UlRFUEl4U1QwY0t6am1FV0lnM284QVVhb1RFeDBEeUdlaFpqLU5MNFpHV1g3N1dxM1FRSEl3NVVLVDA4T3FGdXByWHZhQURSamRDUWdLLUxIZG9wVDRjbVJaT1RSb0dnbmxNU1V1YS1ON0pZZnFsendrMEpvTUlhRDg1bW85WGYyX3dBV2ljWjJ5ZkpYM1VUbjl5Y05Fazc5VDRqRmlNOTRCXzNCSXdaYnBoVEw1OFVTTm12YjY1Y2FqejhxQUVaMUE?oc=5",
-      "summary": "11 months at sea: Why US aircraft carriers are staying deployed longer The Times of India",
-      "source": "Google News",
-      "published": "2026-12-12T11:15:00+00:00",
+      "published": "2026-12-12T13:13:24+00:00",
       "image": "",
       "category": "India"
     },
@@ -282,54 +332,24 @@
       "category": "Industry"
     },
     {
-      "title": "Big business has failed Indian aviation. And the govt isn’t standing up for passengers - ThePrint",
-      "slug": "big-business-has-failed-indian-aviation-and-the-govt-isn-t-standing-up-for-passengers-thep",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZVE5WmZzcXE4NWYtWVhkMHVFX3VuV2pfQjhQcnFXRGpwdlI0T1hYRkhvV20yV2F3SlV4WXkwZC03WFJMamFyd1Q1OEdyVmc2ZlBldkxicE0zZHoxOVc2Nl9mZ18wUU1Oc2Rucll4bUF2YVJBMm9MMThMSEdZSjRYX2pJVkxqOHBOdWZtS3FqTmhFZ9IBlwFBVV95cUxQandNcnhDQUREaGpwd092QXJtRTlyQU9KR2JPOHgwNV9QaTdMTkFLYWxwRHRQb19vQ3dhT2l4Z3pyN2djVUpBY0xrLVFhQVktLWJQdFVtQ3NWZ3N3bGFEckttdmJ6VGx4M3hqbDVLZVV6T2dQek1xYzlkU25uM0w5YmdJZGJnNGlkWDJZWXNMSlhTMlJvZEJN?oc=5",
-      "summary": "Big business has failed Indian aviation. And the govt isn’t standing up for passengers ThePrint",
+      "title": "Airline stocks surge as oil prices fall to lowest point since August - Yahoo Finance",
+      "slug": "airline-stocks-surge-as-oil-prices-fall-to-lowest-point-since-august-yahoo-finance",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaWRaWVI2M1dEN0dqaFJFdXJFX1p4RDN5cFlTaUZ6bElYcFlkbmJ4LUZiMWVWcnV0UlY5Zmg4T05Kb0VHOWhPQmdsV3U0QzBRVXFuaHFTUXJuRThIcWhJdDBHM2RVWjJZN21pNzRZNHpIdlI0VHh5clEtSE8zM1Q4VDlpRnNSdUd2VllodDNNY3ZsMVRyclZCekZfbUdXTmFqWkJxWEZ2V2ZmUjVocHU1c2FaaURMSE90Qnl4N2s4ZmhjU25zR2ZlN0NWeWc?oc=5",
+      "summary": "Airline stocks surge as oil prices fall to lowest point since August Yahoo Finance",
       "source": "Google News",
-      "published": "2026-12-12T07:34:32+00:00",
+      "published": "2026-12-11T21:14:20+00:00",
       "image": "",
-      "category": "India"
+      "category": "Airlines"
     },
     {
-      "title": "American Air Eyes First Airbus A350 Deal in Split Widebody Order - Bloomberg.com",
-      "slug": "american-air-eyes-first-airbus-a350-deal-in-split-widebody-order-bloomberg-com",
+      "title": "American Air Eyes First Airbus A350 Deal in Split Widebody Order - Bloomberg",
+      "slug": "american-air-eyes-first-airbus-a350-deal-in-split-widebody-order-bloomberg",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWjVGaXhlTS1wZHB0bUpEN3VRbkg0QWlYY2czUkRlSXpjRmdUTm5VVGxCSFpOUExpN3VadGJpbnkza2VSN3JpRGthaEdqaFhoM3NWbE1yUV84R1dlVDlONEtaY1M1bUxMNlJZZGtkMUZJM3dmMDJ2X0JlWWtBT2E2OFNNMzNNdWs3Y1RMUElTS0RKWUp3X2VuQkhoSGMwUWN5Z24tVldacGpSZGtuQUdjNHdrX08zZw?oc=5",
-      "summary": "American Air Eyes First Airbus A350 Deal in Split Widebody Order Bloomberg.com",
+      "summary": "American Air Eyes First Airbus A350 Deal in Split Widebody Order Bloomberg",
       "source": "Google News",
       "published": "2026-12-11T19:28:43+00:00",
       "image": "",
       "category": "Aircraft"
-    },
-    {
-      "title": "EXCLUSIVE: India's markets regulator probes SpiceJet as airline fights for survival - Reuters",
-      "slug": "exclusive-india-s-markets-regulator-probes-spicejet-as-airline-fights-for-survival-reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONDNwLWxtandUVmV4RGJPTTNPb21kRjRmQmxuT2M0aUNFMEN0a3U5LU1LZm5ocVp0Q1NYVUM2ank4cXZDZ1pIZ29EbmNwYWEwMzVjMWwtbnc1ZkZGZUdra19BQ19xV2xOSnVIV2djUUdRSEhXVXJHNW5WNHR3V0ppWnJRQWIyNVl5R0U5Q1hhR3U0TDQ2M2N3UlBUUnlQcy04c2tuTGhJV1FsVGxjZTZCTHNnVjNFT3Vh?oc=5",
-      "summary": "EXCLUSIVE: India's markets regulator probes SpiceJet as airline fights for survival Reuters",
-      "source": "Google News",
-      "published": "2026-12-11T18:04:01+00:00",
-      "image": "",
-      "category": "India"
-    },
-    {
-      "title": "Emirates Brings Premium Economy To All 12 US Gateways With Its Latest Boeing 777 Retrofit - Simple Flying",
-      "slug": "emirates-brings-premium-economy-to-all-12-us-gateways-with-its-latest-boeing-777-retrofit-",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVkoxWWgxSXV6bzBqUjg0c3VZYUVwTE0yM1EzbzlFZkxBWUQzSmxSejlXb0NSbWlEVWNWOV8xSFVyOXN3UXdycGlwU05xU3pDTEh3RFd5NklkaFFUVDN2MTQ2ZmNYX3RQdXZvR1JpY3lySjNBQ0dGaFFzdm80eTNZbHBGSVhKLW8?oc=5",
-      "summary": "Emirates Brings Premium Economy To All 12 US Gateways With Its Latest Boeing 777 Retrofit Simple Flying",
-      "source": "Google News",
-      "published": "2026-12-11T17:32:01+00:00",
-      "image": "",
-      "category": "Aircraft"
-    },
-    {
-      "title": "US deploys radiation-detecting aircraft to Europe after explosion at Russian nuclear site: Report - The Times of India",
-      "slug": "us-deploys-radiation-detecting-aircraft-to-europe-after-explosion-at-russian-nuclear-site-",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPM2NFUUtUby0zTFUtSFkzNGlCRHduUnBXQ1ZGTExiZWdOUTEwUHNISkp5bnJqNFAteWZ3TVhJUGNIc3Bjb21iQTAzejdrWnJTZjZNWEJMeUFHZUluY2ljanlvZnk3WE9ranc2Y0NGeHRnZVU5ZVMyMkhFV0h4c1g3d002cFFXb21rY3RYZms4VnRFOUVONlRaTDlhNXJ0SUVwZDJLNmdFX3FaVm0xNHA0MnNlYVU0djBEWGxrZWdqQW9sbW9sa1MzaXJ0MDRtR1ZzbXFkNUswNmtNemJDczBnNDRtVU4yQjB1UW54dDF5NHZoNFZMTGN6d1g2eVUtcGJa0gGGAkFVX3lxTE9JNEVEYjlhcGdPMlZtYnFld1hEWEZ6a2t2V25veFRMQ3FmS3c2aHFWalFncExRZVA3X2c4LTl2MjJoLUZNVDZqVm1aa1I4Rm1jQ3NZRDBYTkpUTkxaZ3pHakoweVB0SjJ1VUYzLV93N3pWNVoxRGZDNGNSNGRZNjkxUVZRME1HaERGMmxHeWc0ZExjalVyVjJYX1l2Z1FNRV9wTFdXemFlWVZzQXB5OFZqVTdWTjBRakhXakVsRTlfenloTFFZZDNnSWpvblhVWWpIVHhIaXY2cG9GX1BpR1dsSTF0Z2xPeGNFVklxUVFvb1VfbThHczNFaDR2VHllek4zQ0pGOEE?oc=5",
-      "summary": "US deploys radiation-detecting aircraft to Europe after explosion at Russian nuclear site: Report The Times of India",
-      "source": "Google News",
-      "published": "2026-12-11T17:08:00+00:00",
-      "image": "",
-      "category": "India"
     },
     {
       "title": "Bengaluru Customs officials at Kempegowda International Airport intercept traveller carrying gold - The Hindu",
@@ -350,6 +370,36 @@
       "published": "2026-12-11T15:25:11+00:00",
       "image": "",
       "category": "Industry"
+    },
+    {
+      "title": "Airbus And Boeing Report November 2026 Commercial Aircraft Orders and Deliveries - Forecast International",
+      "slug": "airbus-and-boeing-report-november-2026-commercial-aircraft-orders-and-deliveries-forecast-",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObHVrT3p5MHBBRkdYNGRFYWVlWS02aU0taEVMNk5JalBuWFhSRW5CNks3N1dGOWxrMW44cE1oenZ6UDZieDJLXzlsMklIRi11MVFOQm8zNHkzRHgwLTNzc1dCV1dhT2h2YTYzU3MyQTktaVRIYzR6VHRDeDBUT0IxaTNUaGhWUFZOMUxlRnE2STdPaGtiS1puOUZxZzBIajEyMDNhdi1wdjJSYnNUVmpWWDRlaTVPMUhQekVvRFdSeGd1cElyTnVzR1RPTzZyQnNNQ1R3?oc=5",
+      "summary": "Airbus And Boeing Report November 2026 Commercial Aircraft Orders and Deliveries Forecast International",
+      "source": "Google News",
+      "published": "2026-12-11T14:42:11+00:00",
+      "image": "",
+      "category": "Aircraft"
+    },
+    {
+      "title": "EXCLUSIVE: India's markets regulator probes SpiceJet as airline fights for survival - Reuters",
+      "slug": "exclusive-india-s-markets-regulator-probes-spicejet-as-airline-fights-for-survival-reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONDNwLWxtandUVmV4RGJPTTNPb21kRjRmQmxuT2M0aUNFMEN0a3U5LU1LZm5ocVp0Q1NYVUM2ank4cXZDZ1pIZ29EbmNwYWEwMzVjMWwtbnc1ZkZGZUdra19BQ19xV2xOSnVIV2djUUdRSEhXVXJHNW5WNHR3V0ppWnJRQWIyNVl5R0U5Q1hhR3U0TDQ2M2N3UlBUUnlQcy04c2tuTGhJV1FsVGxjZTZCTHNnVjNFT3Vh?oc=5",
+      "summary": "EXCLUSIVE: India's markets regulator probes SpiceJet as airline fights for survival Reuters",
+      "source": "Google News",
+      "published": "2026-12-11T14:19:46+00:00",
+      "image": "",
+      "category": "India"
+    },
+    {
+      "title": "Boeing initiates 2,500-person job cuts - HR Executive",
+      "slug": "boeing-initiates-2-500-person-job-cuts-hr-executive",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1EVmpfNGdrdkJvb2hsRjk3b1NrTmVFMEFyVVFfblJBY2VybkctSkprRW1VcTR4R1FFWGFwR0otd3BjQ2MtQ2Rkamt2RTJhSGtIa2lVZ3BOdFJVWk5sSVhPQ1IxSjlKY1VDS2lxeldqYw?oc=5",
+      "summary": "Boeing initiates 2,500-person job cuts HR Executive",
+      "source": "Google News",
+      "published": "2026-12-11T12:47:07+00:00",
+      "image": "",
+      "category": "Aircraft"
     },
     {
       "title": "Tiger Mark III helicopter starts flight testing - Airbus",
@@ -392,64 +442,14 @@
       "category": "Airlines"
     },
     {
-      "title": "Canada pitches stretched version of Airbus A220 jet, as key customer conserves cash - Reuters",
-      "slug": "canada-pitches-stretched-version-of-airbus-a220-jet-as-key-customer-conserves-cash-reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa2pLdXBvNnFLYVNEbmFQZDZCbDg4eks0a09iaFZXejFoTmNUSEI5TmkwMFhEeFhmTEZWTncyYmRoWjBDN1JXeEpqRmltTHkxcjZ4bUczeFBQcHlKS0YyRE50WDJrZ3hrM1p6aHpPbTdDTWJUNDV3N1F3Z2FJRTU4emR2Y0pZUDJBTGRNTXpkY01XVVh3ZllidXZrUENYN0VFWVdfNUJWMm1FRHFkX2k1NmVXSUtGLU5wbERnWklSWQ?oc=5",
-      "summary": "Canada pitches stretched version of Airbus A220 jet, as key customer conserves cash Reuters",
+      "title": "Qatar Airways Plans To Take 138 New Aircraft Over The Next 5 Years: Here's What It Is Planning - Simple Flying",
+      "slug": "qatar-airways-plans-to-take-138-new-aircraft-over-the-next-5-years-here-s-what-it-is-plann",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VQl9OXzNYZUZFb3lFMHNfRDA2clFPQ2JUS29DUV81eGNyMjRncDZwV0ljbTc3eTFjR0Q3YTR1b1M1c1FKQ3BpTmdCM3g5OXJWLWZJUzdxUmQxVE5mWi1rUXRTa2E5TUxxUTN5QVBJS3paak9WakE?oc=5",
+      "summary": "Qatar Airways Plans To Take 138 New Aircraft Over The Next 5 Years: Here's What It Is Planning Simple Flying",
       "source": "Google News",
-      "published": "2026-12-10T23:47:00+00:00",
+      "published": "2026-12-11T00:00:00+00:00",
       "image": "",
       "category": "Aircraft"
-    },
-    {
-      "title": "Why Airbus Is Building A350s Faster Than Airlines Can Actually Take Them - Simple Flying",
-      "slug": "why-airbus-is-building-a350s-faster-than-airlines-can-actually-take-them-simple-flying",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rVlg4dldOQmNnQ1kzbUFtWU55VXlrUG95eEdicjNFRjNLNzQ2dXJhR2llME40UVlrQXBhdUVRVlVQZzJSaEgxdlBXSXdCd3E0MkhaanJXR1VHbTFnRzk1S1hYci13ZDVYMGpYMWxud0tVbUpMOFFR?oc=5",
-      "summary": "Why Airbus Is Building A350s Faster Than Airlines Can Actually Take Them Simple Flying",
-      "source": "Google News",
-      "published": "2026-12-10T22:30:18+00:00",
-      "image": "",
-      "category": "Aircraft"
-    },
-    {
-      "title": "Boeing to lay off hundreds of workers - Fox Business",
-      "slug": "boeing-to-lay-off-hundreds-of-workers-fox-business",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51LWZ4LUgxb0drZC1hT3NKZFFPMVBkRTBJeEtkMFR0dUpPX2ZCclJRcjRra3FUQ1M1VzdIOXFqWUJTWjhSNG5kTWNmQWFqdjdjc0Vla2dmeTNSaktvUFRXb1BqSmxXOVFSQUpCYnNfZExUM244TEYwbNIBfkFVX3lxTE9jbWxPU24wXzcxWVJEbHBtaWEySEFxRkM3SXhWck1oTnBFOWFQY1BuTF9PdEJTM1FNZVFEWWtVdUtPRkYwNXJFUDJySnJVV0V5bUNWcTFnOWhUZ1U5S0pXa01STW9ycTdSME5CTXZtY3R4MlJrNmpVdlF6Z1RhZw?oc=5",
-      "summary": "Boeing to lay off hundreds of workers Fox Business",
-      "source": "Google News",
-      "published": "2026-12-10T22:05:00+00:00",
-      "image": "",
-      "category": "Aircraft"
-    },
-    {
-      "title": "India's aviation boom faces a brutal reality check after SpiceJet halts flights - Reuters",
-      "slug": "india-s-aviation-boom-faces-a-brutal-reality-check-after-spicejet-halts-flights-reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVHZTTXF3bXdsVHpnOFJNQWlQUUR4UnRzZGJVejhQeXVpUnBGS3pOYmxvRG5MS1BIWEFNQmpNSW5Rd2l3Y1BoNVA0LTByVDB1U3I2YTg2TmxEeVZ0U0RXLVh1UC1wcUcyMWhjbjZJZld2ajNCU1VjZmdMSUhrM0lENmtCWE9rY014RDdjSU95ZnJyOGNHMFNuSHZ2QWV5bHRzUUtwbGRUY3h2T2MxZ3h6R3VPTWlFODJoTnpCNXdNTklyZw?oc=5",
-      "summary": "India's aviation boom faces a brutal reality check after SpiceJet halts flights Reuters",
-      "source": "Google News",
-      "published": "2026-12-10T17:14:25+00:00",
-      "image": "",
-      "category": "India"
-    },
-    {
-      "title": "Airbus' $30 Billion Failure Is Now The Most Beloved Aircraft In The Sky In 2026 - Simple Flying",
-      "slug": "airbus-30-billion-failure-is-now-the-most-beloved-aircraft-in-the-sky-in-2026-simple-flyin",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeWJUTldic1RVQnQ2ZTdEQ2VyUm9oSEZsV0dQUFVRYlBDTkxWVVNLa1hZWUhLa1UzSlJBOUZGeFByZkpvR1pNdXFFeHozNUt2TW5OZ194bEkxd0Rqc0FLLU1oRTQ5WWwxU2xqTkNZYTUwc3AtMWw1c2JFVjRhcmc5RnJfWVEwenQ0al8wRXRn?oc=5",
-      "summary": "Airbus' $30 Billion Failure Is Now The Most Beloved Aircraft In The Sky In 2026 Simple Flying",
-      "source": "Google News",
-      "published": "2026-12-10T16:44:12+00:00",
-      "image": "",
-      "category": "Aircraft"
-    },
-    {
-      "title": "Gatwick Airport announces £7bn investment - BBC",
-      "slug": "gatwick-airport-announces-7bn-investment-bbc",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ocEVKUXpOLWZhcVcwNmNMejYyQkJkSGZGaG9ia0lzNTQ1dEhYM281RVU0RzdIQkFFQnFMQkRyOTM2aHR6TXFORG5zSE9WcVlGRTNXZjhKMExvdzg?oc=5",
-      "summary": "Gatwick Airport announces £7bn investment BBC",
-      "source": "Google News",
-      "published": "2026-12-10T14:54:14+00:00",
-      "image": "",
-      "category": "Industry"
     }
   ],
   "feed_warnings": [
