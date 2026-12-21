@@ -1,6 +1,246 @@
 {
-  "updated": "2026-12-20T08:41:10.611577+00:00",
+  "updated": "2026-12-21T09:31:30.944206+00:00",
   "articles": [
+    {
+      "title": "Lufthansa’s Quadjet Fleet Remains Largest Among Passenger Airlines",
+      "slug": "lufthansa-s-quadjet-fleet-remains-largest-among-passenger-airlines",
+      "url": "originals/lufthansa-s-quadjet-fleet-remains-largest-among-passenger-airlines.html",
+      "summary": "Despite industry-wide retirement of four‑engine aircraft, Lufthansa still operates the biggest active quadjet fleet, split across three families and two hubs.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-21T09:29:55.869637+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797094779164.png",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Lufthansa's Quadjet Fleet: How It Flies More Than Any Other Passenger Airline",
+          "url": "https://simpleflying.com/lufthansa-quadjet-fleet-flies-more-any-other-passenger-airline/",
+          "feed_url": "https://simpleflying.com/lufthansa-quadjet-fleet-flies-more-any-other-passenger-airline/",
+          "published": "2026-12-21T09:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Alaska Airlines Flight Stuck Over Six Hours in Seattle Amid Passenger Medical Emergency",
+      "slug": "alaska-airlines-flight-stuck-over-six-hours-in-seattle-amid-passenger-medical-emer",
+      "url": "originals/alaska-airlines-flight-stuck-over-six-hours-in-seattle-amid-passenger-medical-emer.html",
+      "summary": "A snow‑hit Seattle‑Tacoma International Airport forced an Alaska Airlines‑operated Embraer E175 to sit on the tarmac for more than six hours after landing, prompting the crew to declare an emergency to obtain medication for an epileptic passenger.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-21T09:29:58.536775+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2724258873-enhanced_cropped.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Alaska Airlines Jet Stuck 6+ Hours At Seattle Declares Emergency Over Passenger's Epilepsy Meds",
+          "url": "https://simpleflying.com/alaska-airlines-stuck-seattle-airport-emergency-passenger-epilepsy-meds/",
+          "feed_url": "https://simpleflying.com/alaska-airlines-stuck-seattle-airport-emergency-passenger-epilepsy-meds/",
+          "published": "2026-12-21T08:51:03+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Delta Air Lines A321neo Diverts to Raleigh-Durham Following Turbulence-Induced Overspeed",
+      "slug": "delta-air-lines-a321neo-diverts-to-raleigh-durham-following-turbulence-induced-ove",
+      "url": "originals/delta-air-lines-a321neo-diverts-to-raleigh-durham-following-turbulence-induced-ove.html",
+      "summary": "Flight DL1908, en route to the Dominican Republic, diverted after encountering severe turbulence off the North Carolina coast.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-21T09:30:04.083135+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/delta-air-lines-airbus-a321neo-flying.jpg",
+      "category": "Safety",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Delta A321neo Diverts After Pilots Report Overspeed In Severe Turbulence Over The Atlantic",
+          "url": "https://simpleflying.com/delta-airbus-a321neo-diverts-overspeed-severe-turbulence-atlantic/",
+          "feed_url": "https://simpleflying.com/delta-airbus-a321neo-diverts-overspeed-severe-turbulence-atlantic/",
+          "published": "2026-12-21T07:46:10+00:00"
+        }
+      ]
+    },
+    {
+      "title": "United Flight UA168 Delayed 21 Hours After Passenger Refuses Airplane Mode in Tel Aviv",
+      "slug": "united-flight-ua168-delayed-21-hours-after-passenger-refuses-airplane-mode-in-tel-",
+      "url": "originals/united-flight-ua168-delayed-21-hours-after-passenger-refuses-airplane-mode-in-tel-.html",
+      "summary": "A passenger’s refusal to switch a mobile device to airplane mode forced United Airlines’ Boeing 787‑9 to return to gate, triggering a near‑day‑long delay amid Tel Aviv’s strict night‑time curfew, according to Simple Flying.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-21T09:30:09.965880+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/united-airlines-boeing-787-9-on-the-tarmac.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "United Flight Delayed 21 Hours In Tel Aviv After Passenger Refuses To Turn On Airplane Mode",
+          "url": "https://simpleflying.com/united-airlines-tel-aviv-flight-delayed-21-hours-passenger-airplane-mode/",
+          "feed_url": "https://simpleflying.com/united-airlines-tel-aviv-flight-delayed-21-hours-passenger-airplane-mode/",
+          "published": "2026-12-21T06:22:30+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Navigating In-Flight Turbulence: Operational Protocols for Cabin Crew",
+      "slug": "navigating-in-flight-turbulence-operational-protocols-for-cabin-crew",
+      "url": "originals/navigating-in-flight-turbulence-operational-protocols-for-cabin-crew.html",
+      "summary": "An examination of how flight attendants manage service disruptions and safety risks during turbulent conditions on long-haul flights.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-21T09:30:21.989410+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2841019647-1.jpg",
+      "category": "Safety",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "How Flight Attendants Manage Sudden Jolts Of Turbulence During Service On Long-Haul Flights",
+          "url": "https://simpleflying.com/how-flight-attendants-manage-sudden-jolts-turbulence-service-long-haul-flights/",
+          "feed_url": "https://simpleflying.com/how-flight-attendants-manage-sudden-jolts-turbulence-service-long-haul-flights/",
+          "published": "2026-12-21T06:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Boeing 777 Pilot Compensation Peaks in 2026 Amid Union Negotiations",
+      "slug": "boeing-777-pilot-compensation-peaks-in-2026-amid-union-negotiations",
+      "url": "originals/boeing-777-pilot-compensation-peaks-in-2026-amid-union-negotiations.html",
+      "summary": "Simple Flying outlines how collective bargaining, seniority and flight‑hour caps shape the earnings of United States long‑haul pilots in 2026.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-21T09:30:27.494489+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/05/busiest-airports-for-boeing-777.avif",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "How Much Do Boeing 777 Pilots Make In 2026?",
+          "url": "https://simpleflying.com/how-much-do-boeing-777-pilots-make-2026/",
+          "feed_url": "https://simpleflying.com/how-much-do-boeing-777-pilots-make-2026/",
+          "published": "2026-12-21T02:45:17+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Frontier Airlines Navigates 2026 Market Shifts Through Strategic Route Expansion",
+      "slug": "frontier-airlines-navigates-2026-market-shifts-through-strategic-route-expansion",
+      "url": "originals/frontier-airlines-navigates-2026-market-shifts-through-strategic-route-expansion.html",
+      "summary": "As the ultra-low-cost carrier adapts to a volatile fuel environment, data highlights its most frequent flight corridors following the exit of a major competitor.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-21T09:30:39.796924+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/frontier_airlines_airbus_a320neo_n389fr_bwi_md2.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Frontier Airlines' 6 Busiest Flight Routes Of 2026",
+          "url": "https://simpleflying.com/frontier-airlines-6-busiest-flight-routes-2026/",
+          "feed_url": "https://simpleflying.com/frontier-airlines-6-busiest-flight-routes-2026/",
+          "published": "2026-12-21T01:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Delta Faces Backlash After Honeymooners Downgraded on London‑Minneapolis Flight",
+      "slug": "delta-faces-backlash-after-honeymooners-downgraded-on-london-minneapolis-flight",
+      "url": "originals/delta-faces-backlash-after-honeymooners-downgraded-on-london-minneapolis-flight.html",
+      "summary": "A last‑minute aircraft swap on Delta flight DL9 reduced Comfort‑class capacity by more than half, prompting a Reddit complaint that the airline kept selling premium seats while moving the newlyweds to standard economy.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-21T09:30:51.081275+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/delta-air-lines-airbus-a330-300.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Delta Criticized For Downgrading Honeymooners On 9-Hour Flight While Still Selling Premium Seats",
+          "url": "https://simpleflying.com/delta-air-lines-honeymoon-downgrade-9-hour-flight-selling-premium-seat/",
+          "feed_url": "https://simpleflying.com/delta-air-lines-honeymoon-downgrade-9-hour-flight-selling-premium-seat/",
+          "published": "2026-12-20T23:41:34+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Delta Air Lines Restores Atlanta-Tel Aviv Service After Three-Year Hiatus",
+      "slug": "delta-air-lines-restores-atlanta-tel-aviv-service-after-three-year-hiatus",
+      "url": "originals/delta-air-lines-restores-atlanta-tel-aviv-service-after-three-year-hiatus.html",
+      "summary": "The carrier has resumed thrice-weekly operations to Israel using Airbus A350-900 aircraft, reconnecting its primary hub to the Middle East.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-21T09:31:03.445364+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2596736705_cropped.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Delta Air Lines Resumes Flights Between Atlanta & Tel Aviv After 3-Year Pause",
+          "url": "https://simpleflying.com/delta-airlines-resumes-flights-atlanta-tel-aviv-3-year-pause/",
+          "feed_url": "https://simpleflying.com/delta-airlines-resumes-flights-atlanta-tel-aviv-3-year-pause/",
+          "published": "2026-12-20T23:23:13+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Airbus A350‑1000 Endurance Limits Highlight Ultra‑Long‑Haul Potential",
+      "slug": "airbus-a350-1000-endurance-limits-highlight-ultra-long-haul-potential",
+      "url": "originals/airbus-a350-1000-endurance-limits-highlight-ultra-long-haul-potential.html",
+      "summary": "Simple Flying outlines how the twin‑engine wide‑body can sustain 17‑18 hours in typical service and up to 22 hours in ultra‑long‑range (ULR) configuration, reshaping the economics of nonstop intercontinental travel.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-21T09:31:09.250701+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/01/a350airbus.jpg",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "How Many Hours Can The Airbus A350-1000 Fly Without Refueling?",
+          "url": "https://simpleflying.com/how-many-hours-can-airbus-a350-1000-fly-without-refueling/",
+          "feed_url": "https://simpleflying.com/how-many-hours-can-airbus-a350-1000-fly-without-refueling/",
+          "published": "2026-12-20T22:31:17+00:00"
+        }
+      ]
+    },
+    {
+      "title": "EHang Advances VT35 eVTOL Development with Ongoing Flight Trials",
+      "slug": "ehang-advances-vt35-evtol-development-with-ongoing-flight-trials",
+      "url": "originals/ehang-advances-vt35-evtol-development-with-ongoing-flight-trials.html",
+      "summary": "The Chinese manufacturer moves toward a December 2025 public debut for its new two-seat autonomous lift-plus-cruise aircraft.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-21T09:31:28.765164+00:00",
+      "image": "https://images.unsplash.com/photo-1506947411487-a56738267384?auto=format&fit=crop&w=1400&q=85",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Aviation Week",
+          "title": "EHang VT35",
+          "url": "https://aviationweek.com/node/4780076",
+          "feed_url": "https://aviationweek.com/node/4780076",
+          "published": "2025-07-29T08:58:34+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Zero Gravity Aircraft unveils ZG‑T6 tilt‑rotor eVTOL concept",
+      "slug": "zero-gravity-aircraft-unveils-zg-t6-tilt-rotor-evtol-concept",
+      "url": "originals/zero-gravity-aircraft-unveils-zg-t6-tilt-rotor-evtol-concept.html",
+      "summary": "Aviation Week reports that the Chinese‑certified ZG‑T6, a six‑rotor electric vertical‑take‑off aircraft for passengers and cargo, targets entry into service by 2028.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-21T09:31:30.943660+00:00",
+      "image": "https://images.unsplash.com/photo-1506947411487-a56738267384?auto=format&fit=crop&w=1400&q=85",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Aviation Week",
+          "title": "Zero Gravity ZG-T6",
+          "url": "https://aviationweek.com/node/4773331",
+          "feed_url": "https://aviationweek.com/node/4773331",
+          "published": "2025-07-02T09:51:25+00:00"
+        }
+      ]
+    },
     {
       "title": "Transponder Code Confusion: How a Single Digit Error Can Trigger Hijacking Alerts",
       "slug": "transponder-code-confusion-how-a-single-digit-error-can-trigger-hijacking-alerts",
@@ -1758,246 +1998,6 @@
           "url": "https://simpleflying.com/iberia-international-cuts/",
           "feed_url": "https://simpleflying.com/iberia-international-cuts/",
           "published": "2026-12-12T14:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Southwest Airlines’ Alaska Service Struggles After Six‑Month Debut",
-      "slug": "southwest-airlines-alaska-service-struggles-after-six-month-debut",
-      "url": "originals/southwest-airlines-alaska-service-struggles-after-six-month-debut.html",
-      "summary": "Simple Flying reports that Southwest’s first flights to Alaska, launched on May 15 2026 from Las Vegas and Denver, have failed to meet expectations, but provides no detailed performance data.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-12T17:15:09.733763+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/southwest-alaska-flop.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Southwest Airlines' New 6-Hour Alaska Route Is Flopping: Here's Why",
-          "url": "https://simpleflying.com/video/southwest-airlines-new-6-hour-alaska-route-is-flopping-here-s-why/",
-          "feed_url": "https://simpleflying.com/video/southwest-airlines-new-6-hour-alaska-route-is-flopping-here-s-why/",
-          "published": "2026-12-12T13:31:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "A Passenger Perspective: Tracking 17 Years of Airbus A380 Operations",
-      "slug": "a-passenger-perspective-tracking-17-years-of-airbus-a380-operations",
-      "url": "originals/a-passenger-perspective-tracking-17-years-of-airbus-a380-operations.html",
-      "summary": "A dedicated frequent flyer shares insights from over 200 flights aboard the world's largest passenger aircraft.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-12T17:15:22.426048+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/airbus-a380-superfan.jpg",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "227 Flights & 100 Different Airbus A380s: What This Frequent Flyer Has Learned About The World's Largest Passenger Jet",
-          "url": "https://simpleflying.com/227-flights-100-airbus-a380s-passenger-perspective/",
-          "feed_url": "https://simpleflying.com/227-flights-100-airbus-a380s-passenger-perspective/",
-          "published": "2026-12-12T13:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "American Airlines’ Tulsa Maintenance Hub Stands 250 Miles From Its Fort Worth Base",
-      "slug": "american-airlines-tulsa-maintenance-hub-stands-250-miles-from-its-fort-worth-base",
-      "url": "originals/american-airlines-tulsa-maintenance-hub-stands-250-miles-from-its-fort-worth-base.html",
-      "summary": "Simple Flying reports that American Airlines’ largest maintenance facility remains in Tulsa, a legacy from wartime operations that continues to play a key role for the carrier despite the distance from its primary hub.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-12T17:15:35.195264+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/06/250-miles-airlines.jpg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Why American Airlines Keeps Its Largest Maintenance Base 250 Miles From Its Fort Worth Hub",
-          "url": "https://simpleflying.com/american-airlines-keeps-maintenance-base-250-miles-from-fort-worth-hub/",
-          "feed_url": "https://simpleflying.com/american-airlines-keeps-maintenance-base-250-miles-from-fort-worth-hub/",
-          "published": "2026-12-12T12:26:03+00:00"
-        }
-      ]
-    },
-    {
-      "title": "American Airlines Boeing 737-800 Returns to Dallas Following Engine Runaway Incident",
-      "slug": "american-airlines-boeing-737-800-returns-to-dallas-following-engine-runaway-incide",
-      "url": "originals/american-airlines-boeing-737-800-returns-to-dallas-following-engine-runaway-incide.html",
-      "summary": "Flight crew executed an emergency shutdown after the aircraft's right engine failed to respond to thrust lever inputs during climb.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-12T17:15:47.823348+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/735-american-airlines-boeing-737-800-robin-guess-_-shutterstock.jpg",
-      "category": "Safety",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "American Airlines 737 Declares Emergency As Pilots Shut Down Engine Stuck At High Thrust",
-          "url": "https://simpleflying.com/american-airlines-boeing-737-runaway-engine-overspeed-emergency/",
-          "feed_url": "https://simpleflying.com/american-airlines-boeing-737-runaway-engine-overspeed-emergency/",
-          "published": "2026-12-12T12:15:22+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Turkey Secures £8 billion Eurofighter Typhoon Contract, Potentially Expanding to 44 Aircraft",
-      "slug": "turkey-secures-8-billion-eurofighter-typhoon-contract-potentially-expanding-to-44-",
-      "url": "originals/turkey-secures-8-billion-eurofighter-typhoon-contract-potentially-expanding-to-44-.html",
-      "summary": "Aviation Week reports that Turkey has signed a deal for 20 new‑build Eurofighter Typhoons with a possible follow‑on purchase of 24 second‑hand aircraft from Oman and Qatar, marking the first European fighter export to Ankara since 2017.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-12T17:15:54.546836+00:00",
-      "image": "https://aviationweek.com/sites/default/files/2025-10/typhoon_1600px.jpg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Aviation Week",
-          "title": "Turkey Signs $11 Billion Eurofighter Deal",
-          "url": "https://aviationweek.com/defense/aircraft-propulsion/turkey-signs-11-billion-eurofighter-deal",
-          "feed_url": "https://aviationweek.com/defense/aircraft-propulsion/turkey-signs-11-billion-eurofighter-deal",
-          "published": "2025-10-27T18:19:46+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Northrop Grumman Develops Secret Autonomous Aircraft Under Project Lotus",
-      "slug": "northrop-grumman-develops-secret-autonomous-aircraft-under-project-lotus",
-      "url": "originals/northrop-grumman-develops-secret-autonomous-aircraft-under-project-lotus.html",
-      "summary": "A new uncrewed aircraft system has been identified at the Scaled Composites facility in Mojave, California, potentially signaling a bid for the U.S. Air Force’s CCA program.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-12T17:16:06.520947+00:00",
-      "image": "https://aviationweek.com/sites/default/files/2025-10/screenshot_2025-10-27_scaled_composites_from_gmaps.png",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Aviation Week",
-          "title": "Project Lotus, Northrop Grumman’s Secret Autonomous Aircraft Revealed",
-          "url": "https://aviationweek.com/defense/aircraft-propulsion/project-lotus-northrop-grummans-secret-autonomous-aircraft-revealed",
-          "feed_url": "https://aviationweek.com/defense/aircraft-propulsion/project-lotus-northrop-grummans-secret-autonomous-aircraft-revealed",
-          "published": "2025-10-27T18:05:46+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Second B-21 Raider Test Aircraft Takes Flight from Palmdale",
-      "slug": "second-b-21-raider-test-aircraft-takes-flight-from-palmdale",
-      "url": "originals/second-b-21-raider-test-aircraft-takes-flight-from-palmdale.html",
-      "summary": "Aviation Week reports that a second B-21 Raider entered flight‑test on 11 September 2025, marking a key step toward full‑scale evaluation of the stealth bomber’s mission systems and weapons capabilities.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-12T17:16:19.281009+00:00",
-      "image": "https://aviationweek.com/sites/default/files/2025-09/b21awin_usairforce.jpg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Aviation Week",
-          "title": "Second B-21 Enters Flight Test In Palmdale",
-          "url": "https://aviationweek.com/defense/aircraft-propulsion/second-b-21-enters-flight-test-palmdale",
-          "feed_url": "https://aviationweek.com/defense/aircraft-propulsion/second-b-21-enters-flight-test-palmdale",
-          "published": "2025-09-11T18:36:44+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Southwest Airlines Mulls Introduction of True First‑Class Cabin Within Two Years, CEO Indicates",
-      "slug": "southwest-airlines-mulls-introduction-of-true-first-class-cabin-within-two-years-c",
-      "url": "originals/southwest-airlines-mulls-introduction-of-true-first-class-cabin-within-two-years-c.html",
-      "summary": "Southwest CEO Bob Jordan told a New York aviation forum that a decision on adding a premium cabin could be reached within 24 months, though no commitment has been made and details remain undefined.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-11T18:35:15.400227+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797008395862.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Southwest Airlines Could Decide On Introducing A “True First Class” In 2 Years, CEO Says",
-          "url": "https://simpleflying.com/southwest-airlines-decide-introducing-true-first-class-2-years-ceo/",
-          "feed_url": "https://simpleflying.com/southwest-airlines-decide-introducing-true-first-class-2-years-ceo/",
-          "published": "2026-12-11T17:57:21+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Singapore Changi Airport Hit by Data Breach Exposing Passport Details of 1.7 Million Passengers",
-      "slug": "singapore-changi-airport-hit-by-data-breach-exposing-passport-details-of-1-7-milli",
-      "url": "originals/singapore-changi-airport-hit-by-data-breach-exposing-passport-details-of-1-7-milli.html",
-      "summary": "The airport confirmed a cyber‑attack detected on Dec 6, 2026, but said operations and flight safety remain unaffected while urging travelers to stay alert for phishing and identity‑theft attempts.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-11T18:35:18.477454+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/changi_airport_singapore-enhanced-1797007355358.jpg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Hackers Steal Passport Details Of 1.7 Million Passengers From The World's Best Airport",
-          "url": "https://simpleflying.com/changi-airport-hack-passport-details-1-7-million-passengers/",
-          "feed_url": "https://simpleflying.com/changi-airport-hack-passport-details-1-7-million-passengers/",
-          "published": "2026-12-11T17:49:53+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Arctic Airways: Why Commercial Flights Prefer the North Over the Antarctic",
-      "slug": "arctic-airways-why-commercial-flights-prefer-the-north-over-the-antarctic",
-      "url": "originals/arctic-airways-why-commercial-flights-prefer-the-north-over-the-antarctic.html",
-      "summary": "An analysis of the geographic, economic and safety factors that make trans‑Arctic routes viable while Antarctic crossings remain absent from scheduled airline schedules, based on Simple Flying reporting.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-11T18:35:21.433450+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2025/12/why-do-planes-fly-over-the-arctic-but-not-antarctic.jpg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Why Do Planes Fly Over The Arctic But Not The Antarctic?",
-          "url": "https://simpleflying.com/why-planes-fly-over-the-arctic-but-not-the-antarctic/",
-          "feed_url": "https://simpleflying.com/why-planes-fly-over-the-arctic-but-not-the-antarctic/",
-          "published": "2026-12-11T17:37:53+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Emirates Extends Premium Economy to All 12 U.S. Gateways via Boeing 777‑300ER Retrofit",
-      "slug": "emirates-extends-premium-economy-to-all-12-u-s-gateways-via-boeing-777-300er-retro",
-      "url": "originals/emirates-extends-premium-economy-to-all-12-u-s-gateways-via-boeing-777-300er-retro.html",
-      "summary": "The carrier’s $5 billion fleet modernization reaches the halfway point as the airline equips its Dubai‑Washington service with a four‑class 777‑300ER, bringing a 24‑seat premium‑economy cabin to every U.S. destination.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-11T18:35:26.326803+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2718886987-1.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Emirates Brings Premium Economy To All 12 US Gateways With Its Latest Boeing 777 Retrofit",
-          "url": "https://simpleflying.com/emirates-premium-economy-all-12-us-gateways-boeing-777/",
-          "feed_url": "https://simpleflying.com/emirates-premium-economy-all-12-us-gateways-boeing-777/",
-          "published": "2026-12-11T17:32:01+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Evaluating the Boeing 777-8F: Payload and Range Dynamics in Modern Cargo Operations",
-      "slug": "evaluating-the-boeing-777-8f-payload-and-range-dynamics-in-modern-cargo-operations",
-      "url": "originals/evaluating-the-boeing-777-8f-payload-and-range-dynamics-in-modern-cargo-operations.html",
-      "summary": "As Boeing refines the performance metrics of its 777X-based freighter, operators are navigating the complex trade-offs between structural capacity and long-haul reach.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-11T18:36:14.768540+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796426367269.png",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "How Far Can The Boeing 777-8F Fly With A Full Load?",
-          "url": "https://simpleflying.com/how-far-boeing-777-8f-fly-full-load/",
-          "feed_url": "https://simpleflying.com/how-far-boeing-777-8f-fly-full-load/",
-          "published": "2026-12-11T17:00:19+00:00"
         }
       ]
     }
