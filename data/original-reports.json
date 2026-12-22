@@ -1,6 +1,266 @@
 {
-  "updated": "2026-12-21T09:31:30.944206+00:00",
+  "updated": "2026-12-22T09:28:42.606602+00:00",
   "articles": [
+    {
+      "title": "Non‑stop Isn’t Always Best: Economic Realities Behind Long‑Haul Flight Planning",
+      "slug": "non-stop-isn-t-always-best-economic-realities-behind-long-haul-flight-planning",
+      "url": "originals/non-stop-isn-t-always-best-economic-realities-behind-long-haul-flight-planning.html",
+      "summary": "Simple Flying explains why airlines such as Qantas may keep stop‑over services even after acquiring ultra‑long‑range aircraft, citing fuel penalties, payload limits and market demand.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-22T09:26:45.762351+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797668162450.png",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Why Airlines Don't Always Want To Fly Nonstop",
+          "url": "https://simpleflying.com/why-airlines-dont-always-want-to-fly-nonstop/",
+          "feed_url": "https://simpleflying.com/why-airlines-dont-always-want-to-fly-nonstop/",
+          "published": "2026-12-22T09:00:18+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Qantas reallocates Boeing 787‑9 to launch nonstop Sydney‑Las Vegas service",
+      "slug": "qantas-reallocates-boeing-787-9-to-launch-nonstop-sydney-las-vegas-service",
+      "url": "originals/qantas-reallocates-boeing-787-9-to-launch-nonstop-sydney-las-vegas-service.html",
+      "summary": "The Australian carrier has reshuffled its ultra‑long‑range fleet to introduce a three‑times‑weekly nonstop link between Sydney and Las Vegas, operating from late December 2026 through March 2027.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-22T09:26:48.298748+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797264792599.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "How Qantas Freed Up A Boeing 787-9 For Its 7,720-Mile Nonstop Las Vegas Flights",
+          "url": "https://simpleflying.com/qantas-freed-up-boeing-787-9-7720-las-vegas-nonstop/",
+          "feed_url": "https://simpleflying.com/qantas-freed-up-boeing-787-9-7720-las-vegas-nonstop/",
+          "published": "2026-12-22T06:00:18+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Delta Boeing 737‑800 Damaged by De‑icing Truck at Reno Airport",
+      "slug": "delta-boeing-737-800-damaged-by-de-icing-truck-at-reno-airport",
+      "url": "originals/delta-boeing-737-800-damaged-by-de-icing-truck-at-reno-airport.html",
+      "summary": "A de‑icing vehicle collided with a Delta 737‑800 preparing for departure from Reno‑Tahoe International, forcing the 160‑person flight to be delayed while the aircraft was inspected and repaired.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-22T09:26:50.791437+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/delta-air-lines-737-800.jpg",
+      "category": "Safety",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Delta Air Lines Boeing 737 Struck By De-Icing Truck In Reno, Damaging Its Winglet",
+          "url": "https://simpleflying.com/delta-air-lines-boeing-737-struck-de-icing-truck-reno-winglet/",
+          "feed_url": "https://simpleflying.com/delta-air-lines-boeing-737-struck-de-icing-truck-reno-winglet/",
+          "published": "2026-12-22T04:21:34+00:00"
+        }
+      ]
+    },
+    {
+      "title": "South America’s High‑Altitude Skies Test Airbus A320 Pilots, Shaping Careers Early",
+      "slug": "south-america-s-high-altitude-skies-test-airbus-a320-pilots-shaping-careers-early",
+      "url": "originals/south-america-s-high-altitude-skies-test-airbus-a320-pilots-shaping-careers-early.html",
+      "summary": "A Simple Flying interview with a Chile‑based A320 first officer reveals how the Andes and sparse airline markets force pilots to master demanding terrain and accelerated training pathways.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-22T09:27:02.430687+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/a320.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Airbus A320 Pilot Shares What It’s Like Flying Through One Of The World's Most Challenging Terrains",
+          "url": "https://simpleflying.com/airbus-a320-pilot-flying-world-challenging-terrains/",
+          "feed_url": "https://simpleflying.com/airbus-a320-pilot-flying-world-challenging-terrains/",
+          "published": "2026-12-22T02:30:19+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Startup Carrier FlyCarreira Announces Subscription-Based Model for Iberian Routes",
+      "slug": "startup-carrier-flycarreira-announces-subscription-based-model-for-iberian-routes",
+      "url": "originals/startup-carrier-flycarreira-announces-subscription-based-model-for-iberian-routes.html",
+      "summary": "The Faro-based airline plans a March 2027 launch with a single Airbus A320, targeting regional connectivity between Portugal and Spain.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-22T09:27:17.124545+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/airbus-a320-no-livery-taxiing-to-runway-1.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "This Startup Airline Wants To Launch Unlimited Summer Flights For Just $500",
+          "url": "https://simpleflying.com/this-startup-airline-wants-to-launch-unlimited-summer-flights-for-500/",
+          "feed_url": "https://simpleflying.com/this-startup-airline-wants-to-launch-unlimited-summer-flights-for-500/",
+          "published": "2026-12-22T02:02:06+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Boeing 787 Dreamliner’s 6,000‑Foot Cabin Altitude Explained",
+      "slug": "boeing-787-dreamliner-s-6-000-foot-cabin-altitude-explained",
+      "url": "originals/boeing-787-dreamliner-s-6-000-foot-cabin-altitude-explained.html",
+      "summary": "A look at how the Dreamliner’s composite‑heavy airframe lets it maintain a lower cabin altitude than the industry norm, and what that means for passengers and airlines.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-22T09:27:19.694802+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797360024276.png",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Why Does The Boeing 787 Dreamliner Have A 6,000-Foot Cabin Altitude When The Standard Is 8,000 Feet?",
+          "url": "https://simpleflying.com/why-boeing-787-dreamliner-6000-foot-cabin-altitude-standard-8000-feet/",
+          "feed_url": "https://simpleflying.com/why-boeing-787-dreamliner-6000-foot-cabin-altitude-standard-8000-feet/",
+          "published": "2026-12-22T01:00:18+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Asiana Airlines Ceases Operations Following Integration into Korean Air",
+      "slug": "asiana-airlines-ceases-operations-following-integration-into-korean-air",
+      "url": "originals/asiana-airlines-ceases-operations-following-integration-into-korean-air.html",
+      "summary": "The conclusion of a 38-year independent history marks the end of South Korea's two-carrier aviation experiment.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-22T09:27:44.603200+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/asiana-airlines-aircraft.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "How The Airline That Was Built To Compete With Korean Air Ended Up Becoming A Part Of It",
+          "url": "https://simpleflying.com/how-airline-built-compete-korean-air-ended-up-becoming-part-of-it/",
+          "feed_url": "https://simpleflying.com/how-airline-built-compete-korean-air-ended-up-becoming-part-of-it/",
+          "published": "2026-12-22T00:00:18+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Pacific Headwinds Prompt Unplanned Fuel Stops on Holiday Flights",
+      "slug": "pacific-headwinds-prompt-unplanned-fuel-stops-on-holiday-flights",
+      "url": "originals/pacific-headwinds-prompt-unplanned-fuel-stops-on-holiday-flights.html",
+      "summary": "Strong winter jet streams are forcing several U.S. carriers to add intermediate refueling stops on trans‑Pacific routes, extending travel times for westbound passengers while eastbound flights enjoy faster trips, Simple Flying reports.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-22T09:27:46.981354+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/american_787_pacific_jet_stream_1920x1080.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Flights Forced To Make Unexpected Fuel Stops As Powerful Headwinds Disrupt Holiday Travel",
+          "url": "https://simpleflying.com/flights-unexpected-fuel-stops-headwinds-disrupt-holiday-travel/",
+          "feed_url": "https://simpleflying.com/flights-unexpected-fuel-stops-headwinds-disrupt-holiday-travel/",
+          "published": "2026-12-21T23:04:30+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Alaska Airlines Embraer E175 Diverts to San Jose After Multiple System Failures at 35,000 ft",
+      "slug": "alaska-airlines-embraer-e175-diverts-to-san-jose-after-multiple-system-failures-at",
+      "url": "originals/alaska-airlines-embraer-e175-diverts-to-san-jose-after-multiple-system-failures-at.html",
+      "summary": "A Horizon Air‑operated regional jet en route from Everett to Los Angeles declared an emergency and landed safely at San Jose International on Dec 19, 2026, after crews reported several critical system malfunctions while cruising at high altitude.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-22T09:27:58.948867+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/an-alaska-horizon-air-embraer-e175-arriving-at-san-jose-international-airport-near-sunset-coming-in-from-san-diego.jpg",
+      "category": "Safety",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Alaska Airlines E175 Suffers Multiple Critical System Failures At 35,000 Feet Prompting San Jose Diversion",
+          "url": "https://simpleflying.com/alaska-airlines-e175-system-failures-35000-feet-san-jose-diversion/",
+          "feed_url": "https://simpleflying.com/alaska-airlines-e175-system-failures-35000-feet-san-jose-diversion/",
+          "published": "2026-12-21T22:17:36+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Airbus A220 Program Faces Continued Profitability Challenges Despite Milestone Orders",
+      "slug": "airbus-a220-program-faces-continued-profitability-challenges-despite-milestone-ord",
+      "url": "originals/airbus-a220-program-faces-continued-profitability-challenges-despite-milestone-ord.html",
+      "summary": "While the A220 has surpassed 1,000 firm orders, production bottlenecks and elevated supplier costs continue to prevent the program from reaching its break-even threshold.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-22T09:28:16.535240+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/airbus-a220.jpg",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Why Is The Airbus A220 Still Losing Money After Passing 1,000 Firm Orders?",
+          "url": "https://simpleflying.com/why-airbus-a220-still-losing-money-passing-1000-firm-orders/",
+          "feed_url": "https://simpleflying.com/why-airbus-a220-still-losing-money-passing-1000-firm-orders/",
+          "published": "2026-12-21T22:00:19+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Turkey Secures $11 Billion Eurofighter Typhoon Contract",
+      "slug": "turkey-secures-11-billion-eurofighter-typhoon-contract",
+      "url": "originals/turkey-secures-11-billion-eurofighter-typhoon-contract.html",
+      "summary": "An Aviation Week report says Turkey has agreed to an £8 billion (≈$11 billion) purchase of twenty new‑built Eurofighter Typhoons, with a possible expansion to include up to 24 second‑hand aircraft from Oman and Qatar.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-22T09:28:19.283012+00:00",
+      "image": "https://aviationweek.com/sites/default/files/2025-10/typhoon_1600px.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Aviation Week",
+          "title": "Turkey Signs $11 Billion Eurofighter Deal",
+          "url": "https://aviationweek.com/defense/aircraft-propulsion/turkey-signs-11-billion-eurofighter-deal",
+          "feed_url": "https://aviationweek.com/defense/aircraft-propulsion/turkey-signs-11-billion-eurofighter-deal",
+          "published": "2025-10-27T18:19:46+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Northrop Grumman’s Project Lotus: A Secret Autonomous Aircraft Takes Shape",
+      "slug": "northrop-grumman-s-project-lotus-a-secret-autonomous-aircraft-takes-shape",
+      "url": "originals/northrop-grumman-s-project-lotus-a-secret-autonomous-aircraft-takes-shape.html",
+      "summary": "A source familiar with Northrop Grumman’s internal projects says the defense contractor has assembled a large, turbofan‑powered unmanned aircraft at its Scaled Composites facility in Mojave, positioning it as a contender for the Air Force’s Collaborative Combat Aircraft Increment 2 effort.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-22T09:28:30.706489+00:00",
+      "image": "https://aviationweek.com/sites/default/files/2025-10/screenshot_2025-10-27_scaled_composites_from_gmaps.png",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Aviation Week",
+          "title": "Project Lotus, Northrop Grumman’s Secret Autonomous Aircraft Revealed",
+          "url": "https://aviationweek.com/defense/aircraft-propulsion/project-lotus-northrop-grummans-secret-autonomous-aircraft-revealed",
+          "feed_url": "https://aviationweek.com/defense/aircraft-propulsion/project-lotus-northrop-grummans-secret-autonomous-aircraft-revealed",
+          "published": "2025-10-27T18:05:46+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Second B-21 Raider Test Aircraft Completes Maiden Flight",
+      "slug": "second-b-21-raider-test-aircraft-completes-maiden-flight",
+      "url": "originals/second-b-21-raider-test-aircraft-completes-maiden-flight.html",
+      "summary": "The U.S. Air Force and Northrop Grumman have expanded the B-21 flight-test campaign with the successful first sortie of a second airborne test asset.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-22T09:28:42.606151+00:00",
+      "image": "https://aviationweek.com/sites/default/files/2025-09/b21awin_usairforce.jpg",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Aviation Week",
+          "title": "Second B-21 Enters Flight Test In Palmdale",
+          "url": "https://aviationweek.com/defense/aircraft-propulsion/second-b-21-enters-flight-test-palmdale",
+          "feed_url": "https://aviationweek.com/defense/aircraft-propulsion/second-b-21-enters-flight-test-palmdale",
+          "published": "2025-09-11T18:36:44+00:00"
+        }
+      ]
+    },
     {
       "title": "Lufthansa’s Quadjet Fleet Remains Largest Among Passenger Airlines",
       "slug": "lufthansa-s-quadjet-fleet-remains-largest-among-passenger-airlines",
@@ -1738,266 +1998,6 @@
           "url": "https://simpleflying.com/copa-airlines-passenger-dressed-as-pilot-737-boston-police/",
           "feed_url": "https://simpleflying.com/copa-airlines-passenger-dressed-as-pilot-737-boston-police/",
           "published": "2026-12-13T14:29:59+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Airbus A330’s Design Flexibility Fuels Its Enduring Appeal",
-      "slug": "airbus-a330-s-design-flexibility-fuels-its-enduring-appeal",
-      "url": "originals/airbus-a330-s-design-flexibility-fuels-its-enduring-appeal.html",
-      "summary": "A look at how shared architecture, adaptable systems and strategic choices have kept the A330 relevant across passenger, cargo and special‑mission roles since its 1987 debut.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-13T16:32:47.216653+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1795909347785.png",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Why Airbus Built The A330 With Versatility In Its DNA",
-          "url": "https://simpleflying.com/why-airbus-built-a330-versatility-dna/",
-          "feed_url": "https://simpleflying.com/why-airbus-built-a330-versatility-dna/",
-          "published": "2026-12-13T14:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "FAA Issues Throttle Quadrant Replacement Order for Airbus A220 Following In‑Flight Thrust‑Control Failure",
-      "slug": "faa-issues-throttle-quadrant-replacement-order-for-airbus-a220-following-in-flight",
-      "url": "originals/faa-issues-throttle-quadrant-replacement-order-for-airbus-a220-following-in-flight.html",
-      "summary": "The Federal Aviation Administration has mandated replacement of throttle quadrants on certain A220 jets after an incident left pilots unable to reduce thrust on one engine, a move that follows a separate directive banning A220 take‑offs in freezing fog, both issued within the same week.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-13T16:32:59.391370+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/a220-throttlejam.jpg",
-      "category": "Safety",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Mid-Flight Throttle Jam Triggers FAA's Second Airbus A220 Safety Order In A Week",
-          "url": "https://simpleflying.com/video/mid-flight-throttle-jam-triggers-faa-s-second-airbus-a220-safety-order-in-a-week/",
-          "feed_url": "https://simpleflying.com/video/mid-flight-throttle-jam-triggers-faa-s-second-airbus-a220-safety-order-in-a-week/",
-          "published": "2026-12-13T13:32:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Emirates Adjusts Fleet Strategy by Removing Airbus A380 from Dubai-Jeddah Route",
-      "slug": "emirates-adjusts-fleet-strategy-by-removing-airbus-a380-from-dubai-jeddah-route",
-      "url": "originals/emirates-adjusts-fleet-strategy-by-removing-airbus-a380-from-dubai-jeddah-route.html",
-      "summary": "The Dubai-based carrier has cancelled plans to redeploy its flagship double-decker aircraft on the short-haul service to Saudi Arabia, opting to maintain Boeing 777-300ER operations instead.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-13T16:33:15.534597+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/632-emirates-airbus-a380-toni-m-_-shutterstock.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Emirates Cancels Every A380 Flight On This 3-Hour Route: See Map Now",
-          "url": "https://simpleflying.com/emirates-cancels-every-a380-flight-on-3-hour-route-see-map-now/",
-          "feed_url": "https://simpleflying.com/emirates-cancels-every-a380-flight-on-3-hour-route-see-map-now/",
-          "published": "2026-12-13T13:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "US Scope Clauses Keep Embraer’s E175‑E2 Grounded for Regional Airlines",
-      "slug": "us-scope-clauses-keep-embraer-s-e175-e2-grounded-for-regional-airlines",
-      "url": "originals/us-scope-clauses-keep-embraer-s-e175-e2-grounded-for-regional-airlines.html",
-      "summary": "Union‑mandated limits on seat count and maximum take‑off weight prevent the updated Embraer E175‑E2 from finding customers in the United States, the world’s largest regional‑jet market.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-13T16:33:20.551592+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796426187919.png",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "The Embraer E175's 76-Seat & 86,000-Lb Cap Is The True Explainer Behind No US Airline Being Able To Fly Its Successor",
-          "url": "https://simpleflying.com/embraer-e175-76-seat-86000-lb-cap-true-explainer-no-us-airline-fly-successor/",
-          "feed_url": "https://simpleflying.com/embraer-e175-76-seat-86000-lb-cap-true-explainer-no-us-airline-fly-successor/",
-          "published": "2026-12-13T13:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Allegiant Air to Conclude Chicago Midway Operations by January 2027",
-      "slug": "allegiant-air-to-conclude-chicago-midway-operations-by-january-2027",
-      "url": "originals/allegiant-air-to-conclude-chicago-midway-operations-by-january-2027.html",
-      "summary": "After a six-year tenure, the low-cost carrier is withdrawing from the Chicago market, ending a service footprint that once reached 58 monthly flights.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-13T16:33:32.206819+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796421016298.png",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Allegiant Air's Chicago Flights Went From 58 To Zero & Now It's Exiting For Good",
-          "url": "https://simpleflying.com/why-allegiant-air-chicago-flights-50-zero-exiting-good/",
-          "feed_url": "https://simpleflying.com/why-allegiant-air-chicago-flights-50-zero-exiting-good/",
-          "published": "2026-12-13T12:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "General Electric GEnx Engine Cost Dynamics for Boeing’s 787 Dreamliner and 747‑8",
-      "slug": "general-electric-genx-engine-cost-dynamics-for-boeing-s-787-dreamliner-and-747-8",
-      "url": "originals/general-electric-genx-engine-cost-dynamics-for-boeing-s-787-dreamliner-and-747-8.html",
-      "summary": "An overview of the GEnx’s role, pricing complexities and market implications based on Simple Flying’s recent reporting.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-13T16:33:35.644049+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797095694828.png",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "How Much A General Electric GEnx Engine Costs For The Boeing 787 Dreamliner & 747-8",
-          "url": "https://simpleflying.com/how-much-general-electric-genx-engine-costs-boeing-787-dreamliner-747-8/",
-          "feed_url": "https://simpleflying.com/how-much-general-electric-genx-engine-costs-boeing-787-dreamliner-747-8/",
-          "published": "2026-12-13T11:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "AutoFlight Unveils V5000 Matrix eVTOL with Regional Ambitions",
-      "slug": "autoflight-unveils-v5000-matrix-evtol-with-regional-ambitions",
-      "url": "originals/autoflight-unveils-v5000-matrix-evtol-with-regional-ambitions.html",
-      "summary": "The newly revealed 10-seat hybrid-electric aircraft marks a shift toward longer-duration regional air mobility.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-13T16:33:47.454834+00:00",
-      "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1400&q=85",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Aviation Week",
-          "title": "Autoflight V5000 Matrix",
-          "url": "https://aviationweek.com/node/4994461",
-          "feed_url": "https://aviationweek.com/node/4994461",
-          "published": "2026-03-31T07:48:56+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Frontier Airlines Leverages New Airbus Fleet to Sustain Ultra‑Low‑Cost Model",
-      "slug": "frontier-airlines-leverages-new-airbus-fleet-to-sustain-ultra-low-cost-model",
-      "url": "originals/frontier-airlines-leverages-new-airbus-fleet-to-sustain-ultra-low-cost-model.html",
-      "summary": "The carrier’s reliance on A320neo family jets, aggressive seat‑density tactics and a lean cost structure enable it to keep base fares among the cheapest in the U.S., according to Simple Flying’s analysis of Frontier’s 2025‑2026 financial disclosures.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-12T17:14:30.249781+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1795906495238.png",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "How Exactly Does Frontier Airlines Keep Fares Low Even Though It Flies Some Of The Newest Airbus Jets?",
-          "url": "https://simpleflying.com/how-frontier-airlines-keep-fares-low-even-though-flies-newest-airbus-jets/",
-          "feed_url": "https://simpleflying.com/how-frontier-airlines-keep-fares-low-even-though-flies-newest-airbus-jets/",
-          "published": "2026-12-12T17:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Delta’s 737‑900ER Subfleet Tops Mainline Fleet Count, Raising Scheduling Concerns",
-      "slug": "delta-s-737-900er-subfleet-tops-mainline-fleet-count-raising-scheduling-concerns",
-      "url": "originals/delta-s-737-900er-subfleet-tops-mainline-fleet-count-raising-scheduling-concerns.html",
-      "summary": "Simple Flying reports that Delta Air Lines operates 163 Boeing 737‑900ERs—the largest single‑type count in its mainline fleet—while older airframes and certification delays strain scheduling flexibility.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-12T17:14:33.680021+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/n861dn_-_sea-_2022-05-27.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Delta Air Lines Flies 163 Boeing 737-900ERs, More Than Any Other Aircraft Type In Its Mainline Fleet",
-          "url": "https://simpleflying.com/delta-air-lines-boeing-737-900er-largest-fleet-type/",
-          "feed_url": "https://simpleflying.com/delta-air-lines-boeing-737-900er-largest-fleet-type/",
-          "published": "2026-12-12T16:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "UK’s Shift to EDTO Could Redraw Flight‑Planning Rules for Quad‑Engine Cargo Jets",
-      "slug": "uk-s-shift-to-edto-could-redraw-flight-planning-rules-for-quad-engine-cargo-jets",
-      "url": "originals/uk-s-shift-to-edto-could-redraw-flight-planning-rules-for-quad-engine-cargo-jets.html",
-      "summary": "Proposed UK CAA adoption of ICAO’s EDTO framework may impose twin‑engine‑style diversion limits and system‑performance checks on Boeing 747F freighters, reshaping long‑haul cargo operations.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-12T17:14:36.754021+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796426485857.png",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Why Quad-Engine Freighters Like The Boeing 747F Face New Flight Planning Complexities Under The UK's Proposed EDTO Rules",
-          "url": "https://simpleflying.com/why-quad-engine-freighters-boeing-747f-new-flight-planning-complexities-uk-edto-rules/",
-          "feed_url": "https://simpleflying.com/why-quad-engine-freighters-boeing-747f-new-flight-planning-complexities-uk-edto-rules/",
-          "published": "2026-12-12T15:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Wizz Air trims ten London routes amid network reshuffle, Simple Flying reports",
-      "slug": "wizz-air-trims-ten-london-routes-amid-network-reshuffle-simple-flying-reports",
-      "url": "originals/wizz-air-trims-ten-london-routes-amid-network-reshuffle-simple-flying-reports.html",
-      "summary": "Low‑cost carrier Wizz Air has removed ten scheduled services from its London Gatwick and Luton bases, including seven from Luton, as revealed by aviation data provider Cirium and reported by Simple Flying on Dec 12, 2026.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-12T17:14:40.076178+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/772-wizz-air-airbus-a321-insectworld-_-shutterstock.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Wizz Air Suddenly Cancels 10 London Routes: See Full List Now",
-          "url": "https://simpleflying.com/wizz-air-cancels-10-uk-routes/",
-          "feed_url": "https://simpleflying.com/wizz-air-cancels-10-uk-routes/",
-          "published": "2026-12-12T14:30:12+00:00"
-        }
-      ]
-    },
-    {
-      "title": "The 10-Minute Turnaround: How Southwest Airlines Navigated a 1972 Financial Crisis",
-      "slug": "the-10-minute-turnaround-how-southwest-airlines-navigated-a-1972-financial-crisis",
-      "url": "originals/the-10-minute-turnaround-how-southwest-airlines-navigated-a-1972-financial-crisis.html",
-      "summary": "Facing near-bankruptcy and a depleted fleet, Southwest Airlines implemented a radical operational strategy to maintain its flight schedule with fewer aircraft.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-12T17:14:54.614052+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796249493342.png",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Plane For Payroll: Why Early Southwest Airlines Crews Learned To Turnaround Flights In 10 Minutes",
-          "url": "https://simpleflying.com/why-early-southwest-airlines-crews-learned-turnaround-flights-10-minutes/",
-          "feed_url": "https://simpleflying.com/why-early-southwest-airlines-crews-learned-turnaround-flights-10-minutes/",
-          "published": "2026-12-12T14:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Iberia trims international network, dropping seven routes in 2026",
-      "slug": "iberia-trims-international-network-dropping-seven-routes-in-2026",
-      "url": "originals/iberia-trims-international-network-dropping-seven-routes-in-2026.html",
-      "summary": "Spanish flag carrier Iberia announced the cancellation of seven main‑line international services, six of which were short‑haul, as part of a network reshuffle that has yet to be confirmed by the airline itself.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-12T17:15:06.961429+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/396-iberia-airbus-a320neo-craig-russell-_-shutterstock.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Iberia Cancels All Flights On 7 International Routes: See Full List Now",
-          "url": "https://simpleflying.com/iberia-international-cuts/",
-          "feed_url": "https://simpleflying.com/iberia-international-cuts/",
-          "published": "2026-12-12T14:00:18+00:00"
         }
       ]
     }
