@@ -1,6 +1,426 @@
 {
-  "updated": "2026-12-22T09:28:42.606602+00:00",
+  "updated": "2026-12-23T09:05:28.626399+00:00",
   "articles": [
+    {
+      "title": "Ethiopian Airlines Leverages Fifth‑Freedom Rights to Expand Africa’s Air Connectivity – A Passenger’s Perspective",
+      "slug": "ethiopian-airlines-leverages-fifth-freedom-rights-to-expand-africa-s-air-connectiv",
+      "url": "originals/ethiopian-airlines-leverages-fifth-freedom-rights-to-expand-africa-s-air-connectiv.html",
+      "summary": "A recent travel account details how Ethiopian Airlines uses fifth‑freedom routes and a modern fleet to serve as a key hub for sub‑Saharan Africa, while also highlighting operational quirks observed by a passenger in 2025.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-23T09:00:44.203636+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2193478961.jpeg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "A 5th Freedom Boeing 787, 737 MAX & Dash 8: My Adventure Flying With Ethiopian Airlines",
+          "url": "https://simpleflying.com/send-to-sumit-for-title-and-image-ethiopian-airlines-review/",
+          "feed_url": "https://simpleflying.com/send-to-sumit-for-title-and-image-ethiopian-airlines-review/",
+          "published": "2026-12-23T09:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Norse Atlantic UK liquidated after $56 million loss, fleet placed in storage",
+      "slug": "norse-atlantic-uk-liquidated-after-56-million-loss-fleet-placed-in-storage",
+      "url": "originals/norse-atlantic-uk-liquidated-after-56-million-loss-fleet-placed-in-storage.html",
+      "summary": "The Gatwick‑based arm of the Norwegian carrier ceased trading on 2 December 2026, with liquidators reporting cumulative losses of $56 million for the ten months to 31 October and a total deficiency of $201 million.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-23T09:00:47.053003+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/Norse-UK-c-AirTeamImages-480x320.jpeg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "Liquidators reveal ballooning losses at Norse Atlantic’s UK arm",
+          "url": "https://www.flightglobal.com/norse-atlantic-airways/2026/12/liquidators-reveal-ballooning-losses-at-norse-atlantics-uk-arm/",
+          "feed_url": "https://www.flightglobal.com/norse-atlantic-airways/2026/12/liquidators-reveal-ballooning-losses-at-norse-atlantics-uk-arm/",
+          "published": "2026-12-23T08:37:12+00:00"
+        }
+      ]
+    },
+    {
+      "title": "United 737 aborts Las Vegas landing as crosswind pushes wing toward runway",
+      "slug": "united-737-aborts-las-vegas-landing-as-crosswind-pushes-wing-toward-runway",
+      "url": "originals/united-737-aborts-las-vegas-landing-as-crosswind-pushes-wing-toward-runway.html",
+      "summary": "Strong gusts forced Flight UA652 to execute a go‑around after its left wingtip brushed the runway, prompting United to commend its crew’s handling of the event.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-23T09:00:49.320475+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/united-airlines-boeing-737-800-landing.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Watch: United 737 Pilots Abort Las Vegas Landing As Crosswind Tips Wing Toward Runway",
+          "url": "https://simpleflying.com/united-airlines-boeing-737-pilots-abort-las-vegas-landing-crosswind/",
+          "feed_url": "https://simpleflying.com/united-airlines-boeing-737-pilots-abort-las-vegas-landing-crosswind/",
+          "published": "2026-12-23T08:03:35+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Simple Flying Details Boeing 787‑9 Operating Costs and Ethiopian Airlines’ Use of the Dreamliner",
+      "slug": "simple-flying-details-boeing-787-9-operating-costs-and-ethiopian-airlines-use-of-t",
+      "url": "originals/simple-flying-details-boeing-787-9-operating-costs-and-ethiopian-airlines-use-of-t.html",
+      "summary": "A Simple Flying analysis estimates a Boeing 787‑9 can cost up to $22,000 per flight hour, while Ethiopian Airlines leverages the type for its hub‑centric, fifth‑freedom network across Africa and beyond.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-23T09:01:00.960425+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/american-airlines-boeing-787-9-nose.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "How Much A Boeing 787 Dreamliner Flight Costs Per Hour For Airlines",
+          "url": "https://simpleflying.com/how-much-boeing-787-dreamliner-flight-costs-hour-airlines/",
+          "feed_url": "https://simpleflying.com/how-much-boeing-787-dreamliner-flight-costs-hour-airlines/",
+          "published": "2026-12-23T06:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Indonesian Navy Enhances Maritime Surveillance with Upgraded CN235 Fleet",
+      "slug": "indonesian-navy-enhances-maritime-surveillance-with-upgraded-cn235-fleet",
+      "url": "originals/indonesian-navy-enhances-maritime-surveillance-with-upgraded-cn235-fleet.html",
+      "summary": "The first of two CN235 maritime patrol aircraft has been delivered to the Indonesian Navy, featuring a modernized mission system developed through a U.S. defense contract.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-23T09:01:12.645644+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/CN-235-handover-480x270.jpg",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "Indonesian navy receives first CN235 with upgraded surveillance capability",
+          "url": "https://www.flightglobal.com/defence/2026/12/indonesian-navy-receives-first-cn235-with-upgraded-surveillance-capability/",
+          "feed_url": "https://www.flightglobal.com/defence/2026/12/indonesian-navy-receives-first-cn235-with-upgraded-surveillance-capability/",
+          "published": "2026-12-23T03:52:10+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Indian Air Force Formally Inducts HAL HTT-40 Basic Trainer",
+      "slug": "indian-air-force-formally-inducts-hal-htt-40-basic-trainer",
+      "url": "originals/indian-air-force-formally-inducts-hal-htt-40-basic-trainer.html",
+      "summary": "After a protracted development cycle and initial skepticism, the indigenous turboprop trainer enters service to bolster pilot training capabilities.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-23T09:01:28.020434+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/HAL-HTT-40-480x320.jpg",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "Indian air force inducts HTT-40 basic trainer",
+          "url": "https://www.flightglobal.com/defence/2026/12/indian-air-force-inducts-htt-40-basic-trainer/",
+          "feed_url": "https://www.flightglobal.com/defence/2026/12/indian-air-force-inducts-htt-40-basic-trainer/",
+          "published": "2026-12-23T03:21:12+00:00"
+        }
+      ]
+    },
+    {
+      "title": "US and Australia Lead Autonomous Fighter Development as Europe Lags and China Remains Opaque",
+      "slug": "us-and-australia-lead-autonomous-fighter-development-as-europe-lags-and-china-rema",
+      "url": "originals/us-and-australia-lead-autonomous-fighter-development-as-europe-lags-and-china-rema.html",
+      "summary": "FlightGlobal reports that collaborative combat aircraft (CCAs) from the United States and Australia are in advanced flight‑testing and production‑readiness stages, while European programmes are nascent, Turkey pushes ahead, and China provides limited information.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-23T09:01:30.479688+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/201110-F-GA295-4924-480x319.jpeg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "Australia, US pull ahead in autonomous fighter race",
+          "url": "https://www.flightglobal.com/defence/2026/12/australia-us-pull-ahead-in-autonomous-fighter-race/",
+          "feed_url": "https://www.flightglobal.com/defence/2026/12/australia-us-pull-ahead-in-autonomous-fighter-race/",
+          "published": "2026-12-23T02:10:34+00:00"
+        }
+      ]
+    },
+    {
+      "title": "France Initiates Development of Upgraded SCALP Mk2 Cruise Missile",
+      "slug": "france-initiates-development-of-upgraded-scalp-mk2-cruise-missile",
+      "url": "originals/france-initiates-development-of-upgraded-scalp-mk2-cruise-missile.html",
+      "summary": "The French Directorate General of Armaments has tasked MBDA with producing a next-generation standoff weapon for the Rafale fleet, targeting a 2029 service entry.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-23T09:01:42.282278+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/mbda_0151110_med_0-480x320.webp",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "France contracts MBDA for upgraded SCALP Mk2 cruise missile",
+          "url": "https://www.flightglobal.com/defence/2026/12/france-contracts-mbda-for-upgraded-scalp-mk2-cruise-missile/",
+          "feed_url": "https://www.flightglobal.com/defence/2026/12/france-contracts-mbda-for-upgraded-scalp-mk2-cruise-missile/",
+          "published": "2026-12-23T01:14:53+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Delta’s Dual‑A220 Strategy: Why the Carrier Retains Both Variants",
+      "slug": "delta-s-dual-a220-strategy-why-the-carrier-retains-both-variants",
+      "url": "originals/delta-s-dual-a220-strategy-why-the-carrier-retains-both-variants.html",
+      "summary": "An analysis of Delta Air Lines’ decision to operate both the A220‑100 and A220‑300, based on fleet numbers, cabin configurations and the airline’s historical commitment to the program.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-23T09:01:48.208915+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797604945775.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Why Delta Air Lines Flies Both Airbus A220 Variants When It Could Theoretically Survive With Just 1",
+          "url": "https://simpleflying.com/why-delta-airlines-flies-both-airbus-a220-variants-theoretically-surive-just-1/",
+          "feed_url": "https://simpleflying.com/why-delta-airlines-flies-both-airbus-a220-variants-theoretically-surive-just-1/",
+          "published": "2026-12-23T00:00:17+00:00"
+        }
+      ]
+    },
+    {
+      "title": "FAA Initiates Flight Reduction Negotiations for San Diego International Airport",
+      "slug": "faa-initiates-flight-reduction-negotiations-for-san-diego-international-airport",
+      "url": "originals/faa-initiates-flight-reduction-negotiations-for-san-diego-international-airport.html",
+      "summary": "Federal regulators move to curb summer 2027 scheduling as capacity concerns mount at the nation's busiest single-runway facility.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-23T09:02:01.435171+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/10/southwest-airlines-737-touches-down-at-san-diego-international.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "FAA Moves To Force Flight Cuts At San Diego Airport Ahead Of Summer 2027",
+          "url": "https://simpleflying.com/faa-flight-cuts-san-diego-airport-summer-2027/",
+          "feed_url": "https://simpleflying.com/faa-flight-cuts-san-diego-airport-summer-2027/",
+          "published": "2026-12-22T23:09:29+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Southwest Airlines Adds Air China as 13th International Interline Partner",
+      "slug": "southwest-airlines-adds-air-china-as-13th-international-interline-partner",
+      "url": "originals/southwest-airlines-adds-air-china-as-13th-international-interline-partner.html",
+      "summary": "Southwest’s new interline agreement with Air China enables single‑ticket travel between the U.S. West Coast and China, reshaping its Asian connectivity and challenging United Airlines at shared hubs.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-23T09:02:12.861318+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/249-southwest-airlines-boeing-737-max-8-angel-dibilio-_-shutterstock.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Southwest's Global Grab: Air China Becomes Its 13th International Airline Partner",
+          "url": "https://simpleflying.com/southwest-air-china-13th-international-airline-partner/",
+          "feed_url": "https://simpleflying.com/southwest-air-china-13th-international-airline-partner/",
+          "published": "2026-12-22T21:42:13+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Avelo Airlines Cabin Crew Ratify Inaugural Labor Contract",
+      "slug": "avelo-airlines-cabin-crew-ratify-inaugural-labor-contract",
+      "url": "originals/avelo-airlines-cabin-crew-ratify-inaugural-labor-contract.html",
+      "summary": "Approximately 250 flight attendants secure a three-year agreement featuring double-digit wage growth and enhanced scheduling protections.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-23T09:04:07.418710+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/feat-image-avelo-roc-200k-customers-scaled-1-480x320.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "Avelo cabin crew secure 12% pay rise in first contract",
+          "url": "https://www.flightglobal.com/airlines/2026/12/avelo-cabin-crew-secure-12-pay-rise-in-first-contract/",
+          "feed_url": "https://www.flightglobal.com/airlines/2026/12/avelo-cabin-crew-secure-12-pay-rise-in-first-contract/",
+          "published": "2026-12-22T21:29:23+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Alaska and Hawaiian pilots reject joint contract, delaying merger integration",
+      "slug": "alaska-and-hawaiian-pilots-reject-joint-contract-delaying-merger-integration",
+      "url": "originals/alaska-and-hawaiian-pilots-reject-joint-contract-delaying-merger-integration.html",
+      "summary": "A 62% vote against the tentative agreement endorsed by ALPA’s pilot councils sends the Alaska‑Hawaiian merger’s seniority‑list integration back to the bargaining table, according to FlightGlobal.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-23T09:04:09.652324+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/Alaska-Hawaiian-Airlines-1920-480x270.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "Alaska and Hawaiian pilots reject joint contract",
+          "url": "https://www.flightglobal.com/airlines/2026/12/alaska-and-hawaiian-pilots-reject-joint-contract/",
+          "feed_url": "https://www.flightglobal.com/airlines/2026/12/alaska-and-hawaiian-pilots-reject-joint-contract/",
+          "published": "2026-12-22T20:44:30+00:00"
+        }
+      ]
+    },
+    {
+      "title": "SkyWest’s Embraer E175 Fleet Dominates U.S. Regional Aviation",
+      "slug": "skywest-s-embraer-e175-fleet-dominates-u-s-regional-aviation",
+      "url": "originals/skywest-s-embraer-e175-fleet-dominates-u-s-regional-aviation.html",
+      "summary": "Simple Flying reports that SkyWest Airlines operates roughly 260 Embraer E175 jets across United, Delta, American and Alaska, making it the largest single‑type regional fleet in North America, though the figures remain unverified by other outlets.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-23T09:04:12.256161+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797513301836.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "How Many Embraer E175s Does SkyWest Airlines Fly Across 4 Major US Carriers?",
+          "url": "https://simpleflying.com/how-many-embraer-e175s-skywest-airlines-fly-across-4-major-us-carriers/",
+          "feed_url": "https://simpleflying.com/how-many-embraer-e175s-skywest-airlines-fly-across-4-major-us-carriers/",
+          "published": "2026-12-22T20:30:19+00:00"
+        }
+      ]
+    },
+    {
+      "title": "American Airlines A320 declares emergency after navigation failure during Dallas approach",
+      "slug": "american-airlines-a320-declares-emergency-after-navigation-failure-during-dallas-a",
+      "url": "originals/american-airlines-a320-declares-emergency-after-navigation-failure-during-dallas-a.html",
+      "summary": "Flight AA1733 from Milwaukee experienced multiple navigation system losses en route to Dallas/Fort Worth, drifted off course, but landed safely with no injuries, according to Simple Flying.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-23T09:04:14.487776+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2801263235_cropped.jpg",
+      "category": "Safety",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "American Airlines A320 Declares Emergency After Navigation Failure Leaves Pilots Wildly Off Course Without Airport In Sight",
+          "url": "https://simpleflying.com/american-airlines-a320-emergency-navigation-failure-pilots-off-course-airport/",
+          "feed_url": "https://simpleflying.com/american-airlines-a320-emergency-navigation-failure-pilots-off-course-airport/",
+          "published": "2026-12-22T20:19:57+00:00"
+        }
+      ]
+    },
+    {
+      "title": "United Airlines Announces Strategic International Expansion for 2027",
+      "slug": "united-airlines-announces-strategic-international-expansion-for-2027",
+      "url": "originals/united-airlines-announces-strategic-international-expansion-for-2027.html",
+      "summary": "The carrier is set to launch 11 brand-new international airport pairs, including several first-ever nonstop routes, as part of a broader network growth strategy.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-23T09:04:26.877698+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/06/768-united-airlines-boeing-777-200-robin-guess-_-shutterstock-2.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "United Airlines' Biggest-Ever International Expansion 2027: 10 New Cities & 1st-Ever Nonstops",
+          "url": "https://simpleflying.com/united-airlines-biggest-ever-international-expansion-2027-10-new-cities-1st-ever-nonstops/",
+          "feed_url": "https://simpleflying.com/united-airlines-biggest-ever-international-expansion-2027-10-new-cities-1st-ever-nonstops/",
+          "published": "2026-12-22T20:06:19+00:00"
+        }
+      ]
+    },
+    {
+      "title": "American Airlines Ferries Airbus A321XLR from Hamburg to Dallas in Under 11 Hours",
+      "slug": "american-airlines-ferries-airbus-a321xlr-from-hamburg-to-dallas-in-under-11-hours",
+      "url": "originals/american-airlines-ferries-airbus-a321xlr-from-hamburg-to-dallas-in-under-11-hours.html",
+      "summary": "A delivery flight on Dec. 11, 2026 demonstrated the long‑range capability of the A321XLR, covering 4,386 nm in 10 h 52 min, while similar narrow‑body trips surged across airlines that week.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-23T09:04:29.354214+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797461224655.png",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "A Narrowbody Flew 10 Hours 52 Minutes From Hamburg To Dallas. It Wasn't The Only One",
+          "url": "https://simpleflying.com/narrowbody-10-hours-52-minutes-hamburg-dallas/",
+          "feed_url": "https://simpleflying.com/narrowbody-10-hours-52-minutes-hamburg-dallas/",
+          "published": "2026-12-22T20:00:19+00:00"
+        }
+      ]
+    },
+    {
+      "title": "SpaceX Achieves Full Recovery of Two-Stage Starship Launch Vehicle",
+      "slug": "spacex-achieves-full-recovery-of-two-stage-starship-launch-vehicle",
+      "url": "originals/spacex-achieves-full-recovery-of-two-stage-starship-launch-vehicle.html",
+      "summary": "In a milestone for orbital rocketry, SpaceX successfully recovered both the booster and the upper stage of the Starship vehicle following the Flight 16 mission.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-23T09:04:41.575171+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/Starship-16-upper-capture-c-SpaceX-480x288.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "SpaceX fully recovers two-stage Starship heavy launch vehicle",
+          "url": "https://www.flightglobal.com/space/2026/12/spacex-fully-recovers-two-stage-starship-launch-vehicle/",
+          "feed_url": "https://www.flightglobal.com/space/2026/12/spacex-fully-recovers-two-stage-starship-launch-vehicle/",
+          "published": "2026-12-22T19:52:31+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Ryanair Adjusts Fare Outlook Amid Rising Fuel Expenditure",
+      "slug": "ryanair-adjusts-fare-outlook-amid-rising-fuel-expenditure",
+      "url": "originals/ryanair-adjusts-fare-outlook-amid-rising-fuel-expenditure.html",
+      "summary": "The Irish low-cost carrier anticipates mid- to high-single-digit fare increases as European airlines reduce capacity to mitigate energy costs.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-23T09:05:05.506161+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/32-scaled-1-480x269.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "Ryanair eyes 10% fare increase to cover fuel costs",
+          "url": "https://www.flightglobal.com/airlines/2026/12/ryanair-eyes-10-fare-increase-to-cover-fuel-costs/",
+          "feed_url": "https://www.flightglobal.com/airlines/2026/12/ryanair-eyes-10-fare-increase-to-cover-fuel-costs/",
+          "published": "2026-12-22T19:25:59+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Court Ruling May Reopen Slot Allocation at Washington’s Reagan National Airport",
+      "slug": "court-ruling-may-reopen-slot-allocation-at-washington-s-reagan-national-airport",
+      "url": "originals/court-ruling-may-reopen-slot-allocation-at-washington-s-reagan-national-airport.html",
+      "summary": "A federal appeals court has overturned the Department of Transportation’s 2024 slot‑exemption awards, potentially returning five long‑haul round‑trip slots at DCA to competitive bidding, after siding with Frontier Airlines.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-23T09:05:17.031658+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/rx-26_tower_and_plane-480x290.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "US court sides with Frontier in Washington DC airport slots dispute",
+          "url": "https://www.flightglobal.com/airlines/2026/12/us-court-sides-with-frontier-in-washington-dc-airport-slots-dispute/",
+          "feed_url": "https://www.flightglobal.com/airlines/2026/12/us-court-sides-with-frontier-in-washington-dc-airport-slots-dispute/",
+          "published": "2026-12-22T19:17:51+00:00"
+        }
+      ]
+    },
+    {
+      "title": "AutoFlight Europe unveils hybrid‑electric V5000 Matrix eVTOL, targeting regional market",
+      "slug": "autoflight-europe-unveils-hybrid-electric-v5000-matrix-evtol-targeting-regional-ma",
+      "url": "originals/autoflight-europe-unveils-hybrid-electric-v5000-matrix-evtol-targeting-regional-ma.html",
+      "summary": "The German manufacturer’s 10‑seat lift‑plus‑cruise aircraft has completed a remotely piloted hover‑to‑cruise transition, with certification planned under China’s powered‑lift rules.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-23T09:05:28.626131+00:00",
+      "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1400&q=85",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Aviation Week",
+          "title": "Autoflight V5000 Matrix",
+          "url": "https://aviationweek.com/node/4994461",
+          "feed_url": "https://aviationweek.com/node/4994461",
+          "published": "2026-03-31T07:48:56+00:00"
+        }
+      ]
+    },
     {
       "title": "Non‑stop Isn’t Always Best: Economic Realities Behind Long‑Haul Flight Planning",
       "slug": "non-stop-isn-t-always-best-economic-realities-behind-long-haul-flight-planning",
@@ -1578,426 +1998,6 @@
           "url": "https://simpleflying.com/air-india-171-crash-report-may-never-be-made-public-supreme-court/",
           "feed_url": "https://simpleflying.com/air-india-171-crash-report-may-never-be-made-public-supreme-court/",
           "published": "2026-12-15T20:46:10+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Southwest Airlines to Operate World’s First Boeing 737 MAX 7 Service on March 11, 2027",
-      "slug": "southwest-airlines-to-operate-world-s-first-boeing-737-max-7-service-on-march-11-2",
-      "url": "originals/southwest-airlines-to-operate-world-s-first-boeing-737-max-7-service-on-march-11-2.html",
-      "summary": "Southwest has scheduled its inaugural Boeing 737 MAX 7 flight from New Orleans to Tampa, marking the first commercial operation of the smallest MAX variant after a nine‑year development period.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-15T22:02:08.434173+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/southwest_boeing_737_max_7_1920x1080.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Southwest Airlines Confirms World's 1st Boeing 737 MAX 7 Flights: Launch Date & Map",
-          "url": "https://simpleflying.com/southwest-launches-worlds-1st-boeing-737-max-7-flights/",
-          "feed_url": "https://simpleflying.com/southwest-launches-worlds-1st-boeing-737-max-7-flights/",
-          "published": "2026-12-15T20:35:27+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Delta to Resume Atlanta‑Tel Aviv Nonstop Service After Three‑Year Hiatus",
-      "slug": "delta-to-resume-atlanta-tel-aviv-nonstop-service-after-three-year-hiatus",
-      "url": "originals/delta-to-resume-atlanta-tel-aviv-nonstop-service-after-three-year-hiatus.html",
-      "summary": "Delta Air Lines will launch three weekly year‑round flights on its 275‑seat Airbus A350‑900 between Atlanta and Tel Aviv on Dec 19, 2026, marking the route’s first operation since Oct 2023.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-15T22:02:15.171659+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/delta-air-lines-airbus-a350-900-flying-amid-storm-clouds.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Delta Air Lines Brings Back 14-Hour Nonstop Route In 4 Days: See Map Now",
-          "url": "https://simpleflying.com/delta-air-lines-brings-back-14-hour-nonstop-route-in-4-days/",
-          "feed_url": "https://simpleflying.com/delta-air-lines-brings-back-14-hour-nonstop-route-in-4-days/",
-          "published": "2026-12-15T20:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Rising Costs for Lockheed Martin F-35A Production in 2026",
-      "slug": "rising-costs-for-lockheed-martin-f-35a-production-in-2026",
-      "url": "originals/rising-costs-for-lockheed-martin-f-35a-production-in-2026.html",
-      "summary": "The unit flyaway price for the F-35A has climbed to $92 million, reflecting ongoing supply chain and software challenges.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-15T22:02:28.559799+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797095322548.png",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "How Much The US Pays For Each Lockheed Martin F-35A In 2026",
-          "url": "https://simpleflying.com/how-much-us-pays-each-lockheed-martin-f-35a-2026/",
-          "feed_url": "https://simpleflying.com/how-much-us-pays-each-lockheed-martin-f-35a-2026/",
-          "published": "2026-12-15T20:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Delta A350 Diverts to Anchorage After Passenger Locks Himself in Lavatory with Spouse",
-      "slug": "delta-a350-diverts-to-anchorage-after-passenger-locks-himself-in-lavatory-with-spo",
-      "url": "originals/delta-a350-diverts-to-anchorage-after-passenger-locks-himself-in-lavatory-with-spo.html",
-      "summary": "A transpacific flight from Salt Lake City to Seoul was rerouted to Alaska when a male passenger confined himself and his wife inside an aircraft restroom, prompting a medical advisory and emergency response.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-15T22:02:40.635299+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_1451961671_cropped.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Seoul-Bound Delta A350 Diverts After Passenger Locks Himself In Lavatory With Wife",
-          "url": "https://simpleflying.com/seoul-delta-a350-diverts-passenger-locks-lavatory-wife/",
-          "feed_url": "https://simpleflying.com/seoul-delta-a350-diverts-passenger-locks-lavatory-wife/",
-          "published": "2026-12-15T19:32:19+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Allegiant Air trims 25 nonstop routes for winter 2026/27 season",
-      "slug": "allegiant-air-trims-25-nonstop-routes-for-winter-2026-27-season",
-      "url": "originals/allegiant-air-trims-25-nonstop-routes-for-winter-2026-27-season.html",
-      "summary": "The ultra‑low‑cost carrier announced the removal of up to 25 leisure‑focused nonstop services, chiefly affecting the West, Northwest and Florida, according to Simple Flying.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-15T22:02:54.216183+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2549648245-golden_cropped.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Allegiant Air Cancels 25 Nonstop Routes: See Full List Now",
-          "url": "https://simpleflying.com/allegiant-air-cancels-25-nonstop-routes-see-full-list-now/",
-          "feed_url": "https://simpleflying.com/allegiant-air-cancels-25-nonstop-routes-see-full-list-now/",
-          "published": "2026-12-15T18:30:19+00:00"
-        }
-      ]
-    },
-    {
-      "title": "US Senators Demand Transparency on Automatic Flight Refund Compliance",
-      "slug": "us-senators-demand-transparency-on-automatic-flight-refund-compliance",
-      "url": "originals/us-senators-demand-transparency-on-automatic-flight-refund-compliance.html",
-      "summary": "A group of lawmakers has requested data from the nation's four largest carriers to verify adherence to federal automatic refund mandates.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-15T22:03:09.214779+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/084-american-airlines-boeing-737-max-8-miguel-lagoa-_-shutterstock.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "American, Delta, United & Southwest Told To Prove They're Paying Automatic Flight Refunds",
-          "url": "https://simpleflying.com/american-delta-united-southwest-automatic-flight-refunds-senators/",
-          "feed_url": "https://simpleflying.com/american-delta-united-southwest-automatic-flight-refunds-senators/",
-          "published": "2026-12-15T17:02:35+00:00"
-        }
-      ]
-    },
-    {
-      "title": "United Airlines Adds Five New International Routes Across Caribbean and Latin America",
-      "slug": "united-airlines-adds-five-new-international-routes-across-caribbean-and-latin-amer",
-      "url": "originals/united-airlines-adds-five-new-international-routes-across-caribbean-and-latin-amer.html",
-      "summary": "United will launch services from Washington Dulles, Houston and Denver to Liberia, Cartagena and Santo Domingo using Boeing 737 MAX aircraft, expanding its winter‑sun network.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-15T22:03:21.734802+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2833667207-golden_cropped.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "United Airlines Launches 5 International Routes In Next 4 Days: See Full List Now",
-          "url": "https://simpleflying.com/united-airlines-launches-5-international-routes-next-4-days/",
-          "feed_url": "https://simpleflying.com/united-airlines-launches-5-international-routes-next-4-days/",
-          "published": "2026-12-15T16:25:19+00:00"
-        }
-      ]
-    },
-    {
-      "title": "The Enduring Legacy of the Boeing 757: Why a True Successor Remains Elusive",
-      "slug": "the-enduring-legacy-of-the-boeing-757-why-a-true-successor-remains-elusive",
-      "url": "originals/the-enduring-legacy-of-the-boeing-757-why-a-true-successor-remains-elusive.html",
-      "summary": "Despite advancements in narrowbody technology, manufacturers struggle to replicate the unique performance and versatility of the iconic 757.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-15T22:03:34.143049+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796419124721.png",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Both Airbus & Boeing Tried To Build Jets That Could Successfully Replace The 757, But They Don't Quite Meet Its Potential",
-          "url": "https://simpleflying.com/both-airbus-boeing-build-jets-replace-757-dont-meet-potential/",
-          "feed_url": "https://simpleflying.com/both-airbus-boeing-build-jets-replace-757-dont-meet-potential/",
-          "published": "2026-12-15T16:00:19+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Southwest Holds Roughly Nine‑Tenth of Seats at Chicago Midway, Four Other Carriers Fill the Gaps",
-      "slug": "southwest-holds-roughly-nine-tenth-of-seats-at-chicago-midway-four-other-carriers-",
-      "url": "originals/southwest-holds-roughly-nine-tenth-of-seats-at-chicago-midway-four-other-carriers-.html",
-      "summary": "Simple Flying reports that Southwest Airlines accounts for about 93% of daily seats at MDW, while Delta, Frontier, Volaris and Allegiant together provide the remaining flights to over 70 domestic and nine international destinations.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-14T17:54:44.995875+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/southwest-airlines.png",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "How Many Carriers Fly From Chicago Midway When Southwest Airlines Takes 93% Of The Seats?",
-          "url": "https://simpleflying.com/how-many-carriers-fly-chicago-midway-southwest-airlines-takes-93-percent-seats/",
-          "feed_url": "https://simpleflying.com/how-many-carriers-fly-chicago-midway-southwest-airlines-takes-93-percent-seats/",
-          "published": "2026-12-14T17:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Estimating the Hourly Cost of Flying Air Force One: What Simple Flying Reveals",
-      "slug": "estimating-the-hourly-cost-of-flying-air-force-one-what-simple-flying-reveals",
-      "url": "originals/estimating-the-hourly-cost-of-flying-air-force-one-what-simple-flying-reveals.html",
-      "summary": "A look at the limited data on the VC‑25B’s operating expenses, how they compare to other large USAF aircraft, and why the true cost remains opaque",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-14T17:54:49.087079+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/air-force-one-and-f-35s.jpg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "How Much It Costs To Fly Air Force One For A Single Hour",
-          "url": "https://simpleflying.com/how-much-cost-fly-air-force-one-single-hour/",
-          "feed_url": "https://simpleflying.com/how-much-cost-fly-air-force-one-single-hour/",
-          "published": "2026-12-14T16:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Orange County Board Votes to Rename John Wayne Airport Amid Legal and Operational Hurdles",
-      "slug": "orange-county-board-votes-to-rename-john-wayne-airport-amid-legal-and-operational-",
-      "url": "originals/orange-county-board-votes-to-rename-john-wayne-airport-amid-legal-and-operational-.html",
-      "summary": "A 3‑2 vote to restore the airport’s original 1939 name collides with a federal passenger‑cap settlement, runway limits and FAA opposition, raising questions about the feasibility of the rebranding ahead of the 2028 Summer Olympics.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-14T17:54:52.782339+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1796667833358.png",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Why Orange County Is Rebranding An Airport That's Legally Capped At 12.2 Million Passengers A Year",
-          "url": "https://simpleflying.com/orange-county-rebrand-airport-legally-capped-12-million-passengers-year/",
-          "feed_url": "https://simpleflying.com/orange-county-rebrand-airport-legally-capped-12-million-passengers-year/",
-          "published": "2026-12-14T15:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Miami International Airport Hosts Global VIP Fleet for G20 Summit",
-      "slug": "miami-international-airport-hosts-global-vip-fleet-for-g20-summit",
-      "url": "originals/miami-international-airport-hosts-global-vip-fleet-for-g20-summit.html",
-      "summary": "A surge of high-profile government and military aircraft has transformed Miami into a focal point for international aviation enthusiasts.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-14T17:55:07.346506+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2632359243-enhanced-1797257447756_cropped.jpg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Avgeeks Delight As VIP Government Jets Descend On Miami For G20 Summit",
-          "url": "https://simpleflying.com/vip-government-jets-miami-g20-summit/",
-          "feed_url": "https://simpleflying.com/vip-government-jets-miami-g20-summit/",
-          "published": "2026-12-14T14:44:20+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Northwest Airlines Leveraged Boeing 747s to Forge a Dominant Transpacific Network Prior to Delta Merger",
-      "slug": "northwest-airlines-leveraged-boeing-747s-to-forge-a-dominant-transpacific-network-",
-      "url": "originals/northwest-airlines-leveraged-boeing-747s-to-forge-a-dominant-transpacific-network-.html",
-      "summary": "Simple Flying details how Northwest’s early adoption of three 747 generations, combined with post‑war traffic rights and fifth‑freedom privileges, created a robust Asia‑Pacific hub centered on Tokyo, a model later eroded by ultra‑long‑range aircraft.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-14T17:55:10.469157+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797096267144.png",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "How Northwest Airlines Used Boeing 747s To Build Its Transpacific & Asia Network Before Merging With Delta",
-          "url": "https://simpleflying.com/how-northwest-airlines-used-boeing-747s-build-transapacifc-asia-network-before-merging-delta/",
-          "feed_url": "https://simpleflying.com/how-northwest-airlines-used-boeing-747s-build-transapacifc-asia-network-before-merging-delta/",
-          "published": "2026-12-14T14:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Aer Lingus trims US network, drops three Dublin‑US routes while expanding summer schedule",
-      "slug": "aer-lingus-trims-us-network-drops-three-dublin-us-routes-while-expanding-summer-sc",
-      "url": "originals/aer-lingus-trims-us-network-drops-three-dublin-us-routes-while-expanding-summer-sc.html",
-      "summary": "Irish flag carrier Aer Lingus has discontinued service to Denver, Las Vegas and Minneapolis from Dublin, citing low demand, even as it plans a robust summer 2027 transatlantic slate of over 4,300 flights.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-14T17:55:22.940696+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2172695623_cropped.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Aer Lingus Cancels 3 US Routes While Growing 3: See Full List Now",
-          "url": "https://simpleflying.com/aer-lingus-cancels-3-us-routes-while-growing-3/",
-          "feed_url": "https://simpleflying.com/aer-lingus-cancels-3-us-routes-while-growing-3/",
-          "published": "2026-12-14T14:00:04+00:00"
-        }
-      ]
-    },
-    {
-      "title": "United Airlines Deploys Airbus A321XLR on Transatlantic Routes",
-      "slug": "united-airlines-deploys-airbus-a321xlr-on-transatlantic-routes",
-      "url": "originals/united-airlines-deploys-airbus-a321xlr-on-transatlantic-routes.html",
-      "summary": "The carrier has inaugurated international service with its newest narrowbody aircraft, connecting Washington Dulles to European hubs.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-14T17:55:35.289780+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/united-a321xlr-ams-dub.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "9+ Hours: United’s Transatlantic A321XLR Flights Take Off",
-          "url": "https://simpleflying.com/video/9-hours-united-s-transatlantic-a321xlr-flights-take-off/",
-          "feed_url": "https://simpleflying.com/video/9-hours-united-s-transatlantic-a321xlr-flights-take-off/",
-          "published": "2026-12-14T13:24:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "My Freighter Airlines Commits to Five Boeing 777‑8F Freighters, Boosting Central Asian Cargo Capacity",
-      "slug": "my-freighter-airlines-commits-to-five-boeing-777-8f-freighters-boosting-central-as",
-      "url": "originals/my-freighter-airlines-commits-to-five-boeing-777-8f-freighters-boosting-central-as.html",
-      "summary": "The Uzbek carrier’s order, announced by Simple Flying on 14 December 2026, adds five next‑generation 777‑8F aircraft to a fleet already dominated by Boeing, though the details remain uncorroborated by other outlets.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-14T17:55:48.753590+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/boeing-777-8-freighter-golden_cropped.jpg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Boeing Secures 777X Vote Of Confidence As Asian Airline Commits To 5 777-8Fs",
-          "url": "https://simpleflying.com/my-freighter-boeing-777-8f-order/",
-          "feed_url": "https://simpleflying.com/my-freighter-boeing-777-8f-order/",
-          "published": "2026-12-14T13:13:05+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Qatar Airways Adjusts 2027 Network Strategy with Route Cancellations",
-      "slug": "qatar-airways-adjusts-2027-network-strategy-with-route-cancellations",
-      "url": "originals/qatar-airways-adjusts-2027-network-strategy-with-route-cancellations.html",
-      "summary": "The Doha-based carrier has removed planned services to Aleppo, Cebu, and Neom Bay from its 2027 schedule as part of a broader capacity reduction.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-14T17:56:00.912869+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/qatar-airways-787-8-landing-mock-up.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Qatar Airways Cancels All Flights To 3 Destinations: See Full List Now",
-          "url": "https://simpleflying.com/qatar-airways-cancels-all-flights-to-3-destinations/",
-          "feed_url": "https://simpleflying.com/qatar-airways-cancels-all-flights-to-3-destinations/",
-          "published": "2026-12-14T12:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Airbus A350 Formation Flying Could Trim Up to 2 Tonnes of Fuel per Long‑Haul Flight, Study Suggests",
-      "slug": "airbus-a350-formation-flying-could-trim-up-to-2-tonnes-of-fuel-per-long-haul-fligh",
-      "url": "originals/airbus-a350-formation-flying-could-trim-up-to-2-tonnes-of-fuel-per-long-haul-fligh.html",
-      "summary": "A trial by Airbus under the EU‑backed GEESE project shows that two A350s flying in a close‑formation could cut fuel burn by roughly 5%, a gain comparable to 2 tonnes per flight, though commercial adoption faces regulatory and operational hurdles.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-14T17:56:13.766727+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/airbus-geese-flying.jpg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Why Flying Airbus A350s Like Geese Could Save 2 Tonnes Of Fuel Per Flight",
-          "url": "https://simpleflying.com/airbus-a350-formation-flying-could-save-2-tonnes-fuel-per-flight/",
-          "feed_url": "https://simpleflying.com/airbus-a350-formation-flying-could-save-2-tonnes-fuel-per-flight/",
-          "published": "2026-12-14T12:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Return-to-Base Flights Surge as Airlines Opt for Fuel‑Heavy Turnbacks",
-      "slug": "return-to-base-flights-surge-as-airlines-opt-for-fuel-heavy-turnbacks",
-      "url": "originals/return-to-base-flights-surge-as-airlines-opt-for-fuel-heavy-turnbacks.html",
-      "summary": "Simple Flying’s flight‑tracker data shows 37 scheduled services spent three‑plus hours aloft before returning to their departure airports between August and early December 2026, revealing a strategic preference for fuel‑cost over passenger disruption.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-13T16:32:34.231466+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797096037120.png",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Why Would A Plane Fly For 10 Hours And Land Where It Started? We Tracked 37 Flights To Nowhere",
-          "url": "https://simpleflying.com/longest-flights-to-nowhere-since-august-2026/",
-          "feed_url": "https://simpleflying.com/longest-flights-to-nowhere-since-august-2026/",
-          "published": "2026-12-13T16:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "American Airlines’ 165‑Aircraft Airbus Order Shapes Fleet Strategy Amid Boeing Delays",
-      "slug": "american-airlines-165-aircraft-airbus-order-shapes-fleet-strategy-amid-boeing-dela",
-      "url": "originals/american-airlines-165-aircraft-airbus-order-shapes-fleet-strategy-amid-boeing-dela.html",
-      "summary": "Simple Flying reports that American Airlines’ firm order for 165 A320‑family jets will drive most of its narrow‑body growth, while Boeing deliveries are pushed to 2029 or later, forcing a reliance on Airbus to modernise the fleet.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-13T16:32:38.543739+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/american_airlines_a321neo_bright_1920x1080.avif",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "American Airlines Has 165 Airbus A320-Family Jets On Order: Here's What We Know",
-          "url": "https://simpleflying.com/american-airlines-165-airbus-a320-family-jets-on-order/",
-          "feed_url": "https://simpleflying.com/american-airlines-165-airbus-a320-family-jets-on-order/",
-          "published": "2026-12-13T15:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Copa Airlines Flight to Boston Disrupted by Passenger Claiming Pilot Authority",
-      "slug": "copa-airlines-flight-to-boston-disrupted-by-passenger-claiming-pilot-authority",
-      "url": "originals/copa-airlines-flight-to-boston-disrupted-by-passenger-claiming-pilot-authority.html",
-      "summary": "A passenger dressed as a pilot ignored crew instructions, asserted control over a Boeing 737‑800, and prompted the flight crew to request police presence at the destination, according to Simple Flying.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-13T16:32:41.246898+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/copa-airlines-boeing-737-above-the-runway-1.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Pilots Request Police After Man Dressed As Pilot On Boston-Bound 737 Insists He's \"In Charge\"",
-          "url": "https://simpleflying.com/copa-airlines-passenger-dressed-as-pilot-737-boston-police/",
-          "feed_url": "https://simpleflying.com/copa-airlines-passenger-dressed-as-pilot-737-boston-police/",
-          "published": "2026-12-13T14:29:59+00:00"
         }
       ]
     }
