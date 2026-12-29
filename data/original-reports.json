@@ -1,6 +1,246 @@
 {
-  "updated": "2026-12-28T10:15:42.754393+00:00",
+  "updated": "2026-12-29T09:56:47.437728+00:00",
   "articles": [
+    {
+      "title": "VC-25A Air Force One: Capabilities, Cabin Layout and Timeline for New Replacements",
+      "slug": "vc-25a-air-force-one-capabilities-cabin-layout-and-timeline-for-new-replacements",
+      "url": "originals/vc-25a-air-force-one-capabilities-cabin-layout-and-timeline-for-new-replacements.html",
+      "summary": "An overview of the United States’ presidential Boeing 747‑200B platform, its interior features, current operational status and the schedule for its next‑generation successors, based on Simple Flying reporting.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-29T09:55:15.021161+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1798128521631.jpg",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "The VC-25A Air Force One Has A Medical Suite, 2 Galleys & Room For Over 70 Passengers",
+          "url": "https://simpleflying.com/vc-25a-air-force-one-medical-suite-2-galleys-room-over-70-passengers/",
+          "feed_url": "https://simpleflying.com/vc-25a-air-force-one-medical-suite-2-galleys-room-over-70-passengers/",
+          "published": "2026-12-29T09:00:20+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Australia Pauses Fourth F-35 Squadron Purchase, Extends Super Hornet Service Life",
+      "slug": "australia-pauses-fourth-f-35-squadron-purchase-extends-super-hornet-service-life",
+      "url": "originals/australia-pauses-fourth-f-35-squadron-purchase-extends-super-hornet-service-life.html",
+      "summary": "Simple Flying reports that Australia has delayed its planned acquisition of a fourth F-35 squadron, opting to keep its upgraded Super Hornets operational into the 2040s while reallocating saved funds to munitions and systems.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-29T09:55:17.144878+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/03/f35-fighter-jets.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Here's Why Australia Canceled Its Order For F-35 Fighter Jets",
+          "url": "https://simpleflying.com/why-australia-canceled-order-f-35-jets/",
+          "feed_url": "https://simpleflying.com/why-australia-canceled-order-f-35-jets/",
+          "published": "2026-12-29T08:00:20+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Ninoy Aquino International Airport Faces Severe Capacity Constraints Amidst Record Passenger Volumes",
+      "slug": "ninoy-aquino-international-airport-faces-severe-capacity-constraints-amidst-record",
+      "url": "originals/ninoy-aquino-international-airport-faces-severe-capacity-constraints-amidst-record.html",
+      "summary": "Operating at nearly 150% of its design capacity, Manila's primary gateway faces significant operational challenges until the scheduled 2028 opening of the New Manila International Airport.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-29T09:55:23.646032+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2554221281.jpeg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "52 Million Passengers At An Airport Built For 35 Million: My Experience Flying Through Manila",
+          "url": "https://simpleflying.com/manila-airport-trip-report/",
+          "feed_url": "https://simpleflying.com/manila-airport-trip-report/",
+          "published": "2026-12-29T06:00:20+00:00"
+        }
+      ]
+    },
+    {
+      "title": "American Airlines Boeing 737 Stranded in Cuba Following FAA Airspace Restrictions",
+      "slug": "american-airlines-boeing-737-stranded-in-cuba-following-faa-airspace-restrictions",
+      "url": "originals/american-airlines-boeing-737-stranded-in-cuba-following-faa-airspace-restrictions.html",
+      "summary": "An American Airlines aircraft remains grounded in Santa Clara after a sudden FAA ban on US carriers operating in Cuban airspace.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-29T09:55:37.095770+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/american-airlines-boeing-737-800-at-everett.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "American Airlines Boeing 737 Stranded In Cuba By FAA Ban Hours Before Its Flight Home",
+          "url": "https://simpleflying.com/american-airlines-boeing-737-stranded-cuba-faa-airspace-ban/",
+          "feed_url": "https://simpleflying.com/american-airlines-boeing-737-stranded-cuba-faa-airspace-ban/",
+          "published": "2026-12-29T03:56:24+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Advanced Military Drones: Capabilities of the MQ‑9 Reaper and Bayraktar TB2",
+      "slug": "advanced-military-drones-capabilities-of-the-mq-9-reaper-and-bayraktar-tb2",
+      "url": "originals/advanced-military-drones-capabilities-of-the-mq-9-reaper-and-bayraktar-tb2.html",
+      "summary": "An analysis of the performance, payload and operational reach of two of today’s most capable unmanned combat aircraft, based on reporting from Simple Flying.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-29T09:55:39.969306+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/05/military-drones.jpg",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "The 5 Most Advanced Military Drones In Service Today",
+          "url": "https://simpleflying.com/the-5-most-advanced-military-drones-in-service-today/",
+          "feed_url": "https://simpleflying.com/the-5-most-advanced-military-drones-in-service-today/",
+          "published": "2026-12-29T01:30:21+00:00"
+        }
+      ]
+    },
+    {
+      "title": "The McDonnell Douglas F-4 Phantom II Nears Final Retirement After Seven Decades",
+      "slug": "the-mcdonnell-douglas-f-4-phantom-ii-nears-final-retirement-after-seven-decades",
+      "url": "originals/the-mcdonnell-douglas-f-4-phantom-ii-nears-final-retirement-after-seven-decades.html",
+      "summary": "As the most-produced American supersonic military aircraft approaches its potential final operational years, only a handful of nations continue to fly the iconic Cold War-era fighter.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-29T09:55:52.210015+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/f-4_phantom_fg-1_xt875_43_sqn_1982_at_sion_14.jpg",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "The Most-Produced American Supersonic Military Aircraft Could Be Retired By The New Decade After 70 Years Of Flying",
+          "url": "https://simpleflying.com/most-produced-american-supersonic-military-aircraft-retired-new-decade-70-years-flying/",
+          "feed_url": "https://simpleflying.com/most-produced-american-supersonic-military-aircraft-retired-new-decade-70-years-flying/",
+          "published": "2026-12-29T01:00:20+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Delta A330 aborts two Boston approaches, diverts to Detroit amid weather and radio‑altimeter failure",
+      "slug": "delta-a330-aborts-two-boston-approaches-diverts-to-detroit-amid-weather-and-radio-",
+      "url": "originals/delta-a330-aborts-two-boston-approaches-diverts-to-detroit-amid-weather-and-radio-.html",
+      "summary": "Delta Flight DL155 from Dublin to Boston attempted two landings in deteriorating conditions before a confirmed radio‑altimeter issue prompted a diversion to Detroit, one of the carrier’s main maintenance hubs.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-29T09:56:03.760998+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/delta-air-lines-airbus-a330-with-a-clear-take-off.jpg",
+      "category": "Safety",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Delta A330 Aborts Landing 2 Times In Boston Before Diverting To Detroit With Instrument Failure",
+          "url": "https://simpleflying.com/delta-a330-aborts-landing-2-boston-diverts-detroit-instrument-failure/",
+          "feed_url": "https://simpleflying.com/delta-a330-aborts-landing-2-boston-diverts-detroit-instrument-failure/",
+          "published": "2026-12-29T00:54:50+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Delta Air Lines A330 Diverts to Detroit Following Multiple Go-Arounds and Technical Fault",
+      "slug": "delta-air-lines-a330-diverts-to-detroit-following-multiple-go-arounds-and-technica",
+      "url": "originals/delta-air-lines-a330-diverts-to-detroit-following-multiple-go-arounds-and-technica.html",
+      "summary": "A transatlantic flight from Dublin to Boston was forced to divert after encountering severe weather and a radio altimeter malfunction.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-29T09:56:15.253735+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/airbus_a330-323x_delta_airlines_n818nw_-7809738960-_cropped.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Delta A330 Spends Nearly 9 Hours In The Air After 2 Nor'easter Go-Arounds & Radio Altimeter Fault",
+          "url": "https://simpleflying.com/delta-a330-dublin-boston-go-arounds-noreaster-detroit-diversion/",
+          "feed_url": "https://simpleflying.com/delta-a330-dublin-boston-go-arounds-noreaster-detroit-diversion/",
+          "published": "2026-12-29T00:33:16+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Singapore Airlines A380 Operations Disrupted by Technical Issues Over Christmas",
+      "slug": "singapore-airlines-a380-operations-disrupted-by-technical-issues-over-christmas",
+      "url": "originals/singapore-airlines-a380-operations-disrupted-by-technical-issues-over-christmas.html",
+      "summary": "Simple Flying reports that five of the carrier’s twelve super‑jumbos faced cancellations, diversions and delays between Dec 24‑28, affecting flights to Australia, India and the UK.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-29T09:56:17.923683+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/886-singapore-airlines-airbus-a380-byeolsan-_-shutterstock.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Nearly 50% Of Singapore Airlines A380 Fleet Hit By Christmas Chaos As Diversions & Cancellations Disrupt Thousands",
+          "url": "https://simpleflying.com/singapore-airlines-a380-christmas-chaos-diversions-cancellations-disrupt-thousands/",
+          "feed_url": "https://simpleflying.com/singapore-airlines-a380-christmas-chaos-diversions-cancellations-disrupt-thousands/",
+          "published": "2026-12-28T22:36:59+00:00"
+        }
+      ]
+    },
+    {
+      "title": "The B-2 Spirit Legacy: Assessing the Status of the USAF's Rare Stealth Fleet",
+      "slug": "the-b-2-spirit-legacy-assessing-the-status-of-the-usaf-s-rare-stealth-fleet",
+      "url": "originals/the-b-2-spirit-legacy-assessing-the-status-of-the-usaf-s-rare-stealth-fleet.html",
+      "summary": "With only 19 airframes remaining, the Northrop Grumman B-2 Spirit fleet faces a constrained operational future as the Air Force prepares for a transition to next-generation platforms.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-29T09:56:30.300827+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1798152519889.png",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Northrop Grumman Built Just 21 B-2 Spirit Bombers & The US Air Force Still Flies 19",
+          "url": "https://simpleflying.com/northop-grumman-built-21-b-2-spirit-bombers-us-air-force-still-flies-19/",
+          "feed_url": "https://simpleflying.com/northop-grumman-built-21-b-2-spirit-bombers-us-air-force-still-flies-19/",
+          "published": "2026-12-28T22:00:21+00:00"
+        }
+      ]
+    },
+    {
+      "title": "EHang VT35 Lift‑Plus‑Cruise eVTOL Enters Flight‑Test Phase",
+      "slug": "ehang-vt35-lift-plus-cruise-evtol-enters-flight-test-phase",
+      "url": "originals/ehang-vt35-lift-plus-cruise-evtol-enters-flight-test-phase.html",
+      "summary": "Aviation Week reports that the Chinese manufacturer’s two‑seat VT35 has completed final assembly and begun flight testing, with a public debut slated for December 2025 and certification pursued through the CAAC.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-29T09:56:35.711958+00:00",
+      "image": "https://images.unsplash.com/photo-1506947411487-a56738267384?auto=format&fit=crop&w=1400&q=85",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Aviation Week",
+          "title": "EHang VT35",
+          "url": "https://aviationweek.com/node/4780076",
+          "feed_url": "https://aviationweek.com/node/4780076",
+          "published": "2025-07-29T08:58:34+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Zero Gravity Unveils ZG-T6 Tiltrotor eVTOL Concept",
+      "slug": "zero-gravity-unveils-zg-t6-tiltrotor-evtol-concept",
+      "url": "originals/zero-gravity-unveils-zg-t6-tiltrotor-evtol-concept.html",
+      "summary": "The Chinese manufacturer targets a 2028 entry-to-service for its six-passenger electric aircraft designed for urban mobility and cargo operations.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-29T09:56:47.437228+00:00",
+      "image": "https://images.unsplash.com/photo-1506947411487-a56738267384?auto=format&fit=crop&w=1400&q=85",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Aviation Week",
+          "title": "Zero Gravity ZG-T6",
+          "url": "https://aviationweek.com/node/4773331",
+          "feed_url": "https://aviationweek.com/node/4773331",
+          "published": "2025-07-02T09:51:25+00:00"
+        }
+      ]
+    },
     {
       "title": "FAA imposes 12‑hour ban on US carriers over Cuban airspace after F‑35 strike",
       "slug": "faa-imposes-12-hour-ban-on-us-carriers-over-cuban-airspace-after-f-35-strike",
@@ -1758,246 +1998,6 @@
           "url": "https://simpleflying.com/airbus-a320-pilot-flying-world-challenging-terrains/",
           "feed_url": "https://simpleflying.com/airbus-a320-pilot-flying-world-challenging-terrains/",
           "published": "2026-12-22T02:30:19+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Startup Carrier FlyCarreira Announces Subscription-Based Model for Iberian Routes",
-      "slug": "startup-carrier-flycarreira-announces-subscription-based-model-for-iberian-routes",
-      "url": "originals/startup-carrier-flycarreira-announces-subscription-based-model-for-iberian-routes.html",
-      "summary": "The Faro-based airline plans a March 2027 launch with a single Airbus A320, targeting regional connectivity between Portugal and Spain.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-22T09:27:17.124545+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/airbus-a320-no-livery-taxiing-to-runway-1.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "This Startup Airline Wants To Launch Unlimited Summer Flights For Just $500",
-          "url": "https://simpleflying.com/this-startup-airline-wants-to-launch-unlimited-summer-flights-for-500/",
-          "feed_url": "https://simpleflying.com/this-startup-airline-wants-to-launch-unlimited-summer-flights-for-500/",
-          "published": "2026-12-22T02:02:06+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Boeing 787 Dreamliner’s 6,000‑Foot Cabin Altitude Explained",
-      "slug": "boeing-787-dreamliner-s-6-000-foot-cabin-altitude-explained",
-      "url": "originals/boeing-787-dreamliner-s-6-000-foot-cabin-altitude-explained.html",
-      "summary": "A look at how the Dreamliner’s composite‑heavy airframe lets it maintain a lower cabin altitude than the industry norm, and what that means for passengers and airlines.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-22T09:27:19.694802+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797360024276.png",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Why Does The Boeing 787 Dreamliner Have A 6,000-Foot Cabin Altitude When The Standard Is 8,000 Feet?",
-          "url": "https://simpleflying.com/why-boeing-787-dreamliner-6000-foot-cabin-altitude-standard-8000-feet/",
-          "feed_url": "https://simpleflying.com/why-boeing-787-dreamliner-6000-foot-cabin-altitude-standard-8000-feet/",
-          "published": "2026-12-22T01:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Asiana Airlines Ceases Operations Following Integration into Korean Air",
-      "slug": "asiana-airlines-ceases-operations-following-integration-into-korean-air",
-      "url": "originals/asiana-airlines-ceases-operations-following-integration-into-korean-air.html",
-      "summary": "The conclusion of a 38-year independent history marks the end of South Korea's two-carrier aviation experiment.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-22T09:27:44.603200+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/asiana-airlines-aircraft.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "How The Airline That Was Built To Compete With Korean Air Ended Up Becoming A Part Of It",
-          "url": "https://simpleflying.com/how-airline-built-compete-korean-air-ended-up-becoming-part-of-it/",
-          "feed_url": "https://simpleflying.com/how-airline-built-compete-korean-air-ended-up-becoming-part-of-it/",
-          "published": "2026-12-22T00:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Pacific Headwinds Prompt Unplanned Fuel Stops on Holiday Flights",
-      "slug": "pacific-headwinds-prompt-unplanned-fuel-stops-on-holiday-flights",
-      "url": "originals/pacific-headwinds-prompt-unplanned-fuel-stops-on-holiday-flights.html",
-      "summary": "Strong winter jet streams are forcing several U.S. carriers to add intermediate refueling stops on trans‑Pacific routes, extending travel times for westbound passengers while eastbound flights enjoy faster trips, Simple Flying reports.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-22T09:27:46.981354+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/american_787_pacific_jet_stream_1920x1080.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Flights Forced To Make Unexpected Fuel Stops As Powerful Headwinds Disrupt Holiday Travel",
-          "url": "https://simpleflying.com/flights-unexpected-fuel-stops-headwinds-disrupt-holiday-travel/",
-          "feed_url": "https://simpleflying.com/flights-unexpected-fuel-stops-headwinds-disrupt-holiday-travel/",
-          "published": "2026-12-21T23:04:30+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Alaska Airlines Embraer E175 Diverts to San Jose After Multiple System Failures at 35,000 ft",
-      "slug": "alaska-airlines-embraer-e175-diverts-to-san-jose-after-multiple-system-failures-at",
-      "url": "originals/alaska-airlines-embraer-e175-diverts-to-san-jose-after-multiple-system-failures-at.html",
-      "summary": "A Horizon Air‑operated regional jet en route from Everett to Los Angeles declared an emergency and landed safely at San Jose International on Dec 19, 2026, after crews reported several critical system malfunctions while cruising at high altitude.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-22T09:27:58.948867+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/an-alaska-horizon-air-embraer-e175-arriving-at-san-jose-international-airport-near-sunset-coming-in-from-san-diego.jpg",
-      "category": "Safety",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Alaska Airlines E175 Suffers Multiple Critical System Failures At 35,000 Feet Prompting San Jose Diversion",
-          "url": "https://simpleflying.com/alaska-airlines-e175-system-failures-35000-feet-san-jose-diversion/",
-          "feed_url": "https://simpleflying.com/alaska-airlines-e175-system-failures-35000-feet-san-jose-diversion/",
-          "published": "2026-12-21T22:17:36+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Airbus A220 Program Faces Continued Profitability Challenges Despite Milestone Orders",
-      "slug": "airbus-a220-program-faces-continued-profitability-challenges-despite-milestone-ord",
-      "url": "originals/airbus-a220-program-faces-continued-profitability-challenges-despite-milestone-ord.html",
-      "summary": "While the A220 has surpassed 1,000 firm orders, production bottlenecks and elevated supplier costs continue to prevent the program from reaching its break-even threshold.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-22T09:28:16.535240+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/airbus-a220.jpg",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Why Is The Airbus A220 Still Losing Money After Passing 1,000 Firm Orders?",
-          "url": "https://simpleflying.com/why-airbus-a220-still-losing-money-passing-1000-firm-orders/",
-          "feed_url": "https://simpleflying.com/why-airbus-a220-still-losing-money-passing-1000-firm-orders/",
-          "published": "2026-12-21T22:00:19+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Turkey Secures $11 Billion Eurofighter Typhoon Contract",
-      "slug": "turkey-secures-11-billion-eurofighter-typhoon-contract",
-      "url": "originals/turkey-secures-11-billion-eurofighter-typhoon-contract.html",
-      "summary": "An Aviation Week report says Turkey has agreed to an £8 billion (≈$11 billion) purchase of twenty new‑built Eurofighter Typhoons, with a possible expansion to include up to 24 second‑hand aircraft from Oman and Qatar.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-22T09:28:19.283012+00:00",
-      "image": "https://aviationweek.com/sites/default/files/2025-10/typhoon_1600px.jpg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Aviation Week",
-          "title": "Turkey Signs $11 Billion Eurofighter Deal",
-          "url": "https://aviationweek.com/defense/aircraft-propulsion/turkey-signs-11-billion-eurofighter-deal",
-          "feed_url": "https://aviationweek.com/defense/aircraft-propulsion/turkey-signs-11-billion-eurofighter-deal",
-          "published": "2025-10-27T18:19:46+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Northrop Grumman’s Project Lotus: A Secret Autonomous Aircraft Takes Shape",
-      "slug": "northrop-grumman-s-project-lotus-a-secret-autonomous-aircraft-takes-shape",
-      "url": "originals/northrop-grumman-s-project-lotus-a-secret-autonomous-aircraft-takes-shape.html",
-      "summary": "A source familiar with Northrop Grumman’s internal projects says the defense contractor has assembled a large, turbofan‑powered unmanned aircraft at its Scaled Composites facility in Mojave, positioning it as a contender for the Air Force’s Collaborative Combat Aircraft Increment 2 effort.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-22T09:28:30.706489+00:00",
-      "image": "https://aviationweek.com/sites/default/files/2025-10/screenshot_2025-10-27_scaled_composites_from_gmaps.png",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Aviation Week",
-          "title": "Project Lotus, Northrop Grumman’s Secret Autonomous Aircraft Revealed",
-          "url": "https://aviationweek.com/defense/aircraft-propulsion/project-lotus-northrop-grummans-secret-autonomous-aircraft-revealed",
-          "feed_url": "https://aviationweek.com/defense/aircraft-propulsion/project-lotus-northrop-grummans-secret-autonomous-aircraft-revealed",
-          "published": "2025-10-27T18:05:46+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Second B-21 Raider Test Aircraft Completes Maiden Flight",
-      "slug": "second-b-21-raider-test-aircraft-completes-maiden-flight",
-      "url": "originals/second-b-21-raider-test-aircraft-completes-maiden-flight.html",
-      "summary": "The U.S. Air Force and Northrop Grumman have expanded the B-21 flight-test campaign with the successful first sortie of a second airborne test asset.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-22T09:28:42.606151+00:00",
-      "image": "https://aviationweek.com/sites/default/files/2025-09/b21awin_usairforce.jpg",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Aviation Week",
-          "title": "Second B-21 Enters Flight Test In Palmdale",
-          "url": "https://aviationweek.com/defense/aircraft-propulsion/second-b-21-enters-flight-test-palmdale",
-          "feed_url": "https://aviationweek.com/defense/aircraft-propulsion/second-b-21-enters-flight-test-palmdale",
-          "published": "2025-09-11T18:36:44+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Lufthansa’s Quadjet Fleet Remains Largest Among Passenger Airlines",
-      "slug": "lufthansa-s-quadjet-fleet-remains-largest-among-passenger-airlines",
-      "url": "originals/lufthansa-s-quadjet-fleet-remains-largest-among-passenger-airlines.html",
-      "summary": "Despite industry-wide retirement of four‑engine aircraft, Lufthansa still operates the biggest active quadjet fleet, split across three families and two hubs.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-21T09:29:55.869637+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797094779164.png",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Lufthansa's Quadjet Fleet: How It Flies More Than Any Other Passenger Airline",
-          "url": "https://simpleflying.com/lufthansa-quadjet-fleet-flies-more-any-other-passenger-airline/",
-          "feed_url": "https://simpleflying.com/lufthansa-quadjet-fleet-flies-more-any-other-passenger-airline/",
-          "published": "2026-12-21T09:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Alaska Airlines Flight Stuck Over Six Hours in Seattle Amid Passenger Medical Emergency",
-      "slug": "alaska-airlines-flight-stuck-over-six-hours-in-seattle-amid-passenger-medical-emer",
-      "url": "originals/alaska-airlines-flight-stuck-over-six-hours-in-seattle-amid-passenger-medical-emer.html",
-      "summary": "A snow‑hit Seattle‑Tacoma International Airport forced an Alaska Airlines‑operated Embraer E175 to sit on the tarmac for more than six hours after landing, prompting the crew to declare an emergency to obtain medication for an epileptic passenger.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-21T09:29:58.536775+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2724258873-enhanced_cropped.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Alaska Airlines Jet Stuck 6+ Hours At Seattle Declares Emergency Over Passenger's Epilepsy Meds",
-          "url": "https://simpleflying.com/alaska-airlines-stuck-seattle-airport-emergency-passenger-epilepsy-meds/",
-          "feed_url": "https://simpleflying.com/alaska-airlines-stuck-seattle-airport-emergency-passenger-epilepsy-meds/",
-          "published": "2026-12-21T08:51:03+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Delta Air Lines A321neo Diverts to Raleigh-Durham Following Turbulence-Induced Overspeed",
-      "slug": "delta-air-lines-a321neo-diverts-to-raleigh-durham-following-turbulence-induced-ove",
-      "url": "originals/delta-air-lines-a321neo-diverts-to-raleigh-durham-following-turbulence-induced-ove.html",
-      "summary": "Flight DL1908, en route to the Dominican Republic, diverted after encountering severe turbulence off the North Carolina coast.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-21T09:30:04.083135+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/delta-air-lines-airbus-a321neo-flying.jpg",
-      "category": "Safety",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Delta A321neo Diverts After Pilots Report Overspeed In Severe Turbulence Over The Atlantic",
-          "url": "https://simpleflying.com/delta-airbus-a321neo-diverts-overspeed-severe-turbulence-atlantic/",
-          "feed_url": "https://simpleflying.com/delta-airbus-a321neo-diverts-overspeed-severe-turbulence-atlantic/",
-          "published": "2026-12-21T07:46:10+00:00"
         }
       ]
     }
