@@ -1,6 +1,226 @@
 {
-  "updated": "2026-12-30T09:48:52.122420+00:00",
+  "updated": "2026-12-31T09:48:17.547111+00:00",
   "articles": [
+    {
+      "title": "Boeing 787‑10 Shows Lowest Reported Cost per Seat‑Hour Among Modern Wide‑Bodies",
+      "slug": "boeing-787-10-shows-lowest-reported-cost-per-seat-hour-among-modern-wide-bodies",
+      "url": "originals/boeing-787-10-shows-lowest-reported-cost-per-seat-hour-among-modern-wide-bodies.html",
+      "summary": "Simple Flying’s analysis of DOT Form 41 data finds the 787‑10 Dreamliner delivering $19.54 per seat‑hour, outpacing the Airbus A330‑900neo and Boeing 787‑9, a result driven by its larger cabin and seat‑count rather than lower absolute operating costs.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-31T09:46:54.195144+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797925541848.png",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Why Does The Boeing 787-10 Beat Both The Airbus A330-900neo & The 787-9 At $19.54 Per Seat-Hour?",
+          "url": "https://simpleflying.com/why-boeing-787-10-beat-both-airbus-a330-900neo-787-9-19-per-seat-hour/",
+          "feed_url": "https://simpleflying.com/why-boeing-787-10-beat-both-airbus-a330-900neo-787-9-19-per-seat-hour/",
+          "published": "2026-12-31T09:00:20+00:00"
+        }
+      ]
+    },
+    {
+      "title": "US Airlines Warn Tariff on Embraer Jets Could Push Ticket Prices Higher",
+      "slug": "us-airlines-warn-tariff-on-embraer-jets-could-push-ticket-prices-higher",
+      "url": "originals/us-airlines-warn-tariff-on-embraer-jets-could-push-ticket-prices-higher.html",
+      "summary": "A proposed 10% duty on Brazil‑built Embraer regional jets has prompted a joint industry filing warning of higher fares, reduced demand and delivery delays, with carriers estimating costs exceeding $120 million through 2030.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-31T09:46:56.525152+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/american-airlines-embraer-e175-flying-021d35ed1b286cd1a33430a1b6aeb749.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "US Airlines Warn Fares Could Rise If Trump Imposes 10% Tariff On Embraer Jets",
+          "url": "https://simpleflying.com/us-airlines-warn-higher-fares-trump-embraer-tariff/",
+          "feed_url": "https://simpleflying.com/us-airlines-warn-higher-fares-trump-embraer-tariff/",
+          "published": "2026-12-31T07:41:57+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Beijing Daxing International Airport’s Terminal Keeps Every Gate Within an Eight‑Minute Walk",
+      "slug": "beijing-daxing-international-airport-s-terminal-keeps-every-gate-within-an-eight-m",
+      "url": "originals/beijing-daxing-international-airport-s-terminal-keeps-every-gate-within-an-eight-m.html",
+      "summary": "Simple Flying notes that the massive single‑terminal design of PKX places all 82 gates no more than 2,000 feet from security, eliminating the need for air‑side shuttles and streamlining passenger movement.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-31T09:46:58.791712+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797513360373.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "The International Airport That Has Every Gate Within An 8-Minute Walk Of Security",
+          "url": "https://simpleflying.com/international-airport-every-gate-8-minute-walk-security/",
+          "feed_url": "https://simpleflying.com/international-airport-every-gate-8-minute-walk-security/",
+          "published": "2026-12-31T06:00:20+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Emirates Leads the Way with Economy‑Class Amenity Kits, Simple Flying Reports",
+      "slug": "emirates-leads-the-way-with-economy-class-amenity-kits-simple-flying-reports",
+      "url": "originals/emirates-leads-the-way-with-economy-class-amenity-kits-simple-flying-reports.html",
+      "summary": "Simple Flying notes that Emirates is the sole airline identified as providing amenity kits to economy passengers on longer flights, marking a notable shift in cabin service expectations.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-31T09:47:03.805041+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/01/amenitykits.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Which Airlines Provide Amenity Kits In Economy Class?",
+          "url": "https://simpleflying.com/airlines-provide-amenity-kits-economy-class/",
+          "feed_url": "https://simpleflying.com/airlines-provide-amenity-kits-economy-class/",
+          "published": "2026-12-31T02:30:21+00:00"
+        }
+      ]
+    },
+    {
+      "title": "United Airlines Scales Starlink Connectivity to Secure Competitive Edge",
+      "slug": "united-airlines-scales-starlink-connectivity-to-secure-competitive-edge",
+      "url": "originals/united-airlines-scales-starlink-connectivity-to-secure-competitive-edge.html",
+      "summary": "By equipping over 800 aircraft with low Earth orbit satellite technology, United Airlines has established a significant lead in inflight internet performance.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-31T09:47:15.117915+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/united-boeing-737-max-8-at-night.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "United Airlines Is Pioneering The Starlink Game Even Though It Wasn't The 1st US Carrier To Introduce It",
+          "url": "https://simpleflying.com/united-airlines-pioneering-starlink-game-even-though-1st-us-carrier-introduce/",
+          "feed_url": "https://simpleflying.com/united-airlines-pioneering-starlink-game-even-though-1st-us-carrier-introduce/",
+          "published": "2026-12-31T01:00:20+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Southwest Airlines’ Denver Operation Tops 250 Daily Flights, Cementing Its Role as the Carrier’s Largest Airport",
+      "slug": "southwest-airlines-denver-operation-tops-250-daily-flights-cementing-its-role-as-t",
+      "url": "originals/southwest-airlines-denver-operation-tops-250-daily-flights-cementing-its-role-as-t.html",
+      "summary": "Simple Flying reports that Southwest scheduled an average of 243 daily departures from Denver International Airport in 2026 and logged a peak of 291 flights on a single day, making the Colorado hub the airline’s busiest despite United holding a larger passenger share.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-31T09:47:26.447751+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1798152084939.png",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Over 250 Peak Daily Flights: Why Denver Is Southwest Airlines' Largest Airport",
+          "url": "https://simpleflying.com/over-250-peak-daily-flights-why-denver-southwest-airlines-largest-airport/",
+          "feed_url": "https://simpleflying.com/over-250-peak-daily-flights-why-denver-southwest-airlines-largest-airport/",
+          "published": "2026-12-31T00:00:20+00:00"
+        }
+      ]
+    },
+    {
+      "title": "US Navy Shifts Carrier Qualification Training for Strike Fighter Pilots",
+      "slug": "us-navy-shifts-carrier-qualification-training-for-strike-fighter-pilots",
+      "url": "originals/us-navy-shifts-carrier-qualification-training-for-strike-fighter-pilots.html",
+      "summary": "New training protocols prioritize land-based simulations for F/A-18 and F-35 aviators, marking a departure from decades of carrier-based qualification requirements.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-31T09:47:38.530628+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/04/us-navy-pilots-in-training-will-now-make-their-1st-carrier-landing-in-an-fa-18-or-f-35.jpg",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "US Navy Pilots In Training Will Now Make Their 1st Carrier Landing In An F/A-18 Or F-35",
+          "url": "https://simpleflying.com/us-navy-pilots-training-carrier-landing-f-a-18-f-35/",
+          "feed_url": "https://simpleflying.com/us-navy-pilots-training-carrier-landing-f-a-18-f-35/",
+          "published": "2026-12-30T23:00:20+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Lufthansa Remains First in Line for Boeing 777‑9 Amid Prolonged Certification Delays",
+      "slug": "lufthansa-remains-first-in-line-for-boeing-777-9-amid-prolonged-certification-dela",
+      "url": "originals/lufthansa-remains-first-in-line-for-boeing-777-9-amid-prolonged-certification-dela.html",
+      "summary": "The German carrier’s launch‑customer status persists despite a series of technical setbacks that have stretched the 777‑9’s development timeline to more than a decade.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-31T09:47:49.723927+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/lufthansa-airliner.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "How Lufthansa Landed On Being The 1st To Fly The Boeing 777-9's Passenger Flight",
+          "url": "https://simpleflying.com/how-lufthansa-landed-1st-fly-boeing-777-9-passenger-flight/",
+          "feed_url": "https://simpleflying.com/how-lufthansa-landed-1st-fly-boeing-777-9-passenger-flight/",
+          "published": "2026-12-30T22:00:21+00:00"
+        }
+      ]
+    },
+    {
+      "title": "San Francisco International Airport Faces Operational Disruption Following Record Rainfall",
+      "slug": "san-francisco-international-airport-faces-operational-disruption-following-record-",
+      "url": "originals/san-francisco-international-airport-faces-operational-disruption-following-record-.html",
+      "summary": "An atmospheric river event triggered the wettest hour on record at SFO, leading to significant flight delays and localized flooding on the airfield.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-31T09:48:01.163125+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2796124741_cropped-d7d2f39aa370c97db6f9a00d3f90cd1c.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Waves On The Tarmac: SFO Airfield Floods After 1-In-500-Year Downpour In 1 Hour",
+          "url": "https://simpleflying.com/sfo-airfield-floods-1-in-500-year-downpour-1-hour/",
+          "feed_url": "https://simpleflying.com/sfo-airfield-floods-1-in-500-year-downpour-1-hour/",
+          "published": "2026-12-30T21:34:36+00:00"
+        }
+      ]
+    },
+    {
+      "title": "FAA Proposes $65,000 Penalty for 21 Air Over Alleged Drug‑Testing Violations Linked to Miami Boeing 767 Crash",
+      "slug": "faa-proposes-65-000-penalty-for-21-air-over-alleged-drug-testing-violations-linked",
+      "url": "originals/faa-proposes-65-000-penalty-for-21-air-over-alleged-drug-testing-violations-linked.html",
+      "summary": "The regulator says 11 safety‑sensitive employees were omitted from random drug and alcohol testing in 2024‑25, but has not tied the lapse to the September crash that killed five people on the ground.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-31T09:48:06.389725+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/prime_air_centered_smaller_1920x1080-ec647007d8956ec98e205113251dd5cd.jpg",
+      "category": "Safety",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Cargo Airline In Deadly Miami Boeing 767 Crash Faces $65,000 Fine Over Alleged Drug Test Lapses",
+          "url": "https://simpleflying.com/21-air-miami-boeing-767-crash-faa-fine-drug-testing/",
+          "feed_url": "https://simpleflying.com/21-air-miami-boeing-767-crash-faa-fine-drug-testing/",
+          "published": "2026-12-30T21:04:57+00:00"
+        }
+      ]
+    },
+    {
+      "title": "AutoFlight Unveils V5000 Matrix eVTOL with Regional Ambitions",
+      "slug": "autoflight-unveils-v5000-matrix-evtol-with-regional-ambitions",
+      "url": "originals/autoflight-unveils-v5000-matrix-evtol-with-regional-ambitions.html",
+      "summary": "The newly revealed 10-seat hybrid-electric aircraft marks a shift toward longer-range regional operations for the manufacturer.",
+      "source": "Aviation by Aarav",
+      "published": "2026-12-31T09:48:17.546680+00:00",
+      "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1400&q=85",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Aviation Week",
+          "title": "Autoflight V5000 Matrix",
+          "url": "https://aviationweek.com/node/4994461",
+          "feed_url": "https://aviationweek.com/node/4994461",
+          "published": "2026-03-31T07:48:56+00:00"
+        }
+      ]
+    },
     {
       "title": "Premium Economy Upgrade Prices Vary Widely, Simple Flying Explains",
       "slug": "premium-economy-upgrade-prices-vary-widely-simple-flying-explains",
@@ -1778,226 +1998,6 @@
           "url": "https://simpleflying.com/send-to-sumit-for-title-and-image-ethiopian-airlines-review/",
           "feed_url": "https://simpleflying.com/send-to-sumit-for-title-and-image-ethiopian-airlines-review/",
           "published": "2026-12-23T09:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Norse Atlantic UK liquidated after $56 million loss, fleet placed in storage",
-      "slug": "norse-atlantic-uk-liquidated-after-56-million-loss-fleet-placed-in-storage",
-      "url": "originals/norse-atlantic-uk-liquidated-after-56-million-loss-fleet-placed-in-storage.html",
-      "summary": "The Gatwick‑based arm of the Norwegian carrier ceased trading on 2 December 2026, with liquidators reporting cumulative losses of $56 million for the ten months to 31 October and a total deficiency of $201 million.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-23T09:00:47.053003+00:00",
-      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/Norse-UK-c-AirTeamImages-480x320.jpeg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "FlightGlobal",
-          "title": "Liquidators reveal ballooning losses at Norse Atlantic’s UK arm",
-          "url": "https://www.flightglobal.com/norse-atlantic-airways/2026/12/liquidators-reveal-ballooning-losses-at-norse-atlantics-uk-arm/",
-          "feed_url": "https://www.flightglobal.com/norse-atlantic-airways/2026/12/liquidators-reveal-ballooning-losses-at-norse-atlantics-uk-arm/",
-          "published": "2026-12-23T08:37:12+00:00"
-        }
-      ]
-    },
-    {
-      "title": "United 737 aborts Las Vegas landing as crosswind pushes wing toward runway",
-      "slug": "united-737-aborts-las-vegas-landing-as-crosswind-pushes-wing-toward-runway",
-      "url": "originals/united-737-aborts-las-vegas-landing-as-crosswind-pushes-wing-toward-runway.html",
-      "summary": "Strong gusts forced Flight UA652 to execute a go‑around after its left wingtip brushed the runway, prompting United to commend its crew’s handling of the event.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-23T09:00:49.320475+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/united-airlines-boeing-737-800-landing.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Watch: United 737 Pilots Abort Las Vegas Landing As Crosswind Tips Wing Toward Runway",
-          "url": "https://simpleflying.com/united-airlines-boeing-737-pilots-abort-las-vegas-landing-crosswind/",
-          "feed_url": "https://simpleflying.com/united-airlines-boeing-737-pilots-abort-las-vegas-landing-crosswind/",
-          "published": "2026-12-23T08:03:35+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Simple Flying Details Boeing 787‑9 Operating Costs and Ethiopian Airlines’ Use of the Dreamliner",
-      "slug": "simple-flying-details-boeing-787-9-operating-costs-and-ethiopian-airlines-use-of-t",
-      "url": "originals/simple-flying-details-boeing-787-9-operating-costs-and-ethiopian-airlines-use-of-t.html",
-      "summary": "A Simple Flying analysis estimates a Boeing 787‑9 can cost up to $22,000 per flight hour, while Ethiopian Airlines leverages the type for its hub‑centric, fifth‑freedom network across Africa and beyond.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-23T09:01:00.960425+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/american-airlines-boeing-787-9-nose.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "How Much A Boeing 787 Dreamliner Flight Costs Per Hour For Airlines",
-          "url": "https://simpleflying.com/how-much-boeing-787-dreamliner-flight-costs-hour-airlines/",
-          "feed_url": "https://simpleflying.com/how-much-boeing-787-dreamliner-flight-costs-hour-airlines/",
-          "published": "2026-12-23T06:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Indonesian Navy Enhances Maritime Surveillance with Upgraded CN235 Fleet",
-      "slug": "indonesian-navy-enhances-maritime-surveillance-with-upgraded-cn235-fleet",
-      "url": "originals/indonesian-navy-enhances-maritime-surveillance-with-upgraded-cn235-fleet.html",
-      "summary": "The first of two CN235 maritime patrol aircraft has been delivered to the Indonesian Navy, featuring a modernized mission system developed through a U.S. defense contract.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-23T09:01:12.645644+00:00",
-      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/CN-235-handover-480x270.jpg",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "FlightGlobal",
-          "title": "Indonesian navy receives first CN235 with upgraded surveillance capability",
-          "url": "https://www.flightglobal.com/defence/2026/12/indonesian-navy-receives-first-cn235-with-upgraded-surveillance-capability/",
-          "feed_url": "https://www.flightglobal.com/defence/2026/12/indonesian-navy-receives-first-cn235-with-upgraded-surveillance-capability/",
-          "published": "2026-12-23T03:52:10+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Indian Air Force Formally Inducts HAL HTT-40 Basic Trainer",
-      "slug": "indian-air-force-formally-inducts-hal-htt-40-basic-trainer",
-      "url": "originals/indian-air-force-formally-inducts-hal-htt-40-basic-trainer.html",
-      "summary": "After a protracted development cycle and initial skepticism, the indigenous turboprop trainer enters service to bolster pilot training capabilities.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-23T09:01:28.020434+00:00",
-      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/HAL-HTT-40-480x320.jpg",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "FlightGlobal",
-          "title": "Indian air force inducts HTT-40 basic trainer",
-          "url": "https://www.flightglobal.com/defence/2026/12/indian-air-force-inducts-htt-40-basic-trainer/",
-          "feed_url": "https://www.flightglobal.com/defence/2026/12/indian-air-force-inducts-htt-40-basic-trainer/",
-          "published": "2026-12-23T03:21:12+00:00"
-        }
-      ]
-    },
-    {
-      "title": "US and Australia Lead Autonomous Fighter Development as Europe Lags and China Remains Opaque",
-      "slug": "us-and-australia-lead-autonomous-fighter-development-as-europe-lags-and-china-rema",
-      "url": "originals/us-and-australia-lead-autonomous-fighter-development-as-europe-lags-and-china-rema.html",
-      "summary": "FlightGlobal reports that collaborative combat aircraft (CCAs) from the United States and Australia are in advanced flight‑testing and production‑readiness stages, while European programmes are nascent, Turkey pushes ahead, and China provides limited information.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-23T09:01:30.479688+00:00",
-      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/201110-F-GA295-4924-480x319.jpeg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "FlightGlobal",
-          "title": "Australia, US pull ahead in autonomous fighter race",
-          "url": "https://www.flightglobal.com/defence/2026/12/australia-us-pull-ahead-in-autonomous-fighter-race/",
-          "feed_url": "https://www.flightglobal.com/defence/2026/12/australia-us-pull-ahead-in-autonomous-fighter-race/",
-          "published": "2026-12-23T02:10:34+00:00"
-        }
-      ]
-    },
-    {
-      "title": "France Initiates Development of Upgraded SCALP Mk2 Cruise Missile",
-      "slug": "france-initiates-development-of-upgraded-scalp-mk2-cruise-missile",
-      "url": "originals/france-initiates-development-of-upgraded-scalp-mk2-cruise-missile.html",
-      "summary": "The French Directorate General of Armaments has tasked MBDA with producing a next-generation standoff weapon for the Rafale fleet, targeting a 2029 service entry.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-23T09:01:42.282278+00:00",
-      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/mbda_0151110_med_0-480x320.webp",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "FlightGlobal",
-          "title": "France contracts MBDA for upgraded SCALP Mk2 cruise missile",
-          "url": "https://www.flightglobal.com/defence/2026/12/france-contracts-mbda-for-upgraded-scalp-mk2-cruise-missile/",
-          "feed_url": "https://www.flightglobal.com/defence/2026/12/france-contracts-mbda-for-upgraded-scalp-mk2-cruise-missile/",
-          "published": "2026-12-23T01:14:53+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Delta’s Dual‑A220 Strategy: Why the Carrier Retains Both Variants",
-      "slug": "delta-s-dual-a220-strategy-why-the-carrier-retains-both-variants",
-      "url": "originals/delta-s-dual-a220-strategy-why-the-carrier-retains-both-variants.html",
-      "summary": "An analysis of Delta Air Lines’ decision to operate both the A220‑100 and A220‑300, based on fleet numbers, cabin configurations and the airline’s historical commitment to the program.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-23T09:01:48.208915+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797604945775.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Why Delta Air Lines Flies Both Airbus A220 Variants When It Could Theoretically Survive With Just 1",
-          "url": "https://simpleflying.com/why-delta-airlines-flies-both-airbus-a220-variants-theoretically-surive-just-1/",
-          "feed_url": "https://simpleflying.com/why-delta-airlines-flies-both-airbus-a220-variants-theoretically-surive-just-1/",
-          "published": "2026-12-23T00:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "FAA Initiates Flight Reduction Negotiations for San Diego International Airport",
-      "slug": "faa-initiates-flight-reduction-negotiations-for-san-diego-international-airport",
-      "url": "originals/faa-initiates-flight-reduction-negotiations-for-san-diego-international-airport.html",
-      "summary": "Federal regulators move to curb summer 2027 scheduling as capacity concerns mount at the nation's busiest single-runway facility.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-23T09:02:01.435171+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/10/southwest-airlines-737-touches-down-at-san-diego-international.jpg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "FAA Moves To Force Flight Cuts At San Diego Airport Ahead Of Summer 2027",
-          "url": "https://simpleflying.com/faa-flight-cuts-san-diego-airport-summer-2027/",
-          "feed_url": "https://simpleflying.com/faa-flight-cuts-san-diego-airport-summer-2027/",
-          "published": "2026-12-22T23:09:29+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Southwest Airlines Adds Air China as 13th International Interline Partner",
-      "slug": "southwest-airlines-adds-air-china-as-13th-international-interline-partner",
-      "url": "originals/southwest-airlines-adds-air-china-as-13th-international-interline-partner.html",
-      "summary": "Southwest’s new interline agreement with Air China enables single‑ticket travel between the U.S. West Coast and China, reshaping its Asian connectivity and challenging United Airlines at shared hubs.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-23T09:02:12.861318+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/249-southwest-airlines-boeing-737-max-8-angel-dibilio-_-shutterstock.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Southwest's Global Grab: Air China Becomes Its 13th International Airline Partner",
-          "url": "https://simpleflying.com/southwest-air-china-13th-international-airline-partner/",
-          "feed_url": "https://simpleflying.com/southwest-air-china-13th-international-airline-partner/",
-          "published": "2026-12-22T21:42:13+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Avelo Airlines Cabin Crew Ratify Inaugural Labor Contract",
-      "slug": "avelo-airlines-cabin-crew-ratify-inaugural-labor-contract",
-      "url": "originals/avelo-airlines-cabin-crew-ratify-inaugural-labor-contract.html",
-      "summary": "Approximately 250 flight attendants secure a three-year agreement featuring double-digit wage growth and enhanced scheduling protections.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-23T09:04:07.418710+00:00",
-      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/feat-image-avelo-roc-200k-customers-scaled-1-480x320.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "FlightGlobal",
-          "title": "Avelo cabin crew secure 12% pay rise in first contract",
-          "url": "https://www.flightglobal.com/airlines/2026/12/avelo-cabin-crew-secure-12-pay-rise-in-first-contract/",
-          "feed_url": "https://www.flightglobal.com/airlines/2026/12/avelo-cabin-crew-secure-12-pay-rise-in-first-contract/",
-          "published": "2026-12-22T21:29:23+00:00"
         }
       ]
     }
