@@ -1,105 +1,205 @@
 {
-  "updated": "2026-12-31T09:46:43.323968+00:00",
+  "updated": "2027-01-01T10:06:17.487552+00:00",
   "articles": [
     {
-      "title": "Why Does The Boeing 787-10 Beat Both The Airbus A330-900neo & The 787-9 At $19.54 Per Seat-Hour?",
-      "slug": "why-does-the-boeing-787-10-beat-both-the-airbus-a330-900neo-the-787-9-at-19-54-per-seat-ho",
-      "url": "https://simpleflying.com/why-boeing-787-10-beat-both-airbus-a330-900neo-787-9-19-per-seat-hour/",
-      "summary": "Discover how aircraft capacity, fuel efficiency and operating economics give the largest Dreamliner a surprising cost advantage.",
+      "title": "McDonnell Douglas Built Over 2,400 DC-9 Family Jets Before Boeing Took Over",
+      "slug": "mcdonnell-douglas-built-over-2-400-dc-9-family-jets-before-boeing-took-over",
+      "url": "https://simpleflying.com/mcdonnell-douglas-built-2400-dc-9-family-jets-before-boeing-took-over/",
+      "summary": "The production history of the DC-9 and how it preservered for over 40 years until the last one rolled off the line.",
       "source": "Simple Flying",
-      "published": "2026-12-31T09:00:20+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797925541848.png",
+      "published": "2027-01-01T09:00:20+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1798128445990-bbdec0539c4ea71f9648750f59fd30a2.jpg",
       "category": "Aircraft"
     },
     {
-      "title": "US Airlines Warn Fares Could Rise If Trump Imposes 10% Tariff On Embraer Jets",
-      "slug": "us-airlines-warn-fares-could-rise-if-trump-imposes-10-tariff-on-embraer-jets",
-      "url": "https://simpleflying.com/us-airlines-warn-higher-fares-trump-embraer-tariff/",
-      "summary": "More than 150 regional jets on order could face higher costs.",
+      "title": "3 US Regional Jets Flew 53 Times Each In A Single Week: We Tracked Where They Went",
+      "slug": "3-us-regional-jets-flew-53-times-each-in-a-single-week-we-tracked-where-they-went",
+      "url": "https://simpleflying.com/3-us-regional-jets-53-flights-single-week/",
+      "summary": "Regional aircraft are at the very heart of US domestic aviation.",
       "source": "Simple Flying",
-      "published": "2026-12-31T07:41:57+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/american-airlines-embraer-e175-flying-021d35ed1b286cd1a33430a1b6aeb749.jpg",
-      "category": "Airlines"
-    },
-    {
-      "title": "The International Airport That Has Every Gate Within An 8-Minute Walk Of Security",
-      "slug": "the-international-airport-that-has-every-gate-within-an-8-minute-walk-of-security",
-      "url": "https://simpleflying.com/international-airport-every-gate-8-minute-walk-security/",
-      "summary": "What makes Beijing Daxing Airport so impressive.",
-      "source": "Simple Flying",
-      "published": "2026-12-31T06:00:20+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797513360373.jpg",
-      "category": "Industry"
-    },
-    {
-      "title": "Which Airlines Provide Amenity Kits In Economy Class?",
-      "slug": "which-airlines-provide-amenity-kits-in-economy-class",
-      "url": "https://simpleflying.com/airlines-provide-amenity-kits-economy-class/",
-      "summary": "Surprisingly, some airlines offer amenity kits in regular economy.",
-      "source": "Simple Flying",
-      "published": "2026-12-31T02:30:21+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/01/amenitykits.jpg",
-      "category": "Airlines"
-    },
-    {
-      "title": "United Airlines Is Pioneering The Starlink Game Even Though It Wasn't The 1st US Carrier To Introduce It",
-      "slug": "united-airlines-is-pioneering-the-starlink-game-even-though-it-wasn-t-the-1st-us-carrier-t",
-      "url": "https://simpleflying.com/united-airlines-pioneering-starlink-game-even-though-1st-us-carrier-introduce/",
-      "summary": "United Airlines has turned high-speed inflight connectivity into a competitive weapon that could give it an advantage for years.",
-      "source": "Simple Flying",
-      "published": "2026-12-31T01:00:20+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/united-boeing-737-max-8-at-night.jpg",
-      "category": "Airlines"
-    },
-    {
-      "title": "Over 250 Peak Daily Flights: Why Denver Is Southwest Airlines' Largest Airport",
-      "slug": "over-250-peak-daily-flights-why-denver-is-southwest-airlines-largest-airport",
-      "url": "https://simpleflying.com/over-250-peak-daily-flights-why-denver-southwest-airlines-largest-airport/",
-      "summary": "For how long will Denver stay Southwest Airlines' busiest airport?",
-      "source": "Simple Flying",
-      "published": "2026-12-31T00:00:20+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1798152084939.png",
-      "category": "Airlines"
-    },
-    {
-      "title": "US Navy Pilots In Training Will Now Make Their 1st Carrier Landing In An F/A-18 Or F-35",
-      "slug": "us-navy-pilots-in-training-will-now-make-their-1st-carrier-landing-in-an-f-a-18-or-f-35",
-      "url": "https://simpleflying.com/us-navy-pilots-training-carrier-landing-f-a-18-f-35/",
-      "summary": "No tailhook required to earn wings of gold?",
-      "source": "Simple Flying",
-      "published": "2026-12-30T23:00:20+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/04/us-navy-pilots-in-training-will-now-make-their-1st-carrier-landing-in-an-fa-18-or-f-35.jpg",
-      "category": "Industry"
-    },
-    {
-      "title": "How Lufthansa Landed On Being The 1st To Fly The Boeing 777-9's Passenger Flight",
-      "slug": "how-lufthansa-landed-on-being-the-1st-to-fly-the-boeing-777-9-s-passenger-flight",
-      "url": "https://simpleflying.com/how-lufthansa-landed-1st-fly-boeing-777-9-passenger-flight/",
-      "summary": "Lufthansa is having to learn the meaning of patience when it comes to being even the launch customer for the 777-9.",
-      "source": "Simple Flying",
-      "published": "2026-12-30T22:00:21+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/lufthansa-airliner.jpg",
+      "published": "2027-01-01T06:00:20+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_4280048013-1-0b231c83dab2510e6caad818085b262b.jpg",
       "category": "Aircraft"
     },
     {
-      "title": "Waves On The Tarmac: SFO Airfield Floods After 1-In-500-Year Downpour In 1 Hour",
-      "slug": "waves-on-the-tarmac-sfo-airfield-floods-after-1-in-500-year-downpour-in-1-hour",
-      "url": "https://simpleflying.com/sfo-airfield-floods-1-in-500-year-downpour-1-hour/",
-      "summary": "The airport had its wettest hour on record as wind and rain left flights facing average delays of more than five hours.",
+      "title": "The Rolls-Royce Engine Fix That Saves Airlines $450,000 Per Aircraft Every Year",
+      "slug": "the-rolls-royce-engine-fix-that-saves-airlines-450-000-per-aircraft-every-year",
+      "url": "https://simpleflying.com/rolls-royce-engine-fix-saves-airlines-year/",
+      "summary": "Rolls-Royce engines have had their fair share of issues and controversy over recent years. Now, the manufacturer has regained the trust of customers.",
       "source": "Simple Flying",
-      "published": "2026-12-30T21:34:36+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2796124741_cropped-d7d2f39aa370c97db6f9a00d3f90cd1c.jpg",
+      "published": "2027-01-01T03:00:31+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/08/rolls-royce-engine.jpg",
+      "category": "Aircraft"
+    },
+    {
+      "title": "Airbus Wants To Stop Delivering Nearly 40% Of Jets In The Last 3 Months Of The Year, Report Finds",
+      "slug": "airbus-wants-to-stop-delivering-nearly-40-of-jets-in-the-last-3-months-of-the-year-report-",
+      "url": "https://simpleflying.com/airbus-wants-stop-delivering-neary-40-percent-jets-last-3-months-year-report/",
+      "summary": "After another winter scramble, Airbus rethinks its strategy for 2027 and beyond.",
+      "source": "Simple Flying",
+      "published": "2027-01-01T02:05:20+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/a350-family-on-ground-at-m81_ai-pho-0529-029-7417a3beb90f8d64d19a8e1f66916724.jpg",
+      "category": "Aircraft"
+    },
+    {
+      "title": "Why The Same Emirates Airbus A380 Business Class Seat Can Cost $2,500 Or $10,000 Depending On When You Book",
+      "slug": "why-the-same-emirates-airbus-a380-business-class-seat-can-cost-2-500-or-10-000-depending-o",
+      "url": "https://simpleflying.com/why-same-emirates-airbus-a380-business-class-seat-cost-2500-10000-depending-book/",
+      "summary": "The answer largely comes down to the pricing strategy the airline uses.",
+      "source": "Simple Flying",
+      "published": "2027-01-01T02:00:20+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/emirates-a380-business-class-seating-comfy-mattress-720x1080-1.png",
+      "category": "Aircraft"
+    },
+    {
+      "title": "Is It True That The F-35 Program Will Cost Over $2 Trillion Across Its Lifetime?",
+      "slug": "is-it-true-that-the-f-35-program-will-cost-over-2-trillion-across-its-lifetime",
+      "url": "https://simpleflying.com/true-f-35-program-cost-over-2-trillion-across-lifetime/",
+      "summary": "The F-35's $2 trillion price tag has fallen. But the Pentagon's latest figures reveal a more complicated story about the fighter's true cost.",
+      "source": "Simple Flying",
+      "published": "2027-01-01T01:00:21+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1798513254054-834a6e98560fadcd5bd3ac7fda3d8f66.png",
+      "category": "Industry"
+    },
+    {
+      "title": "Cross-Country American Airlines Flight Forced to Divert to Fresno Due To 49 MPH Gusts At SFO",
+      "slug": "cross-country-american-airlines-flight-forced-to-divert-to-fresno-due-to-49-mph-gusts-at-s",
+      "url": "https://simpleflying.com/cross-country-american-airlines-flight-forced-divert-fresno-49-mph-gusts-sfo/",
+      "summary": "A wind-shear warning sent the A321neo climbing from 1,000 feet as heavy rain and restricted visibility battered SFO.",
+      "source": "Simple Flying",
+      "published": "2027-01-01T00:38:22+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2706055989-enhanced_cropped.jpg",
       "category": "Airlines"
     },
     {
-      "title": "Cargo Airline In Deadly Miami Boeing 767 Crash Faces $65,000 Fine Over Alleged Drug Test Lapses",
-      "slug": "cargo-airline-in-deadly-miami-boeing-767-crash-faces-65-000-fine-over-alleged-drug-test-la",
-      "url": "https://simpleflying.com/21-air-miami-boeing-767-crash-faa-fine-drug-testing/",
-      "summary": "The FAA alleges 21 Air excluded 11 employees from mandatory random drug and alcohol testing over two years.",
+      "title": "Why The Airbus A220's Economy Seats Are Naturally Larger Than Other Aircraft In The Market",
+      "slug": "why-the-airbus-a220-s-economy-seats-are-naturally-larger-than-other-aircraft-in-the-market",
+      "url": "https://simpleflying.com/why-airbus-a220-economy-seats-naturally-larger-other-aircraft-market/",
+      "summary": "Fewer seats per row offers an advantage.",
       "source": "Simple Flying",
-      "published": "2026-12-30T21:04:57+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/prime_air_centered_smaller_1920x1080-ec647007d8956ec98e205113251dd5cd.jpg",
+      "published": "2027-01-01T00:00:20+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/a220_main_cabin_-43799968340-f91eb8156f82bd8900e3693c6e76acce.jpg",
+      "category": "Aircraft"
+    },
+    {
+      "title": "The 7 Oldest United States Air Force Bases & Their Strategic Roles",
+      "slug": "the-7-oldest-united-states-air-force-bases-their-strategic-roles",
+      "url": "https://simpleflying.com/the-7-oldest-united-states-air-force-bases-their-strategic-roles/",
+      "summary": "Discover the rich history and vital roles of the USAF's oldest active bases.",
+      "source": "Simple Flying",
+      "published": "2026-12-31T23:00:21+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2025/11/strategyairforce.jpg",
+      "category": "Industry"
+    },
+    {
+      "title": "Senior Captains Earn $500,000 Because Airlines Spent The 2000s Scaring Pilots Away",
+      "slug": "senior-captains-earn-500-000-because-airlines-spent-the-2000s-scaring-pilots-away",
+      "url": "https://simpleflying.com/senior-captains-earn-500000-airlines-spent-2000s-scaring-pilots-away/",
+      "summary": "Delta, American, and United captains can reach $500,000, but the 2023 contracts did more than the 2000s concessions to lift pay to that level.",
+      "source": "Simple Flying",
+      "published": "2026-12-31T22:00:21+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/united-pilot-salary.png",
+      "category": "Airlines"
+    },
+    {
+      "title": "US airlines push back against proposed 10% tariff on Brazilian aircraft",
+      "slug": "us-airlines-push-back-against-proposed-10-tariff-on-brazilian-aircraft",
+      "url": "https://www.flightglobal.com/airlines/2026/12/us-airlines-push-back-against-proposed-10-brazilian-aircraft-tariff/",
+      "summary": "US aviation industry representatives argue that the proposed tariff would undermine domestic aerospace interests rather than advance Washington’s trade objectives. US carriers are pushing back against a proposed 10% tariff on aircraft imports from Brazil, warning that the measure would harm the US aerospace industry and increase costs for carriers reliant on Embraer jets. In… The post US airlines push back against proposed 10% tariff on Brazilian aircraft first appeared on FlightGlobal .",
+      "source": "FlightGlobal",
+      "published": "2026-12-31T19:18:44+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/NOVA-ENTRADA-EMBRAER-OZIRES-SILVA-480x320.jpg",
+      "category": "Aircraft"
+    },
+    {
+      "title": "Turkish Airlines switches batch of A350s to -1000 variant and expands A350F order",
+      "slug": "turkish-airlines-switches-batch-of-a350s-to-1000-variant-and-expands-a350f-order",
+      "url": "https://www.flightglobal.com/fleets/2026/12/turkish-airlines-switches-batch-of-a350s-to-1000-variant-and-expands-a350f-order/",
+      "summary": "Flag-carrier unveils amendment of 2023 plan involving hundreds of firm and optioned jets. Turkish Airlines is converting orders for 25 A350-900s to the larger -1000 and expanding its agreement for A350 freighters. The carrier says its board authorised changes on 17 December to a strategic fleet plan unveiled in late 2023. Along with the conversion… The post Turkish Airlines switches batch of A350s to -1000 variant and expands A350F order first appeared on FlightGlobal .",
+      "source": "FlightGlobal",
+      "published": "2026-12-31T19:03:15+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/Turkish-A350-c-Turkish-Airlines-480x313.jpg",
+      "category": "Aircraft"
+    },
+    {
+      "title": "ADS-B In requirement signed into US law nearly two years after deadly Potomac River crash",
+      "slug": "ads-b-in-requirement-signed-into-us-law-nearly-two-years-after-deadly-potomac-river-crash",
+      "url": "https://www.flightglobal.com/airlines/2026/12/ads-b-in-requirement-signed-into-us-law-nearly-two-years-after-deadly-potomac-river-crash/",
+      "summary": "The ROTOR Act received bipartisan support in Congress after a lack of situational awareness led a US military helicopter to collide with a commercial passenger jet on approach to Reagan Washington National airport in 2025. Nearly two years after 67 people were killed in a deadly collision over Washington, DC, the US government has enacted… The post ADS-B In requirement signed into US law nearly two years after deadly Potomac River crash first appeared on FlightGlobal .",
+      "source": "FlightGlobal",
+      "published": "2026-12-31T16:11:21+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/UH-1Ns-over-Washington-DC-480x320.jpg",
       "category": "Safety"
+    },
+    {
+      "title": "US moves step closer to overturning supersonic flight ban",
+      "slug": "us-moves-step-closer-to-overturning-supersonic-flight-ban",
+      "url": "https://www.flightglobal.com/aerospace/2026/12/us-moves-step-closer-to-overturning-supersonic-flight-ban/",
+      "summary": "Transportation secretary to propose rule on ‘acceptable’ take-off and landing noise standards in early 2027, after signing of new legislation by President Trump. Regulators at the US Federal Aviation Administration aim to publish a final rule within two years to establish a noise-based certification standard for civil supersonic aircraft. The move comes after President Donald… The post US moves step closer to overturning supersonic flight ban first appeared on FlightGlobal .",
+      "source": "FlightGlobal",
+      "published": "2026-12-31T14:28:07+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/NASA-X-59-480x320.jpeg",
+      "category": "Aircraft"
+    },
+    {
+      "title": "Air Europa enters joint venture deal with AerCap to finance 17 A350-900s",
+      "slug": "air-europa-enters-joint-venture-deal-with-aercap-to-finance-17-a350-900s",
+      "url": "https://www.flightglobal.com/airlines/2026/12/air-europa-enters-joint-venture-deal-with-aercap-to-finance-17-a350-900s/",
+      "summary": "Agreement enables Spanish carrier to secure earlier delivery date for first A350s and part-own almost half of its incoming Airbus widebodies. Air Europa and lessor AerCap have agreed to establish a joint venture through which each party will own 50% of up to 17 Airbus A350-900s destined for the Spanish carrier. The 50:50 venture, which… The post Air Europa enters joint venture deal with AerCap to finance 17 A350-900s first appeared on FlightGlobal .",
+      "source": "FlightGlobal",
+      "published": "2026-12-31T10:10:58+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/Air-Europa-A350-900-480x273.jpg",
+      "category": "Aircraft"
+    },
+    {
+      "title": "Pentagon says Chinese navy assessing sixth-generation fighter",
+      "slug": "pentagon-says-chinese-navy-assessing-sixth-generation-fighter",
+      "url": "https://www.flightglobal.com/fixed-wing/2026/12/pentagon-says-chinese-navy-assessing-sixth-generation-fighter/",
+      "summary": "The Pentagon’s latest report on China offers insights into some Chinese capabilities, but falls short in key areas. The latest Department of War report on China offers some details about “sixth generation” fighter developments and the Xian H-6N bomber but fails to provide updates on other Chinese capabilities. The 2026 China Military Power report, released… The post Pentagon says Chinese navy assessing sixth-generation fighter first appeared on FlightGlobal .",
+      "source": "FlightGlobal",
+      "published": "2026-12-31T03:59:12+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/j-36-480x289.jpg",
+      "category": "Airlines"
+    },
+    {
+      "title": "Homendy lauds ‘seismic’ legislation in aftermath of Washington mid-air collision",
+      "slug": "homendy-lauds-seismic-legislation-in-aftermath-of-washington-mid-air-collision",
+      "url": "https://www.flightglobal.com/ops-safety/2026/12/homendy-lauds-seismic-legislation-in-aftermath-of-washington-mid-air-collision/",
+      "summary": "NTSB chair compares impact of bipartisan ROTOR Act to creation of FAA. National Transportation Safety Board chair Jennifer Homendy has described as “seismic” the passage by Congress of legislation addressing multiple recommendations made in the aftermath of the Washington mid-air collision nearly two years ago. The bipartisan ROTOR Act is awaiting presidential approval. Speaking at… The post Homendy lauds ‘seismic’ legislation in aftermath of Washington mid-air collision first appeared on FlightGlobal .",
+      "source": "FlightGlobal",
+      "published": "2026-12-30T22:16:19+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/Homendy-at-Wichita-30-Dec-26-c-City-of-Wichita-480x350.jpg",
+      "category": "Safety"
+    },
+    {
+      "title": "Shield completes first tethered engine test of X-Bat in vertical position",
+      "slug": "shield-completes-first-tethered-engine-test-of-x-bat-in-vertical-position",
+      "url": "https://www.flightglobal.com/defence/2026/12/shield-completes-first-tethered-engine-test-of-x-bat-in-vertical-position/",
+      "summary": "The revolutionary uncrewed jet will launch and recover vertically using a mobile rail system. US defence start-up Shield (formerly Shield AI) has logged its first tethered engine ignition of the new X-Bat uncrewed fighter jet. The test event at Shield’s facility in Newton, Kansas, focused on assessing the vertical take-off and landing-capable X-Bat in its… The post Shield completes first tethered engine test of X-Bat in vertical position first appeared on FlightGlobal .",
+      "source": "FlightGlobal",
+      "published": "2026-12-30T19:20:43+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/X-Bat-first-tethered-engine-test-480x266.jpg",
+      "category": "Aircraft"
+    },
+    {
+      "title": "Icelandair expands A321XLR order as it reshapes Boeing-heavy fleet",
+      "slug": "icelandair-expands-a321xlr-order-as-it-reshapes-boeing-heavy-fleet",
+      "url": "https://www.flightglobal.com/airlines/2026/12/icelandair-expands-a321xlr-order-as-it-reshapes-boeing-heavy-fleet/",
+      "summary": "The airline now has 17 firm orders for the extra-long-range narrowbody. Icelandair has firmed orders for four more Airbus A321XLRs as part of the predominantly Boeing operator’s long-term strategy to renew its fleet and expand its network. Announced on 30 December, the additional orders bring the carrier’s total firm commitments for the XLR to 17.… The post Icelandair expands A321XLR order as it reshapes Boeing-heavy fleet first appeared on FlightGlobal .",
+      "source": "FlightGlobal",
+      "published": "2026-12-30T18:55:14+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/a321xlr-icelandair-480x360.jpg",
+      "category": "Aircraft"
+    },
+    {
+      "title": "Uzbekistan Airways enhances long-haul fleet with A350-900 delivery",
+      "slug": "uzbekistan-airways-enhances-long-haul-fleet-with-a350-900-delivery",
+      "url": "https://www.flightglobal.com/fleets/2026/12/uzbekistan-airways-enhances-long-haul-fleet-with-a350-900-delivery/",
+      "summary": "Tashkent-based carrier claims twinjet is first of type in Central Asia. Uzbekistan Airways has taken delivery of an Airbus A350-900, which the carrier will use on its most popular routes. The twinjet – registered UK35000 – has been flown from Toulouse to Tashkent via Istanbul. It carries the colours of the flag-carrier, which says it… The post Uzbekistan Airways enhances long-haul fleet with A350-900 delivery first appeared on FlightGlobal .",
+      "source": "FlightGlobal",
+      "published": "2026-12-30T18:48:17+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/A350-c-Uzbekistan-Airways-480x290.jpeg",
+      "category": "Aircraft"
     },
     {
       "title": "Autoflight V5000 Matrix",
@@ -200,259 +300,7 @@
       "published": "2016-04-18T17:42:07+00:00",
       "image": "",
       "category": "Aircraft"
-    },
-    {
-      "title": "Deepinder Goyal's LAT Aerospace says new aircraft took off in under 10 metres - The Economic Times",
-      "slug": "deepinder-goyal-s-lat-aerospace-says-new-aircraft-took-off-in-under-10-metres-the-economic",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcWRvVUJudDhWdnVvR3E2OVZQM3hvNXBMeEw3Rkk4RkhfUTdfaXZ4WVNDRFlUS2JDWW1HRFdiMEcxZlFva05XY3pIOEtmQ2lOMXFxSW9JWUVhNTJWb1NfSjJBZk5JZ29NTzBiRGxxbXZYZkRaNi16WTQ3V0ROVGJxbHl4VGlMWDlxUk1kY2xMRG1wbGlVQ2kxdnJndTRwdVY2bGxkWGFNNkVsSWd0cFZBdXJNaDd2czFlNm1mand2UjhHQXNKeVNCZFAxNExmWHR0bTlwLWZpcERjMEN3aE9z0gHkAUFVX3lxTE84TF9UR3BIXzlBRENKX2c2WFh4THZ1Zy1rdnBSd19TNGVDZGpKRjZ6TDJxTDdwZ1N0dWJQOVVZNVctT1F5MkJlaWMxWHV4WFNKanEzU1FOUHZRVTBNS0NjV2IzMkl3SGhSVkhxSzE2LVRUZjNVVmpPUE54OFpFZEdTSXMyWXQ1WnROb1dOSGdnX05NQWR1Tm9rcXJHVjlRYUtETjNtT1dBNkQtVGdZZ0hlUmd6THFFUVBoZmRrLUdubTRFRllBdWM0NXZfNGtJNlNKUlhZeEpzelhza094Rk5RSE41dA?oc=5",
-      "summary": "Deepinder Goyal's LAT Aerospace says new aircraft took off in under 10 metres The Economic Times",
-      "source": "Google News",
-      "published": "2026-12-31T09:07:49+00:00",
-      "image": "",
-      "category": "Aircraft"
-    },
-    {
-      "title": "Airport Ground Operations in India | October 27, 2026 | Le Meridien, New Delhi - Indian Infrastructure Magazine",
-      "slug": "airport-ground-operations-in-india-october-27-2026-le-meridien-new-delhi-indian-infrastruc",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTm9OdEZsNVRMSXVHQVpId3ZQX3FlVWMwUFFWcjRxRV90R21yemcyNV9RU3BqdDR0dy1TcW5NMjZxOWl0QnZuNFZ0UFNycVVIekJaY3ZhbWw3Y1pyQmd4Y0JiSWk4bnBROWVRR3NUZmZxM2gwbks1MlBRNnF1VEhEOG1IbkpiRDVpalVZb1dxVnRTUDJRWUFPRXNsU0RmMUxEbVdycUxpRmdGbV9CcV9PNzlQMElmWVBvMUR4ZV9B?oc=5",
-      "summary": "Airport Ground Operations in India | October 27, 2026 | Le Meridien, New Delhi Indian Infrastructure Magazine",
-      "source": "Google News",
-      "published": "2026-12-31T09:03:29+00:00",
-      "image": "",
-      "category": "India"
-    },
-    {
-      "title": "Night flight operations at Srinagar International Airport to resume from December 31 - CNBC TV18",
-      "slug": "night-flight-operations-at-srinagar-international-airport-to-resume-from-december-31-cnbc-",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaWYwZEdNZDRObVN4cGphaGRwMGNUZWQ1bUdubnpNWXN3eHQyMlk5RXkyRGROTzNULVB2RmJueWZYN2V2SWtBTFpuS1pDUU1qRVVFT3k3UnR2cV9UMWx2UHJUU3o5aS1DQzFNaDd3WTV4T3FZLVBFWUxrTmkwT09EUHpYT2FfcHV3LV9MSFR4d051TFBseFBGTlJiRHpqeWp4TVR5czg4T2tpWGlGcmgzd0VCZ2RkMV9sQzZUOVR5Qi1tYWR0MUNRTGZYTjg4R1dZMUlEbDdMTdIB3AFBVV95cUxPNlpPbVFOcUN6NmNtYXBhMlg4eGhnaWRaOWNhdHg1aXF6RmItTU5kaG4yT3RBRjhPd2xrYlBGOVJsOWYyZEpUWnpKOTAwM3RtRWh2UWRyNzd4Z3JDd3hFM1hmY1hNSWlvczRPSjJPa0xwMV9wNTMzdnJMb3lmQUtNT1FwZjdERzhxb1RxOE5pVzZUQ0VqOVhqMDQ4V3AzWnhJcFI5NnFhM0c0Sm5nNURuOXE3d0RlX0FLUVBaSGRVRkJtTkZrR3ZhNXM1d3B5WHNIdlo5alR1NVpsV1Y5?oc=5",
-      "summary": "Night flight operations at Srinagar International Airport to resume from December 31 CNBC TV18",
-      "source": "Google News",
-      "published": "2026-12-31T07:48:53+00:00",
-      "image": "",
-      "category": "Airlines"
-    },
-    {
-      "title": "AerCap, Air Europa to establish joint venture to finance up to 17 Airbus A350 Aircraft - Travel Trends Today",
-      "slug": "aercap-air-europa-to-establish-joint-venture-to-finance-up-to-17-airbus-a350-aircraft-trav",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM3BLNXhHcDUzRTRaamdXaUFmeC0yT01ENFpiRHBHNmJ2Q3V0WENsc3lncldFdTBXSk9yYXNqN0pldGdQNUpjOTk0eXFPZk9oOHVoYjBVZEJPcjBhWUJ6TFY4bFlYUno3ZTh4UFpDM2wxUWhEdnZjQ0ZoaVgtdTRXQXlhSDA5T2laNkV1OEdZNmhXVm0xZi03X3RYMDV2ekpMOGtnN1pzUWdCWkVLamluR1NOV2UxS1hHMFE?oc=5",
-      "summary": "AerCap, Air Europa to establish joint venture to finance up to 17 Airbus A350 Aircraft Travel Trends Today",
-      "source": "Google News",
-      "published": "2026-12-31T07:22:35+00:00",
-      "image": "",
-      "category": "Aircraft"
-    },
-    {
-      "title": "Gwalior’s Forgotten Aviation Legacy: Madhosagar Lake Once Served As A Gateway To International Air Mail - ETV Bharat",
-      "slug": "gwalior-s-forgotten-aviation-legacy-madhosagar-lake-once-served-as-a-gateway-to-internatio",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYUdpTlR6Sm81TVFTMm92bVpxZTVHSWtvemVobHJxeXpTQmdJWjBwejBDbHVoYWRaSFNWU1I0Wm1rMFFoazNYRWJLX1V4cldQVVAtOUNRaS1MLTk1SS02OHRXNVltV0VBQ011UzJWSWRjektrMnhKQjJJOGVpd2JtaFotN3ZwTTJOM1paNE8ybkhJZUk3d3FwOWxnWG1jSVUxVzFfMW130gGrAUFVX3lxTE85WmhXdmZ0VThIYmdtNlJFNTJYRTdOY2xuNXRHbVpqaTBfdWNRS0gzZWx0dnNOZkVIeUtWMnZDQ1dhZUZ5QmJib05TMmxJY3dFT21SVXphLVk5cTBCcUc3WUtzdzBldU9KVUw4YU9oczdua0M3OFJwX2JwNE1JQVZpVW1ZNk5mWlFadF9uNHlZZlhuYXN2Ylkwb1VoZ1FwUjYwMHNQTEY0TEQ5Yw?oc=5",
-      "summary": "Gwalior’s Forgotten Aviation Legacy: Madhosagar Lake Once Served As A Gateway To International Air Mail ETV Bharat",
-      "source": "Google News",
-      "published": "2026-12-31T06:44:58+00:00",
-      "image": "",
-      "category": "Industry"
-    },
-    {
-      "title": "China's TravelSky vs Amadeus: Could Egypt Transform Its Aviation Technology and Reduce Flight Delays? - Modern Diplomacy",
-      "slug": "china-s-travelsky-vs-amadeus-could-egypt-transform-its-aviation-technology-and-reduce-flig",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX2N5MElPNXFFdXkzenZiMGlCemJjNnFIYTR3RUVnNXpKcUdGNVlWbVNQb1FXOUtieTlSNWVNM3M2eWtMUktjVlpwVEJxVmF5dExaN2IyazJfTjI4RENjUTZDRW9aYUNqNWd5QmdTb182ZmZ5X1c5eXFEM3d0V0tBbkoxd0E1VUVMM04wc1lyVFZuVnBKdVZPQmM1NlVFNjFDUzRQN01sci0zTUtoZl81Vkp1a2RCNHVGeUUyQnBkSkdxLXFoUUxEb1FELXhBXzRaUXA0?oc=5",
-      "summary": "China's TravelSky vs Amadeus: Could Egypt Transform Its Aviation Technology and Reduce Flight Delays? Modern Diplomacy",
-      "source": "Google News",
-      "published": "2026-12-31T06:30:41+00:00",
-      "image": "",
-      "category": "Airlines"
-    },
-    {
-      "title": "TIDCO seeks consultant for six-lane elevated road to Chennai Airport's proposed fifth terminal - The New Indian Express",
-      "slug": "tidco-seeks-consultant-for-six-lane-elevated-road-to-chennai-airport-s-proposed-fifth-term",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPeDBsOUZIQ181WGlKTmNPTE5BeTF6bV8wVFZxZEhXV3lUWUpCLUtUVDBNN0ZGdDJWdmRocFo2M055OFpsNVdQY0NMWFZER2x3UzBiRnJ3MjJDSU0xUG5KU1pMazJBb1JOZmxIUkV4ZkxVMFlkU0t1bmxlLUxLOUFjendOci1saUtERTl2em8wR1dKZkhxNnlqYnVEcWRvT2twZTF0aDEtNktMNGpvN0JtcVlKelB4MGFWZkt1cnVuTk1OT0x4S3pUWVJKc09sSm5scEFaM3BtcWN2aTJsSi1qUFE0ZWV4NEJ10gH2AUFVX3lxTE9hOVlPOUxzTGs2X3NFZDJIWDBTVUFvQlc5b3Nkd3UzQk5iWkttQk42SER0dkdYU2pvREZPU3VGcWNWWVd5aUFFZmFzY19nc1p0MktpQWdaMEtBNGhxdTAzOGdSdjNmNzVxQzlfNHlXaDJBQzVIUTljakR1Y1BKcmN0X2pZZ2tZU28zNnhqNjBhLTVKWFBBZFF2SE9UZjV1Zkt0MERyZXlqWld3TURhUllGc3RfdS1hbVZIZHdjcHFnS1VXMEx4bWszcnprMGVLaklHQ1VWekVmd21qQ2tHMlVmdXFRTkRVRVlKMnBKYzE0SDA5N3Qydw?oc=5",
-      "summary": "TIDCO seeks consultant for six-lane elevated road to Chennai Airport's proposed fifth terminal The New Indian Express",
-      "source": "Google News",
-      "published": "2026-12-31T05:59:20+00:00",
-      "image": "",
-      "category": "India"
-    },
-    {
-      "title": "Srinagar airport: Night flight operations to resume from today - The Hindu",
-      "slug": "srinagar-airport-night-flight-operations-to-resume-from-today-the-hindu",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMUhvODRRMmRsd2pWZ05fVjJIVS10TmJVeVVkdWxhdTk2anJycTloajZVdVdRUm1ISk04SUVZU0NOM3ZQZ1VZeEhkemNxSHRtM0c0U29YMnY4RTJuNUVGUkZkSGtlMy1WdzBxbU5ENi1TVkxfQXJQWl9nSWpadjZTdFFLdkFPaDEycHhtaTk0d1dRS2NSbkR4dFBneVJGQlAyY1BQQ2w2X0oyd3RGTUlTSmZSNDBFRHNlZ2kySG91SHU5b080b0g2QmQzZnNOZURyck4zcNIB2wFBVV95cUxNWmEzOTEtYUg1TjJtQ3k1SGY4bEpLV2thQ1NEd0NMUWNjcWVFNGF6eVpYWS1lbG5BVnE4dlUycHFQaklFWkxGT2ZxNmhhNzZ6REQ1SVk3T1h1U1B3Nm1yRzNpOWVzRm9hVGFyVUwwS2VvQVhuaUpsODRNR3NSel8zbGF2SC1uM25wZHBEMHlENlZxTWI2bHJyTXhzZEgwdkU5RUNuUDl2ZmhvV2dKMXNmRTZta21VYnpmU0lBRTd3NEFoSjNUbkFTcDdZQm5NN2I5UmR6UHk2TFVTcWs?oc=5",
-      "summary": "Srinagar airport: Night flight operations to resume from today The Hindu",
-      "source": "Google News",
-      "published": "2026-12-31T05:42:15+00:00",
-      "image": "",
-      "category": "Airlines"
-    },
-    {
-      "title": "At least two dead in military aircraft crash in Ecuador - The Hindu",
-      "slug": "at-least-two-dead-in-military-aircraft-crash-in-ecuador-the-hindu",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT3ZBekpVVG0xbTlrc0UybVZ2VGtfQjBoc2xjNG5HcGlsTVo1YXBIT1NLcGNBZzYyZ1UxZGV0U3FwdUdfQnFZbHVKWVFBMWE3XzhjekVQelAxaUtVVERFVlg4SGF2bFpxVHRXZlpGOTZYRkgxS09xZlVoaUg1LVZrNVdIczFHdmhlT2pxakpXcWxsSVVIX003bWJLd2xlUmVqTEJBRktNSjdWRjBJVHdpblRuTlNWYWx4UnZR0gHCAUFVX3lxTE5KUlVvak9vSVdwdnVwa2EyQU5tX000NllXcWszSjRJSW5XR2MxR19OLWFIS2tGV1BGcFFrRnRsTE5iOEtjcDFPbkl3LUd2Mks4U1UzMXNva2F4ckF5VkNSc0tReWUwVzhpUF9hZ0RYNXpEQktySzF3dEV2b2hFV05YOGJTTExIdWV4MXdYdnhvb0RTcjZINFRUNTZRYjBCWnpPajlMNllaLTZJdG1xMnRFWjFDSnJSeEs0TlFPMHFCdzRR?oc=5",
-      "summary": "At least two dead in military aircraft crash in Ecuador The Hindu",
-      "source": "Google News",
-      "published": "2026-12-31T05:32:55+00:00",
-      "image": "",
-      "category": "Safety"
-    },
-    {
-      "title": "Air Ayodhya Plans Rs 500-Cr Investment, Targets 50-Aircraft Fleet - TradingView",
-      "slug": "air-ayodhya-plans-rs-500-cr-investment-targets-50-aircraft-fleet-tradingview",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZjkxXzRpdDQwdVVNZzJKSFRNcHdYcVdvR1U0eDNWeVdXeXpyRTQ2bDR2YzZiSU1USWlZdVFJbXU3bS1WNGJHaG5tMjI1NGlMSEsyQUg3QjNMbEFYa0JIRHNKd1NENUV1WmpKb0tZRjlwdFBxRmdNUGhEMXY2T19ua0JyN09qWmhZZHNLUFZPdjEwWUdRT0k1bXF2ZlIxdmRRS2txdUtHRUNuYjUwZlhkX2hWODlobnlnazc0eml3?oc=5",
-      "summary": "Air Ayodhya Plans Rs 500-Cr Investment, Targets 50-Aircraft Fleet TradingView",
-      "source": "Google News",
-      "published": "2026-12-31T05:32:00+00:00",
-      "image": "",
-      "category": "Aircraft"
-    },
-    {
-      "title": "Srinagar Airport News: Late-Evening and Night Flights Resume Today as ILS & Runway Lights Go Live - Aviation Jeta",
-      "slug": "srinagar-airport-news-late-evening-and-night-flights-resume-today-as-ils-runway-lights-go-",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWkNXQVJxVURwWnlYblZ3ZnRfRUFHNGJJUkVNVWFhZXhEYzZxRDNJN2thTV8zN3praDM0X05MQmdBaWZlc19ONmtoMWlNNkxzbWszQ1VVS3RSMm5PcmkyLVIyN2RfZTlmVEYwRmxveFJXOHEwTVJDc3pWeVM5eGtBUjk4ZFVtWkozNGFkSVZEMUhqNlYzellOQ0tsOWl1UXdXVm5EWFM5dXQ4VjRuUWphdjdaZy1SN2gtVUZpVw?oc=5",
-      "summary": "Srinagar Airport News: Late-Evening and Night Flights Resume Today as ILS & Runway Lights Go Live Aviation Jeta",
-      "source": "Google News",
-      "published": "2026-12-31T05:18:07+00:00",
-      "image": "",
-      "category": "Airlines"
-    },
-    {
-      "title": "LAT Aerospace Tests Short-Runway Aircraft To Connect India's Smaller Towns - BW Disrupt",
-      "slug": "lat-aerospace-tests-short-runway-aircraft-to-connect-india-s-smaller-towns-bw-disrupt",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbWpKdk9rUEwtV3NLV1A2dUVhczdQMlM1UUQtTkw5Z1FPX2tWenotVV9Jak1RMWxOcTJmNFJGcjQxQUdsQmtYdnpMNzBmdl95aFAyQm10TDhZLWVDT0ZJNTZCaTVOTUlid3E3cjkyZTJEMk1Ib1Z4aUIyOVBUZ3NnVkM5TkUzR2VlMU0xWjNkaGtMbGQzbGNkMmU3TkxTckNOVzUxWHRVWUlmamUwT2cyOG9HRVd6Zw?oc=5",
-      "summary": "LAT Aerospace Tests Short-Runway Aircraft To Connect India's Smaller Towns BW Disrupt",
-      "source": "Google News",
-      "published": "2026-12-31T05:17:06+00:00",
-      "image": "",
-      "category": "India"
-    },
-    {
-      "title": "Mumbai Airport News: IndiGo to Launch International Flights from Navi Mumbai on Feb 15, 2027 - Aviation Jeta",
-      "slug": "mumbai-airport-news-indigo-to-launch-international-flights-from-navi-mumbai-on-feb-15-2027",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaWFCSDJFX2cxSElOVDBFSTktWkNSNEV2blhzdjhBbFhnSkFkV09rT1cyM3llUmhVaE9OdzJPX3BEY0xIdzBlMmt5U0N4eXBvV3ZBZTI2TldCeTU2Mjhiak93WTQ4c0hFcGEzNXdUM3FyWVc5NFZZbjhENThpT0QzN3M2VXFsdGdqYUtpTE05TjZMNXFweWxBdXg3Mk1WQ3otWHBXMGl5OUNudW5GdzRTdGRzRl9WQms?oc=5",
-      "summary": "Mumbai Airport News: IndiGo to Launch International Flights from Navi Mumbai on Feb 15, 2027 Aviation Jeta",
-      "source": "Google News",
-      "published": "2026-12-31T05:01:27+00:00",
-      "image": "",
-      "category": "India"
-    },
-    {
-      "title": "Noida Airport Targets International Flights in Q1 2027 - https://safariindia.com/",
-      "slug": "noida-airport-targets-international-flights-in-q1-2027-https-safariindia-com",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBSc0xIQWVpMUdRWDh5cEo0M1dBODlrTVE0OXRXaTNuaWROejJVX3Q2UWhpMl9md3VnNkpnSU9LeHFyWlR5RFVLODdqS20zeTBFeC10RHZkUGlpVm0wQmF4ZW01R1hBX3VxWmdZR3hLeXg0ZXAtMFVj?oc=5",
-      "summary": "Noida Airport Targets International Flights in Q1 2027 https://safariindia.com/",
-      "source": "Google News",
-      "published": "2026-12-31T05:00:34+00:00",
-      "image": "",
-      "category": "India"
-    },
-    {
-      "title": "Indian Aviation: The Big Developments To Watch In 2027 - Business Today",
-      "slug": "indian-aviation-the-big-developments-to-watch-in-2027-business-today",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZUc3OFd5aVBNbXBiNU1VZ3RvdlVZMDc0SW45aWRxSWNUak4xNGpRV1BkUjZfSHVNZ25OS2lOa1FrXzQxejlDSzQ3UEpJSTVmYWhxemY4Q1JoTngwUGZITDQ5bk1wMFFGbnRYMjNWdWs0bG16NGdFRkxGTlpEMGRsQTQ3ekI2am1WUmRBdlZDcW14QjNaaHk3WHJSNHJpZXJaRVJDc19BY3E3eVJsN1JVWHJ2dFJSajE2MXRmaUtCc9IBxAFBVV95cUxPazVYaFZGd2xjNVNNOGZNS1VGLXlOaWx5eDFOd01SdDN1MmYxVWhCeVlnQVpOZlZCVWNFX216bFoxcU9RY2EzRWRvRUhCem95TWp3dVJnaWEyNW0tRU5DMVlXeHEtc1Zmd3lQenJHZ2N5c2s3LWFpZng0X2k1bER1ek1ELTl5VmpJY1VyRHB0TkNueHdoM0hZSzFFa2JmWE9pLWhxdEFxZENhcXBNMEJGeTl0bnQxdEROdHNNa0hCMWhvVi1q?oc=5",
-      "summary": "Indian Aviation: The Big Developments To Watch In 2027 Business Today",
-      "source": "Google News",
-      "published": "2026-12-31T04:59:00+00:00",
-      "image": "",
-      "category": "India"
-    },
-    {
-      "title": "Watch | Ecuadorian military plane crashes into buildings near airport; what led to the disaster - The Week",
-      "slug": "watch-ecuadorian-military-plane-crashes-into-buildings-near-airport-what-led-to-the-disast",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObUUybndmbkpnNUhtUEZpWE1jaUZGaDVnYlJUZVdzbVllQjFmMUlQX2wzeUQ2NUlnMGhaY1NFa0hvWkhON0U4aEt4U0ZVbzlFcGVYVHA5QVFXM2g4aGppUXJzM0lCSnFwVDljRXV6VnU5NmpDTHVIaEVhaDI3M2hqNjRySko4UWZDcVdnOHlObXdmMk5PczdhbkFab24xLUdpWUF2bC1xRk5HQTd2UnFrRHh3ZXRSRnY5Y3c5OHJjU2hkVGpkYnFpUGFLcHlxVHNOVUJlZzkxQ2lMZ9IB3wFBVV95cUxQblptMDB6VFFqWW1YRElQbmlOMVFWanV2d3ptUUxabUFaNmwzVFk0UEFXeXJPQVpqV25FbGxmbnNGQ1A1elYzOWhCRXlQZ2YyaFllMlE3RkVrRHdsMGNXZTdXS2RpTlFSbG1US0REV2M2SENlMGVaMWVNeHMxRU1HZERSaFNndDkzU0RhOVFLcDktblVoWnZWYldBb3VPS3ZSR2dXQ1hoemRxTkFYWTZUR2tFYmFCVUVhZldxb1BFdlZpT3RRaUctRTJzMm1ENGxTSW9TaUN5aFpMOUJpR1NR?oc=5",
-      "summary": "Watch | Ecuadorian military plane crashes into buildings near airport; what led to the disaster The Week",
-      "source": "Google News",
-      "published": "2026-12-31T04:28:43+00:00",
-      "image": "",
-      "category": "Safety"
-    },
-    {
-      "title": "Indian Aerospace Sector Sees Fresh Push Into Europe's Airbus Supply Chain - NDTV",
-      "slug": "indian-aerospace-sector-sees-fresh-push-into-europe-s-airbus-supply-chain-ndtv",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa3NVRFJtQkZReDYtWk9JSmF3SVVFSVBMcEFpdVZ4d1hZRFhpTUNPR19FblRzR0I4TlNTSTNET1hUdGJUdWFQTUwwSGF3ajVlYVhTTU5DcVFEWmIyR1pHVmRzMk9GM1kxWElsTXN5TDBBQzd1dVBiZ0xDczZFVWlPRjYxLXRJUG9UYktrSjREMUF1UXYybkVmay14bThDUUtHZTg1QXRRUFRUcVpIaWtvQjZFT2JFQ0nSAb8BQVVfeXFMT2JSQ0dEQ3FSWDBySnJYMWR6S2NUR1hqU2F3SjZieVZyMHViTVluXzY5Q2hZTnhLTUtTOTBodzZhTGV4MHJudmNQamtFYTdYeTBOQUlub0VUZUpaYWJGS1loZF9nSG5LZEk4Ulc4YXp4QW1kNV9LMU45ZEZQYURfYVpsNzdQUGlNMWtIN0FfdHdaUlU4a1d4VUhUQ3RqYUdjTHpEY3dVeHVnMmd0R1g0cTAyY0dRdVZTWFo5WDNLUGM?oc=5",
-      "summary": "Indian Aerospace Sector Sees Fresh Push Into Europe's Airbus Supply Chain NDTV",
-      "source": "Google News",
-      "published": "2026-12-31T04:21:21+00:00",
-      "image": "",
-      "category": "India"
-    },
-    {
-      "title": "Video: Ecuador military aircraft crashes into buildings near airport, several dead - The Indian Express",
-      "slug": "video-ecuador-military-aircraft-crashes-into-buildings-near-airport-several-dead-the-india",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQmlpa3pkOVZKMmpCWXZJbHpzcUo1VUlIQWVqdzZVQ2hJNHR0Ni1ud0xEaWpVbXJuNzd1b18tM0Z4T2xrTThLVGNVV2dPZkx0UWtmOVlNY1JYUE9sUW9tVlV1V01GQi1CWlVheERfbkRuQ01fczhmbURWSFFhTE9Md0RsckZDMEhGYlVjRlBiSmV2UUpKZW42UUc1Z013LUJjYmVjTzVrdlVMdDZBRkNMTHcwcE9QcG1JWWFZ0gHCAUFVX3lxTE96c1FwMjU0YjhOOVU2b19mQTFQUkZhVDFrN2ozMm5xYkplVWRfQjBsR2cyRjV6ZE1iRGhOU2x3OXBMXzkxR2dRVXpvX2xVaU93RHA5LW02S3lWLWlPQ2RzN0tLU2lMU1RUcTBBMkgyZk9NWC05SVA2OVFIWUZieTNmNTFLb0lRYjhEWDV0NDUwcmsxTklYSkF2MjNWZm5ma3dwcVZ0VU9Jb0Vseml0N1I1RUFHejg2WUFoaTZoQk1UV2d3?oc=5",
-      "summary": "Video: Ecuador military aircraft crashes into buildings near airport, several dead The Indian Express",
-      "source": "Google News",
-      "published": "2026-12-31T04:18:51+00:00",
-      "image": "",
-      "category": "India"
-    },
-    {
-      "title": "50 flights operate at Sgr airport - Rising Kashmir",
-      "slug": "50-flights-operate-at-sgr-airport-rising-kashmir",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYzFVS2pZc210WXFfSE9mRGVvQVNvcFNyNGtYMW5QWTFONjVZX2tMWjVsSzZDTUJFczhtQmNhTEstVnZfcE84NEdSUTlkZUtCVjQ2ckNLNUVEWUZTLS15dm9Ydk4zdWk4VlJZRC05Mk9rT3FTZlFWT01vUWxLNmpzVi13T3pUSkk?oc=5",
-      "summary": "50 flights operate at Sgr airport Rising Kashmir",
-      "source": "Google News",
-      "published": "2026-12-31T03:52:42+00:00",
-      "image": "",
-      "category": "Airlines"
-    },
-    {
-      "title": "China’s next naval leap: Sixth-gen fighter jets for aircraft carriers, Pentagon report reveals - The Times of India",
-      "slug": "china-s-next-naval-leap-sixth-gen-fighter-jets-for-aircraft-carriers-pentagon-report-revea",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNQzdHdlAwV0t4RENaaWdCMElBVWhDNEdWTlB4R0hUZ0lwSDZLOEpxQ19EOWVDejREX04xTkZuYThiRXE1T2VXZjVheVMxVTA2VUx4dXNuUU1xNjdiMXVLN00yVWxQWHZ2TEl0RWdBU2R6bWluSVpEQUVrVU16VmdMaWFCT0htUUtmLWN4RWdIcUgtamlkWWcyeWx1bEVlV2M3bHM3UGxaZ0Q4aXVJeGtMcGF4TmxxM0VuX3ZEeTB4S290YXhzcFg0VkZuT0czWG9DR194RTNLcDB3MzZMc3VJLU1oRGlJdkZSOUJIVXNPbTE4RlZRT084QVlQaWdXc3BacE00Vnd30gGLAkFVX3lxTE1qVURrRkFFb1VZWkNEQUVXd2VZUnByTWpSbE9nc2FHMm1tRVFnUzNaMFRsTFhBNDVvOFJhcTVjSDdzcms1dTBMYjFPbXJtMmd4bUs3MGQ4NmZqUzVXZ2F0ODhDSTB5ZDU3bDVHdXZDcFhSU01LYWN3UUxlc204ZlBMR3JBRjhRdFZDMFV5VW5yNks5TGlTR1JQUF96TVl4N2NZX05SQ2psdXNTZ2RSRHI4YUR5ZDVFNUYzV0hXUXQxNU1SSlBnZ3VyUmFSNmZibDE5VGNSdnk1RExkTGpueXY4OTJkd0haVFBzeXV4ZTdQWWlqdFJsWVBqMUV6a2JNOUtSWG1NOTlmQVFRdw?oc=5",
-      "summary": "China’s next naval leap: Sixth-gen fighter jets for aircraft carriers, Pentagon report reveals The Times of India",
-      "source": "Google News",
-      "published": "2026-12-31T03:21:00+00:00",
-      "image": "",
-      "category": "India"
-    },
-    {
-      "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station - The Guardian",
-      "slug": "yemen-s-houthis-claim-attacks-on-saudi-ports-airport-and-power-station-the-guardian",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVkxUOW9SamNvSzB2X1dGX0RCLVJUN0RpWS1jZGl3dmRiVl9uU0tZTGVJd0czR2Qtc3FXYzEyRVo4ZWlmbVBfRTFjZ1NrNXFSVzVWcC1maGN2ZFZyczRTUWs3OW9ydEhBLWFVVW1ia21qcTN4Z3dmNkNLX094Sm9pTS03dXRYYTJaSUNHZktnR012OGw2U2gtMThuLUJwekxtNnY1WndNUWE?oc=5",
-      "summary": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station The Guardian",
-      "source": "Google News",
-      "published": "2026-12-31T01:36:00+00:00",
-      "image": "",
-      "category": "Industry"
-    },
-    {
-      "title": "Watch: Two fighter jets catch fire after collision at Arizona airport tarmac - BBC",
-      "slug": "watch-two-fighter-jets-catch-fire-after-collision-at-arizona-airport-tarmac-bbc",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16VzVfdHBXRjFQd2VTTEJhUW13LV9Ta2dxUHkwLWgzUFlpclVxcHFNb19aWUt4VFQ3bi0tOVBES2JWZHppOFVJWmp0NU1yUEpYTnphazRiRV8?oc=5",
-      "summary": "Watch: Two fighter jets catch fire after collision at Arizona airport tarmac BBC",
-      "source": "Google News",
-      "published": "2026-12-30T21:25:52+00:00",
-      "image": "",
-      "category": "Industry"
-    },
-    {
-      "title": "Airbus Set to Come in at Low End of Annual Jet Delivery Target - Bloomberg.com",
-      "slug": "airbus-set-to-come-in-at-low-end-of-annual-jet-delivery-target-bloomberg-com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMjREUmw0WUxlYkZBR1h4WjZMQnB5ZUZuM1pWeTdzSFNibjdLbFp2NWIyQ05FbGVmTmo4YlBPR3RYZ1pjaWJfTVdSZlRhWnRaRzg1QXd0T0V4VmhqWEoyTmgtVm82RXBFRkJjSjBDdGE4MjdzWHRTR2dScjVpNDNBaWhxVnFRUGVJdzE5YlNoeng2MVVYN3p3OEd4Vnc4RU45cjVnRzlUOGxXUS1NZThwMFJJQQ?oc=5",
-      "summary": "Airbus Set to Come in at Low End of Annual Jet Delivery Target Bloomberg.com",
-      "source": "Google News",
-      "published": "2026-12-30T18:15:16+00:00",
-      "image": "",
-      "category": "Aircraft"
-    },
-    {
-      "title": "Indian airline SpiceJet extends flight suspensions as financial woes deepen - Al Jazeera",
-      "slug": "indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen-al-jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMlV0UUZFb2JNaFlncy16OXp2b3NJS2pIWVZFTXI5OERDbDFWR1FyX2hJODRZMm9WSVFveG42UHVPZGNjMTFmQmc3dVVvOHFLOW1Jd09DaWJSblZMUUdoZEhUa3JhTWo1V2J2alFzWGxpLXJNa2dINmRyZU1EWjRFbzBKdUF5UXZvY2x2Z05YOTktcEdLQXF6ODBydzBJWjQtV05LZF9tLTVxbW1PdDhoWDdwR1F1WTRI0gG-AUFVX3lxTFBHUlhGRjFBRDB1U2VnR3dPbGhQLUJPNG1ZbElzY2hTelRrbjlySGxlWnNwczB3U0xJaThESDNoalY2bHhUZVBkbWtEckJpR0FvRW55UFo3emlSRGNpLUxOZUpIYTJRWXdvb015WDFzelhPVlhvZE9HS2RGZzM4TnNrd21nYTVzMFN3aDZpcWxqTDNMU1VpRF9Yd0x6NkVxRm1uU29vSnF5aGR0Y0pIZWJjX0hPb1BtYnk4NldIY1E?oc=5",
-      "summary": "Indian airline SpiceJet extends flight suspensions as financial woes deepen Al Jazeera",
-      "source": "Google News",
-      "published": "2026-12-30T15:18:55+00:00",
-      "image": "",
-      "category": "India"
-    },
-    {
-      "title": "XE Jet suspends regional aircraft operations after fatal ERJ-145 crash - FlightGlobal",
-      "slug": "xe-jet-suspends-regional-aircraft-operations-after-fatal-erj-145-crash-flightglobal",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOGZUR0ttWEw1ZFp2ZDFnNHBGWDZNRG95SGxxOXEyVnlRbmNWVjdMemZqN0l3UzRLMlRRRzdQck5iQUJBcDJVZW1mdGpJVHNnRkpjN2VRTjRmaXR1cFV5clFuWlRvZFVqMnE3NWxpSTFMcEJCWTVfRUF4YUxZaGxNemYyMFI5c1QweWN1UmxNNktKN3ZwUEEzNngxRkRaQmVObHVBc2RMazBrc0ZKeVN6bjc4aV9oYzJ2aWh3?oc=5",
-      "summary": "XE Jet suspends regional aircraft operations after fatal ERJ-145 crash FlightGlobal",
-      "source": "Google News",
-      "published": "2026-12-30T12:09:21+00:00",
-      "image": "",
-      "category": "Safety"
     }
   ],
-  "feed_warnings": [
-    "FlightGlobal: HTTP Error 403: Forbidden"
-  ]
+  "feed_warnings": []
 }

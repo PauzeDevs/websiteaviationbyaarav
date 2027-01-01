@@ -1,6 +1,406 @@
 {
-  "updated": "2026-12-31T09:48:17.547111+00:00",
+  "updated": "2027-01-01T10:09:43.362289+00:00",
   "articles": [
+    {
+      "title": "The Legacy of the DC-9: A Pillar of Short-Haul Aviation",
+      "slug": "the-legacy-of-the-dc-9-a-pillar-of-short-haul-aviation",
+      "url": "originals/the-legacy-of-the-dc-9-a-pillar-of-short-haul-aviation.html",
+      "summary": "Tracing the development and market impact of the McDonnell Douglas DC-9, an aircraft that redefined regional jet operations.",
+      "source": "Aviation by Aarav",
+      "published": "2027-01-01T10:06:40.490594+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1798128445990-bbdec0539c4ea71f9648750f59fd30a2.jpg",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "McDonnell Douglas Built Over 2,400 DC-9 Family Jets Before Boeing Took Over",
+          "url": "https://simpleflying.com/mcdonnell-douglas-built-2400-dc-9-family-jets-before-boeing-took-over/",
+          "feed_url": "https://simpleflying.com/mcdonnell-douglas-built-2400-dc-9-family-jets-before-boeing-took-over/",
+          "published": "2027-01-01T09:00:20+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Three US Regional Jets Tied for Highest Weekly Utilisation in Late‑December 2026",
+      "slug": "three-us-regional-jets-tied-for-highest-weekly-utilisation-in-late-december-2026",
+      "url": "originals/three-us-regional-jets-tied-for-highest-weekly-utilisation-in-late-december-2026.html",
+      "summary": "Simple Flying’s flight‑tracker data shows that three airframes – two Envoy Air Embraer E175s and an Endeavor Air Bombardier CRJ900 – each completed 53 flights between 14‑20 December 2026, highlighting intense hub‑hopper activity within a defined subset of US‑registered regional jets.",
+      "source": "Aviation by Aarav",
+      "published": "2027-01-01T10:06:48.365948+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_4280048013-1-0b231c83dab2510e6caad818085b262b.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "3 US Regional Jets Flew 53 Times Each In A Single Week: We Tracked Where They Went",
+          "url": "https://simpleflying.com/3-us-regional-jets-53-flights-single-week/",
+          "feed_url": "https://simpleflying.com/3-us-regional-jets-53-flights-single-week/",
+          "published": "2027-01-01T06:00:20+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Rolls-Royce Reports Operational Gains Following Major Engine Durability Initiative",
+      "slug": "rolls-royce-reports-operational-gains-following-major-engine-durability-initiative",
+      "url": "originals/rolls-royce-reports-operational-gains-following-major-engine-durability-initiative.html",
+      "summary": "A £1 billion investment into the Trent engine family has reportedly doubled time-on-wing metrics, yielding significant annual savings for global carriers.",
+      "source": "Aviation by Aarav",
+      "published": "2027-01-01T10:07:00.154841+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/08/rolls-royce-engine.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "The Rolls-Royce Engine Fix That Saves Airlines $450,000 Per Aircraft Every Year",
+          "url": "https://simpleflying.com/rolls-royce-engine-fix-saves-airlines-year/",
+          "feed_url": "https://simpleflying.com/rolls-royce-engine-fix-saves-airlines-year/",
+          "published": "2027-01-01T03:00:31+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Airbus to curb year‑end delivery surge, aiming for steadier quarterly output",
+      "slug": "airbus-to-curb-year-end-delivery-surge-aiming-for-steadier-quarterly-output",
+      "url": "originals/airbus-to-curb-year-end-delivery-surge-aiming-for-steadier-quarterly-output.html",
+      "summary": "The European manufacturer intends to spread handovers more evenly across 2027 after a steep fourth‑quarter climb driven by earlier production bottlenecks, Simple Flying reports.",
+      "source": "Aviation by Aarav",
+      "published": "2027-01-01T10:07:05.472883+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/a350-family-on-ground-at-m81_ai-pho-0529-029-7417a3beb90f8d64d19a8e1f66916724.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Airbus Wants To Stop Delivering Nearly 40% Of Jets In The Last 3 Months Of The Year, Report Finds",
+          "url": "https://simpleflying.com/airbus-wants-stop-delivering-neary-40-percent-jets-last-3-months-year-report/",
+          "feed_url": "https://simpleflying.com/airbus-wants-stop-delivering-neary-40-percent-jets-last-3-months-year-report/",
+          "published": "2027-01-01T02:05:20+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Understanding the Mechanics of Emirates' Dynamic Business Class Pricing",
+      "slug": "understanding-the-mechanics-of-emirates-dynamic-business-class-pricing",
+      "url": "originals/understanding-the-mechanics-of-emirates-dynamic-business-class-pricing.html",
+      "summary": "A look at how market demand and booking timing influence the significant cost variations for premium cabin travel on the Airbus A380.",
+      "source": "Aviation by Aarav",
+      "published": "2027-01-01T10:07:17.118025+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/emirates-a380-business-class-seating-comfy-mattress-720x1080-1.png",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Why The Same Emirates Airbus A380 Business Class Seat Can Cost $2,500 Or $10,000 Depending On When You Book",
+          "url": "https://simpleflying.com/why-same-emirates-airbus-a380-business-class-seat-cost-2500-10000-depending-book/",
+          "feed_url": "https://simpleflying.com/why-same-emirates-airbus-a380-business-class-seat-cost-2500-10000-depending-book/",
+          "published": "2027-01-01T02:00:20+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Pentagon Revises F-35 Lifetime Cost Below $2 Trillion, Simple Flying Reports",
+      "slug": "pentagon-revises-f-35-lifetime-cost-below-2-trillion-simple-flying-reports",
+      "url": "originals/pentagon-revises-f-35-lifetime-cost-below-2-trillion-simple-flying-reports.html",
+      "summary": "The latest Department of Defense estimate places the total program expense at roughly $1.93 trillion, a drop from earlier projections that exceeded $2 trillion, according to Simple Flying’s coverage of official data.",
+      "source": "Aviation by Aarav",
+      "published": "2027-01-01T10:07:28.456120+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1798513254054-834a6e98560fadcd5bd3ac7fda3d8f66.png",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Is It True That The F-35 Program Will Cost Over $2 Trillion Across Its Lifetime?",
+          "url": "https://simpleflying.com/true-f-35-program-cost-over-2-trillion-across-lifetime/",
+          "feed_url": "https://simpleflying.com/true-f-35-program-cost-over-2-trillion-across-lifetime/",
+          "published": "2027-01-01T01:00:21+00:00"
+        }
+      ]
+    },
+    {
+      "title": "American Airlines A321neo Diverts to Fresno Following Wind Shear Encounter at SFO",
+      "slug": "american-airlines-a321neo-diverts-to-fresno-following-wind-shear-encounter-at-sfo",
+      "url": "originals/american-airlines-a321neo-diverts-to-fresno-following-wind-shear-encounter-at-sfo.html",
+      "summary": "A cross-country flight from Philadelphia was forced to abandon its approach to San Francisco International Airport as severe weather and high wind gusts impacted regional operations.",
+      "source": "Aviation by Aarav",
+      "published": "2027-01-01T10:07:40.157565+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2706055989-enhanced_cropped.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Cross-Country American Airlines Flight Forced to Divert to Fresno Due To 49 MPH Gusts At SFO",
+          "url": "https://simpleflying.com/cross-country-american-airlines-flight-forced-divert-fresno-49-mph-gusts-sfo/",
+          "feed_url": "https://simpleflying.com/cross-country-american-airlines-flight-forced-divert-fresno-49-mph-gusts-sfo/",
+          "published": "2027-01-01T00:38:22+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Airbus A220 Economy Seats Offer More Width Than Competing Narrow‑bodies",
+      "slug": "airbus-a220-economy-seats-offer-more-width-than-competing-narrow-bodies",
+      "url": "originals/airbus-a220-economy-seats-offer-more-width-than-competing-narrow-bodies.html",
+      "summary": "A look at how the A220’s five‑across cabin layout and legacy design choices translate into larger personal space for economy passengers, according to Simple Flying.",
+      "source": "Aviation by Aarav",
+      "published": "2027-01-01T10:07:45.439275+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/a220_main_cabin_-43799968340-f91eb8156f82bd8900e3693c6e76acce.jpg",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Why The Airbus A220's Economy Seats Are Naturally Larger Than Other Aircraft In The Market",
+          "url": "https://simpleflying.com/why-airbus-a220-economy-seats-naturally-larger-other-aircraft-market/",
+          "feed_url": "https://simpleflying.com/why-airbus-a220-economy-seats-naturally-larger-other-aircraft-market/",
+          "published": "2027-01-01T00:00:20+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Tracing the Legacy of the United States Air Force's Oldest Active Installations",
+      "slug": "tracing-the-legacy-of-the-united-states-air-force-s-oldest-active-installations",
+      "url": "originals/tracing-the-legacy-of-the-united-states-air-force-s-oldest-active-installations.html",
+      "summary": "An examination of the historical evolution and current strategic functions of Fairchild and Barksdale Air Force Bases.",
+      "source": "Aviation by Aarav",
+      "published": "2027-01-01T10:07:56.885012+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2025/11/strategyairforce.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "The 7 Oldest United States Air Force Bases & Their Strategic Roles",
+          "url": "https://simpleflying.com/the-7-oldest-united-states-air-force-bases-their-strategic-roles/",
+          "feed_url": "https://simpleflying.com/the-7-oldest-united-states-air-force-bases-their-strategic-roles/",
+          "published": "2026-12-31T23:00:21+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Senior Captains at Legacy U.S. Carriers Can Earn $500,000 Amid 2023 Contract Overhaul",
+      "slug": "senior-captains-at-legacy-u-s-carriers-can-earn-500-000-amid-2023-contract-overhau",
+      "url": "originals/senior-captains-at-legacy-u-s-carriers-can-earn-500-000-amid-2023-contract-overhau.html",
+      "summary": "Simple Flying reports that new 2023 labor contracts, combined with a legacy of 2000s concessions and recent industry shocks, have pushed pay for the most senior wide‑body captains at Delta, American and United to the half‑million‑dollar mark.",
+      "source": "Aviation by Aarav",
+      "published": "2027-01-01T10:08:02.262419+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/united-pilot-salary.png",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Senior Captains Earn $500,000 Because Airlines Spent The 2000s Scaring Pilots Away",
+          "url": "https://simpleflying.com/senior-captains-earn-500000-airlines-spent-2000s-scaring-pilots-away/",
+          "feed_url": "https://simpleflying.com/senior-captains-earn-500000-airlines-spent-2000s-scaring-pilots-away/",
+          "published": "2026-12-31T22:00:21+00:00"
+        }
+      ]
+    },
+    {
+      "title": "US Aviation Coalition Challenges Proposed 10% Tariff on Brazilian Aircraft",
+      "slug": "us-aviation-coalition-challenges-proposed-10-tariff-on-brazilian-aircraft",
+      "url": "originals/us-aviation-coalition-challenges-proposed-10-tariff-on-brazilian-aircraft.html",
+      "summary": "Major carriers and industry groups warn that new duties on Embraer jets would increase operational costs and threaten regional connectivity.",
+      "source": "Aviation by Aarav",
+      "published": "2027-01-01T10:08:13.484477+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/NOVA-ENTRADA-EMBRAER-OZIRES-SILVA-480x320.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "US airlines push back against proposed 10% tariff on Brazilian aircraft",
+          "url": "https://www.flightglobal.com/airlines/2026/12/us-airlines-push-back-against-proposed-10-brazilian-aircraft-tariff/",
+          "feed_url": "https://www.flightglobal.com/airlines/2026/12/us-airlines-push-back-against-proposed-10-brazilian-aircraft-tariff/",
+          "published": "2026-12-31T19:18:44+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Turkish Airlines Adjusts Airbus Fleet Strategy with A350-1000 Conversions and Freighter Expansion",
+      "slug": "turkish-airlines-adjusts-airbus-fleet-strategy-with-a350-1000-conversions-and-frei",
+      "url": "originals/turkish-airlines-adjusts-airbus-fleet-strategy-with-a350-1000-conversions-and-frei.html",
+      "summary": "The flag carrier has amended its 2023 strategic fleet plan, opting for larger passenger capacity and increased cargo capabilities.",
+      "source": "Aviation by Aarav",
+      "published": "2027-01-01T10:08:25.264252+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/Turkish-A350-c-Turkish-Airlines-480x313.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "Turkish Airlines switches batch of A350s to -1000 variant and expands A350F order",
+          "url": "https://www.flightglobal.com/fleets/2026/12/turkish-airlines-switches-batch-of-a350s-to-1000-variant-and-expands-a350f-order/",
+          "feed_url": "https://www.flightglobal.com/fleets/2026/12/turkish-airlines-switches-batch-of-a350s-to-1000-variant-and-expands-a350f-order/",
+          "published": "2026-12-31T19:03:15+00:00"
+        }
+      ]
+    },
+    {
+      "title": "US Enacts ROTOR Act Mandating ADS‑B In After 2025 Washington Mid‑Air Collision",
+      "slug": "us-enacts-rotor-act-mandating-ads-b-in-after-2025-washington-mid-air-collision",
+      "url": "originals/us-enacts-rotor-act-mandating-ads-b-in-after-2025-washington-mid-air-collision.html",
+      "summary": "The Rotorcraft Operations Transparency and Oversight Reform Act, signed by President Donald Trump at the end of 2026, requires all aircraft already equipped with ADS‑B Out to install ADS‑B In by 2031, a move aimed at preventing another tragedy like the January 2025 helicopter‑jet crash over the Potomac.",
+      "source": "Aviation by Aarav",
+      "published": "2027-01-01T10:08:30.561852+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/UH-1Ns-over-Washington-DC-480x320.jpg",
+      "category": "Safety",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "ADS-B In requirement signed into US law nearly two years after deadly Potomac River crash",
+          "url": "https://www.flightglobal.com/airlines/2026/12/ads-b-in-requirement-signed-into-us-law-nearly-two-years-after-deadly-potomac-river-crash/",
+          "feed_url": "https://www.flightglobal.com/airlines/2026/12/ads-b-in-requirement-signed-into-us-law-nearly-two-years-after-deadly-potomac-river-crash/",
+          "published": "2026-12-31T16:11:21+00:00"
+        }
+      ]
+    },
+    {
+      "title": "US Legislative Shift Paves Way for Potential Return of Commercial Supersonic Flight",
+      "slug": "us-legislative-shift-paves-way-for-potential-return-of-commercial-supersonic-fligh",
+      "url": "originals/us-legislative-shift-paves-way-for-potential-return-of-commercial-supersonic-fligh.html",
+      "summary": "Following the signing of the Supersonic Aviation Modernization Act, federal regulators are initiating the process to establish noise certification standards for a new era of civil supersonic travel.",
+      "source": "Aviation by Aarav",
+      "published": "2027-01-01T10:08:42.333683+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/NASA-X-59-480x320.jpeg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "US moves step closer to overturning supersonic flight ban",
+          "url": "https://www.flightglobal.com/aerospace/2026/12/us-moves-step-closer-to-overturning-supersonic-flight-ban/",
+          "feed_url": "https://www.flightglobal.com/aerospace/2026/12/us-moves-step-closer-to-overturning-supersonic-flight-ban/",
+          "published": "2026-12-31T14:28:07+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Air Europa and AerCap Form 50:50 Joint Venture to Finance Up to 17 Airbus A350‑900s",
+      "slug": "air-europa-and-aercap-form-50-50-joint-venture-to-finance-up-to-17-airbus-a350-900",
+      "url": "originals/air-europa-and-aercap-form-50-50-joint-venture-to-finance-up-to-17-airbus-a350-900.html",
+      "summary": "Spanish carrier Air Europa will co‑own up to 17 new A350‑900s with lessor AerCap, a financing structure that could bring its first wide‑body delivery forward to 2028, according to FlightGlobal.",
+      "source": "Aviation by Aarav",
+      "published": "2027-01-01T10:08:53.980471+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/Air-Europa-A350-900-480x273.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "Air Europa enters joint venture deal with AerCap to finance 17 A350-900s",
+          "url": "https://www.flightglobal.com/airlines/2026/12/air-europa-enters-joint-venture-deal-with-aercap-to-finance-17-a350-900s/",
+          "feed_url": "https://www.flightglobal.com/airlines/2026/12/air-europa-enters-joint-venture-deal-with-aercap-to-finance-17-a350-900s/",
+          "published": "2026-12-31T10:10:58+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Pentagon Report Highlights Chinese Progress on Sixth-Generation Naval Fighter",
+      "slug": "pentagon-report-highlights-chinese-progress-on-sixth-generation-naval-fighter",
+      "url": "originals/pentagon-report-highlights-chinese-progress-on-sixth-generation-naval-fighter.html",
+      "summary": "The latest Department of War assessment indicates the People's Liberation Army Navy is evaluating a carrier-capable variant of the J-36 prototype.",
+      "source": "Aviation by Aarav",
+      "published": "2027-01-01T10:09:05.799550+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/j-36-480x289.jpg",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "Pentagon says Chinese navy assessing sixth-generation fighter",
+          "url": "https://www.flightglobal.com/fixed-wing/2026/12/pentagon-says-chinese-navy-assessing-sixth-generation-fighter/",
+          "feed_url": "https://www.flightglobal.com/fixed-wing/2026/12/pentagon-says-chinese-navy-assessing-sixth-generation-fighter/",
+          "published": "2026-12-31T03:59:12+00:00"
+        }
+      ]
+    },
+    {
+      "title": "NTSB Chair Hails Bipartisan ROTOR Act as ‘Seismic’ Shift in US Aviation Safety",
+      "slug": "ntsb-chair-hails-bipartisan-rotor-act-as-seismic-shift-in-us-aviation-safety",
+      "url": "originals/ntsb-chair-hails-bipartisan-rotor-act-as-seismic-shift-in-us-aviation-safety.html",
+      "summary": "Following the 2025 Washington mid‑air collision, the National Transportation Safety Board’s Jennifer Homendy praised the pending ROTOR Act for tackling long‑standing safety recommendations, including ADS‑B In adoption and advanced ATC training.",
+      "source": "Aviation by Aarav",
+      "published": "2027-01-01T10:09:08.194528+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/Homendy-at-Wichita-30-Dec-26-c-City-of-Wichita-480x350.jpg",
+      "category": "Safety",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "Homendy lauds ‘seismic’ legislation in aftermath of Washington mid-air collision",
+          "url": "https://www.flightglobal.com/ops-safety/2026/12/homendy-lauds-seismic-legislation-in-aftermath-of-washington-mid-air-collision/",
+          "feed_url": "https://www.flightglobal.com/ops-safety/2026/12/homendy-lauds-seismic-legislation-in-aftermath-of-washington-mid-air-collision/",
+          "published": "2026-12-30T22:16:19+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Shield Conducts Initial Tethered Vertical Engine Tests for X-Bat Uncrewed Jet",
+      "slug": "shield-conducts-initial-tethered-vertical-engine-tests-for-x-bat-uncrewed-jet",
+      "url": "originals/shield-conducts-initial-tethered-vertical-engine-tests-for-x-bat-uncrewed-jet.html",
+      "summary": "The US-based defence start-up has successfully demonstrated vertical separation and reattachment of its X-Bat aircraft using a mobile rail system.",
+      "source": "Aviation by Aarav",
+      "published": "2027-01-01T10:09:19.974382+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/X-Bat-first-tethered-engine-test-480x266.jpg",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "Shield completes first tethered engine test of X-Bat in vertical position",
+          "url": "https://www.flightglobal.com/defence/2026/12/shield-completes-first-tethered-engine-test-of-x-bat-in-vertical-position/",
+          "feed_url": "https://www.flightglobal.com/defence/2026/12/shield-completes-first-tethered-engine-test-of-x-bat-in-vertical-position/",
+          "published": "2026-12-30T19:20:43+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Icelandair Boosts Airbus A321XLR Fleet to 17 Amid Boeing‑Heavy Operations",
+      "slug": "icelandair-boosts-airbus-a321xlr-fleet-to-17-amid-boeing-heavy-operations",
+      "url": "originals/icelandair-boosts-airbus-a321xlr-fleet-to-17-amid-boeing-heavy-operations.html",
+      "summary": "Icelandair has increased its firm A321XLR orders to 17, with first deliveries slated for 2029, marking a strategic shift for the traditionally Boeing‑centric carrier.",
+      "source": "Aviation by Aarav",
+      "published": "2027-01-01T10:09:31.583766+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/a321xlr-icelandair-480x360.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "Icelandair expands A321XLR order as it reshapes Boeing-heavy fleet",
+          "url": "https://www.flightglobal.com/airlines/2026/12/icelandair-expands-a321xlr-order-as-it-reshapes-boeing-heavy-fleet/",
+          "feed_url": "https://www.flightglobal.com/airlines/2026/12/icelandair-expands-a321xlr-order-as-it-reshapes-boeing-heavy-fleet/",
+          "published": "2026-12-30T18:55:14+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Uzbekistan Airways Expands Long-Haul Capacity with First A350-900 Delivery",
+      "slug": "uzbekistan-airways-expands-long-haul-capacity-with-first-a350-900-delivery",
+      "url": "originals/uzbekistan-airways-expands-long-haul-capacity-with-first-a350-900-delivery.html",
+      "summary": "The Tashkent-based flag carrier has integrated its first Airbus A350-900 into its fleet, marking a significant milestone for Central Asian aviation.",
+      "source": "Aviation by Aarav",
+      "published": "2027-01-01T10:09:43.362055+00:00",
+      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/A350-c-Uzbekistan-Airways-480x290.jpeg",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "FlightGlobal",
+          "title": "Uzbekistan Airways enhances long-haul fleet with A350-900 delivery",
+          "url": "https://www.flightglobal.com/fleets/2026/12/uzbekistan-airways-enhances-long-haul-fleet-with-a350-900-delivery/",
+          "feed_url": "https://www.flightglobal.com/fleets/2026/12/uzbekistan-airways-enhances-long-haul-fleet-with-a350-900-delivery/",
+          "published": "2026-12-30T18:48:17+00:00"
+        }
+      ]
+    },
     {
       "title": "Boeing 787‑10 Shows Lowest Reported Cost per Seat‑Hour Among Modern Wide‑Bodies",
       "slug": "boeing-787-10-shows-lowest-reported-cost-per-seat-hour-among-modern-wide-bodies",
@@ -1598,406 +1998,6 @@
           "url": "https://simpleflying.com/qantas-flown-almost-70-years-without-fatal-jet-crash/",
           "feed_url": "https://simpleflying.com/qantas-flown-almost-70-years-without-fatal-jet-crash/",
           "published": "2026-12-24T21:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Vietjet-Branded Carrier Prepares for Australian Domestic Market Entry",
-      "slug": "vietjet-branded-carrier-prepares-for-australian-domestic-market-entry",
-      "url": "originals/vietjet-branded-carrier-prepares-for-australian-domestic-market-entry.html",
-      "summary": "Melbourne-based Cherrie Aviation secures first aircraft ahead of 2027 launch, aiming to disrupt the Qantas and Virgin Australia duopoly.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-25T09:26:25.362338+00:00",
-      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/photo-1-1798094481689-480x327.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "FlightGlobal",
-          "title": "New Vietjet-branded Australian airline prepares to challenge Qantas and Virgin",
-          "url": "https://www.flightglobal.com/airlines/2026/12/new-vietjet-branded-australian-airline-prepares-to-challenge-qantas-and-virgin/",
-          "feed_url": "https://www.flightglobal.com/airlines/2026/12/new-vietjet-branded-australian-airline-prepares-to-challenge-qantas-and-virgin/",
-          "published": "2026-12-24T18:46:40+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Air India to Revive Mumbai as International Hub Amid Pakistan Airspace Ban",
-      "slug": "air-india-to-revive-mumbai-as-international-hub-amid-pakistan-airspace-ban",
-      "url": "originals/air-india-to-revive-mumbai-as-international-hub-amid-pakistan-airspace-ban.html",
-      "summary": "FlightGlobal reports that Air India will expand Mumbai operations, adding new wide‑body aircraft to offset longer Delhi routes caused by Pakistan’s airspace closure, while seeking fresh equity funding.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-25T09:26:27.451548+00:00",
-      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/Boeing-787-8-Dreamliner-1-480x320.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "FlightGlobal",
-          "title": "Air India plans Mumbai hub expansion to mitigate Pakistan airspace restrictions",
-          "url": "https://www.flightglobal.com/airlines/2026/12/air-india-plans-mumbai-hub-expansion-to-mitigate-pakistan-airspace-restrictions/",
-          "feed_url": "https://www.flightglobal.com/airlines/2026/12/air-india-plans-mumbai-hub-expansion-to-mitigate-pakistan-airspace-restrictions/",
-          "published": "2026-12-24T15:57:02+00:00"
-        }
-      ]
-    },
-    {
-      "title": "WestJet Encore Cabin Crew Authorize Strike Action Over Compensation Concerns",
-      "slug": "westjet-encore-cabin-crew-authorize-strike-action-over-compensation-concerns",
-      "url": "originals/westjet-encore-cabin-crew-authorize-strike-action-over-compensation-concerns.html",
-      "summary": "Regional flight attendants vote overwhelmingly in favor of potential walkout, citing low wages and unpaid labor as primary grievances.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-25T09:26:39.547366+00:00",
-      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/231018-westjet-dash-8-q400-view-from-above-while-flying-1600x900-1.jpeg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "FlightGlobal",
-          "title": "WestJet regional cabin crew vote to authorise potential strike over ‘unpaid work’",
-          "url": "https://www.flightglobal.com/airlines/2026/12/westjet-encore-regional-cabin-crew-vote-to-authorise-strike-over-unpaid-work/",
-          "feed_url": "https://www.flightglobal.com/airlines/2026/12/westjet-encore-regional-cabin-crew-vote-to-authorise-strike-over-unpaid-work/",
-          "published": "2026-12-24T13:31:29+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Hybrid Air Vehicles Enters Administration After Failing to Secure £130 Million Funding",
-      "slug": "hybrid-air-vehicles-enters-administration-after-failing-to-secure-130-million-fund",
-      "url": "originals/hybrid-air-vehicles-enters-administration-after-failing-to-secure-130-million-fund.html",
-      "summary": "The Airlander 10 developer collapsed into administration on 23 December 2026, with administrators assessing options for the business and its assets.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-25T09:26:44.682673+00:00",
-      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/HAV-production-site-4-c-Hybrid-Air-Vehicles-480x270.jpg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "FlightGlobal",
-          "title": "Hybrid Air Vehicles collapses after failing to secure additional financing",
-          "url": "https://www.flightglobal.com/aerospace/2026/12/hybrid-air-vehicles-collapses-after-failing-to-secure-additional-financing/",
-          "feed_url": "https://www.flightglobal.com/aerospace/2026/12/hybrid-air-vehicles-collapses-after-failing-to-secure-additional-financing/",
-          "published": "2026-12-24T12:27:11+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Research Institutes of Sweden Unveils Mobile Drone Testing Laboratory",
-      "slug": "research-institutes-of-sweden-unveils-mobile-drone-testing-laboratory",
-      "url": "originals/research-institutes-of-sweden-unveils-mobile-drone-testing-laboratory.html",
-      "summary": "The new initiative aims to accelerate European defence innovation by providing on-site verification for autonomous systems.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-25T09:26:58.487187+00:00",
-      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/unnamed-1-2-480x270.jpg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "FlightGlobal",
-          "title": "Sweden’s RISE launches mobile drone test lab to strengthen European defence",
-          "url": "https://www.flightglobal.com/defence/2026/12/swedens-rise-launches-mobile-drone-test-lab-to-strengthen-european-defence/",
-          "feed_url": "https://www.flightglobal.com/defence/2026/12/swedens-rise-launches-mobile-drone-test-lab-to-strengthen-european-defence/",
-          "published": "2026-12-24T11:28:04+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Aeralis IP Sale Nears Completion as Confidential Exclusivity Deal Nears Expiry",
-      "slug": "aeralis-ip-sale-nears-completion-as-confidential-exclusivity-deal-nears-expiry",
-      "url": "originals/aeralis-ip-sale-nears-completion-as-confidential-exclusivity-deal-nears-expiry.html",
-      "summary": "FlightGlobal reports that the insolvent modular jet designer Aeralis is in the final stages of an exclusive negotiation for its intellectual property, with a £25,000 exclusivity fee paid and a deadline in January 2027, while potential buyers remain undisclosed.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-25T09:27:01.266196+00:00",
-      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/Aeralis-Reds-c-Aeralis-480x293.jpeg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "FlightGlobal",
-          "title": "Sale of Aeralis IP edges closer as ‘exclusivity arrangement’ nears end",
-          "url": "https://www.flightglobal.com/defence/2026/12/sale-of-aeralis-ip-edges-closer-as-exclusivity-arrangement-nears-end/",
-          "feed_url": "https://www.flightglobal.com/defence/2026/12/sale-of-aeralis-ip-edges-closer-as-exclusivity-arrangement-nears-end/",
-          "published": "2026-12-24T11:24:29+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Rocket Lab Finalizes Iridium Acquisition, Plans In-House Constellation Replenishment",
-      "slug": "rocket-lab-finalizes-iridium-acquisition-plans-in-house-constellation-replenishmen",
-      "url": "originals/rocket-lab-finalizes-iridium-acquisition-plans-in-house-constellation-replenishmen.html",
-      "summary": "The space technology firm has completed its $8 billion takeover of Iridium Communications ahead of schedule, aiming to utilize its upcoming Neutron launch vehicle for future satellite deployment.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-25T09:27:42.991157+00:00",
-      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/Neutron-c-Rocket-Lab-480x330.jpg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "FlightGlobal",
-          "title": "Rocket Lab expects to replenish newly-acquired Iridium’s satellites with Neutron launches",
-          "url": "https://www.flightglobal.com/space/2026/12/rocket-lab-expects-to-replenish-newly-acquired-iridiums-satellites-with-neutron-launches/",
-          "feed_url": "https://www.flightglobal.com/space/2026/12/rocket-lab-expects-to-replenish-newly-acquired-iridiums-satellites-with-neutron-launches/",
-          "published": "2026-12-24T09:43:43+00:00"
-        }
-      ]
-    },
-    {
-      "title": "US Ambassador Criticises Belgium’s Caretaker Government Over Delayed F‑35A Top‑Up",
-      "slug": "us-ambassador-criticises-belgium-s-caretaker-government-over-delayed-f-35a-top-up",
-      "url": "originals/us-ambassador-criticises-belgium-s-caretaker-government-over-delayed-f-35a-top-up.html",
-      "summary": "FlightGlobal reports that a diplomatic row has emerged after Belgium’s caretaker administration postponed a 11‑aircraft F‑35A order, prompting US Ambassador Bill White to publicly pressure Brussels to approve the purchase.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-25T09:27:45.100250+00:00",
-      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/976193617_1186256094268459_7126030407179091849_n-480x320.jpg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "FlightGlobal",
-          "title": "US diplomat hits out at Belgium for F-35A order delay",
-          "url": "https://www.flightglobal.com/defence/2026/12/us-diplomat-hits-out-at-belgium-for-f-35a-order-delay/",
-          "feed_url": "https://www.flightglobal.com/defence/2026/12/us-diplomat-hits-out-at-belgium-for-f-35a-order-delay/",
-          "published": "2026-12-24T04:28:48+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Alaska Airlines Seeks Transatlantic Joint Venture Membership with American to Challenge Delta",
-      "slug": "alaska-airlines-seeks-transatlantic-joint-venture-membership-with-american-to-chal",
-      "url": "originals/alaska-airlines-seeks-transatlantic-joint-venture-membership-with-american-to-chal.html",
-      "summary": "FlightGlobal reports Alaska’s application to join American’s Atlantic partnership could unlock up to four new Europe routes, but details remain confidential and unverified by other outlets.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-25T09:27:47.265145+00:00",
-      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-1.59.35-pm-480x259.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "FlightGlobal",
-          "title": "Alaska hopes to take on Delta by joining American’s transatlantic joint venture",
-          "url": "https://www.flightglobal.com/airlines/2026/12/alaska-plans-four-new-european-routes-under-american-joint-venture/",
-          "feed_url": "https://www.flightglobal.com/airlines/2026/12/alaska-plans-four-new-european-routes-under-american-joint-venture/",
-          "published": "2026-12-23T19:51:52+00:00"
-        }
-      ]
-    },
-    {
-      "title": "American Airlines Offers Up to $8,000 to Volunteers on Oversold Dallas‑Shanghai Flight",
-      "slug": "american-airlines-offers-up-to-8-000-to-volunteers-on-oversold-dallas-shanghai-fli",
-      "url": "originals/american-airlines-offers-up-to-8-000-to-volunteers-on-oversold-dallas-shanghai-fli.html",
-      "summary": "Around 50 passengers on American Airlines Flight AA127 relinquished their seats after the carrier raised voluntary‑bump compensation to $8,000, but the promised re‑booking suffered a 24‑hour delay and a fuel stop in Los Angeles.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-24T09:12:49.486131+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/american-airlines-boeing-787-9-close-up-from-the-front.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "50 American Airlines Passengers Give Up Seats On Shanghai Flight After Offers Hit $8,000",
-          "url": "https://simpleflying.com/american-airlines-50-passengers-seats-shanghai-flight-8000/",
-          "feed_url": "https://simpleflying.com/american-airlines-50-passengers-seats-shanghai-flight-8000/",
-          "published": "2026-12-24T09:09:36+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Italy Secures Six Airbus A330 MRTT Tankers in $1.5 Billion Deal",
-      "slug": "italy-secures-six-airbus-a330-mrtt-tankers-in-1-5-billion-deal",
-      "url": "originals/italy-secures-six-airbus-a330-mrtt-tankers-in-1-5-billion-deal.html",
-      "summary": "The Italian Air Force selects the Airbus A330 Multi‑Role Tanker Transport, citing greater fuel capacity and payload over the previously considered Boeing KC‑46A.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-24T09:12:51.954997+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797923592563.png",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "How The Airbus A330's 245,000-Lb Fuel Capacity Sells As A Successful Military Jet",
-          "url": "https://simpleflying.com/how-airbus-a330-245000-lb-fuel-capacity-sells-successful-military-jet/",
-          "feed_url": "https://simpleflying.com/how-airbus-a330-245000-lb-fuel-capacity-sells-successful-military-jet/",
-          "published": "2026-12-24T09:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "C-130 Hercules Celebrates Over Seven Decades of Continuous Production",
-      "slug": "c-130-hercules-celebrates-over-seven-decades-of-continuous-production",
-      "url": "originals/c-130-hercules-celebrates-over-seven-decades-of-continuous-production.html",
-      "summary": "The Lockheed Martin airlifter reaches a 72‑year milestone, underscoring its adaptability and cost‑effectiveness for military airlift missions.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-24T09:12:54.189347+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797668008470.png",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "How Long Has The C-130 Hercules Been In Production?",
-          "url": "https://simpleflying.com/how-long-c-130-hercules-production/",
-          "feed_url": "https://simpleflying.com/how-long-c-130-hercules-production/",
-          "published": "2026-12-24T06:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Airbus Advances Software-Defined Aircraft Program with A350-1000 Demonstrator",
-      "slug": "airbus-advances-software-defined-aircraft-program-with-a350-1000-demonstrator",
-      "url": "originals/airbus-advances-software-defined-aircraft-program-with-a350-1000-demonstrator.html",
-      "summary": "The manufacturer is utilizing a specialized A350 testbed to integrate advanced AI algorithms, aiming to augment pilot capabilities and streamline complex flight operations.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-24T09:13:07.291351+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/07/a350-demonstrator.jpg",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "The Airbus A350 Demonstrator That Could Make Ground-Based Landing Systems Obsolete",
-          "url": "https://simpleflying.com/airbus-a350-demonstrator-ground-based-landing-systems-obsolete/",
-          "feed_url": "https://simpleflying.com/airbus-a350-demonstrator-ground-based-landing-systems-obsolete/",
-          "published": "2026-12-24T05:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "US WWII Aircraft Wreckage Unearthed on Yap Island Highlights Forgotten Pacific Campaign",
-      "slug": "us-wwii-aircraft-wreckage-unearthed-on-yap-island-highlights-forgotten-pacific-cam",
-      "url": "originals/us-wwii-aircraft-wreckage-unearthed-on-yap-island-highlights-forgotten-pacific-cam.html",
-      "summary": "A recent on‑site survey on Yap in Micronesia uncovered remnants of American fighters and bombers, offering a tangible link to the island’s role in the U.S. island‑hopping strategy of 1944‑45.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-24T09:13:10.238145+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/wreck-of-american-corsair.jpeg",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "I Found The Remains Of American WWII Aircraft On A Remote Pacific Island",
-          "url": "https://simpleflying.com/remains-of-american-wwii-aircraft-on-a-remote-pacific-island/",
-          "feed_url": "https://simpleflying.com/remains-of-american-wwii-aircraft-on-a-remote-pacific-island/",
-          "published": "2026-12-24T00:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Boeing 797 Concept: Evaluating a Clean-Sheet Future Beyond the 777X",
-      "slug": "boeing-797-concept-evaluating-a-clean-sheet-future-beyond-the-777x",
-      "url": "originals/boeing-797-concept-evaluating-a-clean-sheet-future-beyond-the-777x.html",
-      "summary": "As Boeing navigates the challenges of its current widebody production, industry analysis suggests the conceptual 797 aims to redefine mid-market efficiency through a clean-sheet design approach.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-24T09:13:32.186395+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797924530032.png",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "The Advancements The Boeing 797 Could Have Over The 777X",
-          "url": "https://simpleflying.com/advancements-boeing-797-have-over-777x/",
-          "feed_url": "https://simpleflying.com/advancements-boeing-797-have-over-777x/",
-          "published": "2026-12-23T22:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "JetBlue Announces Holiday Attendance Lottery for Employees",
-      "slug": "jetblue-announces-holiday-attendance-lottery-for-employees",
-      "url": "originals/jetblue-announces-holiday-attendance-lottery-for-employees.html",
-      "summary": "The New York‑based carrier is reportedly offering a $250,000 lottery that rewards perfect attendance over the Christmas‑New Year period, alongside other incentives such as double pay and companion travel.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-24T09:13:34.512791+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/03/img_2298.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "JetBlue Will Reportedly Give 25 Employees $10,000 For Not Missing A Shift Over The Holidays",
-          "url": "https://simpleflying.com/jetblue-reportedly-give-25-employees-10000-not-missing-shift-holidays/",
-          "feed_url": "https://simpleflying.com/jetblue-reportedly-give-25-employees-10000-not-missing-shift-holidays/",
-          "published": "2026-12-23T21:43:29+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Digital Tracking Platforms Prepare for Annual Santa Claus Flight Monitoring",
-      "slug": "digital-tracking-platforms-prepare-for-annual-santa-claus-flight-monitoring",
-      "url": "originals/digital-tracking-platforms-prepare-for-annual-santa-claus-flight-monitoring.html",
-      "summary": "Aviation enthusiasts can monitor the progress of the SANTA-1 sleigh via real-time flight tracking technology this Christmas Eve.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-24T09:13:46.582297+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/how-to-track-santa-feature-image.jpg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "How To Track Santa Live On Christmas Eve 2026 With A Real Flight Tracker",
-          "url": "https://simpleflying.com/how-to-track-santa-live-flight-tracker/",
-          "feed_url": "https://simpleflying.com/how-to-track-santa-live-flight-tracker/",
-          "published": "2026-12-23T21:30:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Finnish Air Force Shoots Down Unidentified Object Over Central Finland",
-      "slug": "finnish-air-force-shoots-down-unidentified-object-over-central-finland",
-      "url": "originals/finnish-air-force-shoots-down-unidentified-object-over-central-finland.html",
-      "summary": "A Finnish F/A‑18 Hornet intercepted and destroyed an unknown aerial target that entered NATO airspace from Russia, marking the first use of lethal force in Finnish skies since World War II, according to Simple Flying.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-24T09:13:48.833271+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/ilmav-hn-kalustokuvagalleria-soihdutus-202206-tuuliakujanpa-a.jpg",
-      "category": "Safety",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "F/A-18 Hornet Shoots Down Object That Crossed Into NATO Airspace From Russia",
-          "url": "https://simpleflying.com/fa-18-shoots-down-object-crossed-into-nato-airspace-russia/",
-          "feed_url": "https://simpleflying.com/fa-18-shoots-down-object-crossed-into-nato-airspace-russia/",
-          "published": "2026-12-23T20:33:08+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Delta Air Lines Adjusts Holiday Schedule with 68 Route Suspensions on Christmas Day",
-      "slug": "delta-air-lines-adjusts-holiday-schedule-with-68-route-suspensions-on-christmas-da",
-      "url": "originals/delta-air-lines-adjusts-holiday-schedule-with-68-route-suspensions-on-christmas-da.html",
-      "summary": "The carrier is scaling back operations significantly for the holiday, citing reduced demand compared to standard weekly schedules.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-24T09:14:00.848531+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/118-delta-air-lines-airbus-a330-200-markus-mainka-_-shutterstock.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Delta Air Lines Cuts 68 Routes For Christmas Day: Check The Map Now",
-          "url": "https://simpleflying.com/delta-air-lines-cuts-68-routes-for-christmas-day-check-the-map-now/",
-          "feed_url": "https://simpleflying.com/delta-air-lines-cuts-68-routes-for-christmas-day-check-the-map-now/",
-          "published": "2026-12-23T20:06:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Ethiopian Airlines Leverages Fifth‑Freedom Rights to Expand Africa’s Air Connectivity – A Passenger’s Perspective",
-      "slug": "ethiopian-airlines-leverages-fifth-freedom-rights-to-expand-africa-s-air-connectiv",
-      "url": "originals/ethiopian-airlines-leverages-fifth-freedom-rights-to-expand-africa-s-air-connectiv.html",
-      "summary": "A recent travel account details how Ethiopian Airlines uses fifth‑freedom routes and a modern fleet to serve as a key hub for sub‑Saharan Africa, while also highlighting operational quirks observed by a passenger in 2025.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-23T09:00:44.203636+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2193478961.jpeg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "A 5th Freedom Boeing 787, 737 MAX & Dash 8: My Adventure Flying With Ethiopian Airlines",
-          "url": "https://simpleflying.com/send-to-sumit-for-title-and-image-ethiopian-airlines-review/",
-          "feed_url": "https://simpleflying.com/send-to-sumit-for-title-and-image-ethiopian-airlines-review/",
-          "published": "2026-12-23T09:00:17+00:00"
         }
       ]
     }
