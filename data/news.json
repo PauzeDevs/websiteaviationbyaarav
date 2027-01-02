@@ -1,204 +1,104 @@
 {
-  "updated": "2027-01-01T10:06:17.487552+00:00",
+  "updated": "2027-01-02T09:30:26.223363+00:00",
   "articles": [
     {
-      "title": "McDonnell Douglas Built Over 2,400 DC-9 Family Jets Before Boeing Took Over",
-      "slug": "mcdonnell-douglas-built-over-2-400-dc-9-family-jets-before-boeing-took-over",
-      "url": "https://simpleflying.com/mcdonnell-douglas-built-2400-dc-9-family-jets-before-boeing-took-over/",
-      "summary": "The production history of the DC-9 and how it preservered for over 40 years until the last one rolled off the line.",
+      "title": "Why The Boeing 737's Flat-Bottomed Engines Exist",
+      "slug": "why-the-boeing-737-s-flat-bottomed-engines-exist",
+      "url": "https://simpleflying.com/why-boeing-737-flat-bottomed-engines-exist/",
+      "summary": "How design decisions made six decades ago still shape the 737 today.",
       "source": "Simple Flying",
-      "published": "2027-01-01T09:00:20+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1798128445990-bbdec0539c4ea71f9648750f59fd30a2.jpg",
+      "published": "2027-01-02T09:00:20+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1798152297370-af3aaa3e26674001c94e982eb97e380a.png",
       "category": "Aircraft"
     },
     {
-      "title": "3 US Regional Jets Flew 53 Times Each In A Single Week: We Tracked Where They Went",
-      "slug": "3-us-regional-jets-flew-53-times-each-in-a-single-week-we-tracked-where-they-went",
-      "url": "https://simpleflying.com/3-us-regional-jets-53-flights-single-week/",
-      "summary": "Regional aircraft are at the very heart of US domestic aviation.",
+      "title": "5 Hours To Nowhere: United Flight To Tel Aviv U-Turns Over Atlantic After Strikes On Iran",
+      "slug": "5-hours-to-nowhere-united-flight-to-tel-aviv-u-turns-over-atlantic-after-strikes-on-iran",
+      "url": "https://simpleflying.com/united-airlines-flight-newark-tel-aviv-u-turn-strikes-iran/",
+      "summary": "Israel’s airspace notice took effect just over two hours after departure.",
       "source": "Simple Flying",
-      "published": "2027-01-01T06:00:20+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_4280048013-1-0b231c83dab2510e6caad818085b262b.jpg",
+      "published": "2027-01-02T07:36:24+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2027/01/united-airlines-boeing-787-close-up-4ec928d2c17497f777a0d7f5a66d164d.jpg",
+      "category": "Airlines"
+    },
+    {
+      "title": "We Tracked The US Air Force's C-17 Globemasters For A Week: The Busiest Base Wasn't In America",
+      "slug": "we-tracked-the-us-air-force-s-c-17-globemasters-for-a-week-the-busiest-base-wasn-t-in-amer",
+      "url": "https://simpleflying.com/us-air-force-c-17-tracked-week-where-they-went/",
+      "summary": "The aircraft spent a lot of time across the Atlantic.",
+      "source": "Simple Flying",
+      "published": "2027-01-02T06:00:20+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2027/01/20190327_c-17_globemaster_tail_10-0218_kadena_ab-12-60ec67bcd0c12f051e9b8a3f6a909992.jpg",
       "category": "Aircraft"
     },
     {
-      "title": "The Rolls-Royce Engine Fix That Saves Airlines $450,000 Per Aircraft Every Year",
-      "slug": "the-rolls-royce-engine-fix-that-saves-airlines-450-000-per-aircraft-every-year",
-      "url": "https://simpleflying.com/rolls-royce-engine-fix-saves-airlines-year/",
-      "summary": "Rolls-Royce engines have had their fair share of issues and controversy over recent years. Now, the manufacturer has regained the trust of customers.",
+      "title": "Southwest Airlines Flyer Praises CEO After Cold Email, But Still Faults “Lack Of Empathy\"",
+      "slug": "southwest-airlines-flyer-praises-ceo-after-cold-email-but-still-faults-lack-of-empathy",
+      "url": "https://simpleflying.com/southwest-airlines-flyer-praises-ceo-cold-email-still-faults-lack-empathy/",
+      "summary": "Southwest has made amends with the passenger, but he still intends to raise concerns with senior management.",
       "source": "Simple Flying",
-      "published": "2027-01-01T03:00:31+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/08/rolls-royce-engine.jpg",
+      "published": "2027-01-02T02:40:03+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/10/southwest-airlines-boeing-737-max-8-1.jpg",
+      "category": "Airlines"
+    },
+    {
+      "title": "Where Did Delta Air Lines' Boeing 747s Come From?",
+      "slug": "where-did-delta-air-lines-boeing-747s-come-from",
+      "url": "https://simpleflying.com/where-delta-air-lines-boeing-747s-came-from/",
+      "summary": "Delta Air Lines retired the Boeing 747 for good in December 2017.",
+      "source": "Simple Flying",
+      "published": "2027-01-02T02:00:20+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/08/hub-delta-air-lines.jpg",
       "category": "Aircraft"
     },
     {
-      "title": "Airbus Wants To Stop Delivering Nearly 40% Of Jets In The Last 3 Months Of The Year, Report Finds",
-      "slug": "airbus-wants-to-stop-delivering-nearly-40-of-jets-in-the-last-3-months-of-the-year-report-",
-      "url": "https://simpleflying.com/airbus-wants-stop-delivering-neary-40-percent-jets-last-3-months-year-report/",
-      "summary": "After another winter scramble, Airbus rethinks its strategy for 2027 and beyond.",
+      "title": "7 United Airlines Washington Dulles Routes With No Other DC-Area Nonstop, From Daily Toulouse To Seasonal Nice",
+      "slug": "7-united-airlines-washington-dulles-routes-with-no-other-dc-area-nonstop-from-daily-toulou",
+      "url": "https://simpleflying.com/7-united-airlines-washington-dulles-routes-no-other-dc-area-nonstop-daily-toulouse-seasonal-nice/",
+      "summary": "The new services give Washington travelers more direct access to Europe, Africa, and the Caribbean while strengthening United’s international hub.",
       "source": "Simple Flying",
-      "published": "2027-01-01T02:05:20+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/a350-family-on-ground-at-m81_ai-pho-0529-029-7417a3beb90f8d64d19a8e1f66916724.jpg",
-      "category": "Aircraft"
+      "published": "2027-01-02T02:00:20+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/gemini_generated_image_7adcae9520f3db16-enhanced-1798742442753-1-42c00d02a0e479f4386cb3b6ffcd691d.jpg",
+      "category": "Airlines"
     },
     {
-      "title": "Why The Same Emirates Airbus A380 Business Class Seat Can Cost $2,500 Or $10,000 Depending On When You Book",
-      "slug": "why-the-same-emirates-airbus-a380-business-class-seat-can-cost-2-500-or-10-000-depending-o",
-      "url": "https://simpleflying.com/why-same-emirates-airbus-a380-business-class-seat-cost-2500-10000-depending-book/",
-      "summary": "The answer largely comes down to the pricing strategy the airline uses.",
+      "title": "The Thunderbirds Fly F-16s Just 18 Inches Apart In Their Tightest Formation",
+      "slug": "the-thunderbirds-fly-f-16s-just-18-inches-apart-in-their-tightest-formation",
+      "url": "https://simpleflying.com/thunderbirds-fly-f-16s-18-inches-apart-tightest-formation/",
+      "summary": "How four fighter jets can yank and bank in perfect unison at 500 mph.",
       "source": "Simple Flying",
-      "published": "2027-01-01T02:00:20+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/11/emirates-a380-business-class-seating-comfy-mattress-720x1080-1.png",
-      "category": "Aircraft"
-    },
-    {
-      "title": "Is It True That The F-35 Program Will Cost Over $2 Trillion Across Its Lifetime?",
-      "slug": "is-it-true-that-the-f-35-program-will-cost-over-2-trillion-across-its-lifetime",
-      "url": "https://simpleflying.com/true-f-35-program-cost-over-2-trillion-across-lifetime/",
-      "summary": "The F-35's $2 trillion price tag has fallen. But the Pentagon's latest figures reveal a more complicated story about the fighter's true cost.",
-      "source": "Simple Flying",
-      "published": "2027-01-01T01:00:21+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1798513254054-834a6e98560fadcd5bd3ac7fda3d8f66.png",
+      "published": "2027-01-02T01:00:20+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1798511506894.png",
       "category": "Industry"
     },
     {
-      "title": "Cross-Country American Airlines Flight Forced to Divert to Fresno Due To 49 MPH Gusts At SFO",
-      "slug": "cross-country-american-airlines-flight-forced-to-divert-to-fresno-due-to-49-mph-gusts-at-s",
-      "url": "https://simpleflying.com/cross-country-american-airlines-flight-forced-divert-fresno-49-mph-gusts-sfo/",
-      "summary": "A wind-shear warning sent the A321neo climbing from 1,000 feet as heavy rain and restricted visibility battered SFO.",
+      "title": "$230 Million: Newark Liberty’s Transformation Advances With Approval Of New Terminal B Plans",
+      "slug": "230-million-newark-liberty-s-transformation-advances-with-approval-of-new-terminal-b-plans",
+      "url": "https://simpleflying.com/newark-liberty-transformation-advances-approval-new-terminal-b-plans/",
+      "summary": "The Port Authority has approved funding to design a new international terminal, but there's no opening date or total cost yet.",
       "source": "Simple Flying",
-      "published": "2027-01-01T00:38:22+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2706055989-enhanced_cropped.jpg",
-      "category": "Airlines"
-    },
-    {
-      "title": "Why The Airbus A220's Economy Seats Are Naturally Larger Than Other Aircraft In The Market",
-      "slug": "why-the-airbus-a220-s-economy-seats-are-naturally-larger-than-other-aircraft-in-the-market",
-      "url": "https://simpleflying.com/why-airbus-a220-economy-seats-naturally-larger-other-aircraft-market/",
-      "summary": "Fewer seats per row offers an advantage.",
-      "source": "Simple Flying",
-      "published": "2027-01-01T00:00:20+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/a220_main_cabin_-43799968340-f91eb8156f82bd8900e3693c6e76acce.jpg",
-      "category": "Aircraft"
-    },
-    {
-      "title": "The 7 Oldest United States Air Force Bases & Their Strategic Roles",
-      "slug": "the-7-oldest-united-states-air-force-bases-their-strategic-roles",
-      "url": "https://simpleflying.com/the-7-oldest-united-states-air-force-bases-their-strategic-roles/",
-      "summary": "Discover the rich history and vital roles of the USAF's oldest active bases.",
-      "source": "Simple Flying",
-      "published": "2026-12-31T23:00:21+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2025/11/strategyairforce.jpg",
+      "published": "2027-01-02T00:26:08+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2027/01/image_cropped-d32734beddbf503db7e970eb3f3a1508.jpg",
       "category": "Industry"
     },
     {
-      "title": "Senior Captains Earn $500,000 Because Airlines Spent The 2000s Scaring Pilots Away",
-      "slug": "senior-captains-earn-500-000-because-airlines-spent-the-2000s-scaring-pilots-away",
-      "url": "https://simpleflying.com/senior-captains-earn-500000-airlines-spent-2000s-scaring-pilots-away/",
-      "summary": "Delta, American, and United captains can reach $500,000, but the 2023 contracts did more than the 2000s concessions to lift pay to that level.",
+      "title": "In Its 38-Year History, This Airline's Flight Attendants Performed Magic Tricks Onboard: Now It Doesn't Exist",
+      "slug": "in-its-38-year-history-this-airline-s-flight-attendants-performed-magic-tricks-onboard-now",
+      "url": "https://simpleflying.com/38-year-history-airline-flight-attendants-magic-tricks-onboard-now-doesnt-exist/",
+      "summary": "A remarkable airline indeed.",
       "source": "Simple Flying",
-      "published": "2026-12-31T22:00:21+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/united-pilot-salary.png",
+      "published": "2027-01-02T00:00:20+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797667822147.png",
       "category": "Airlines"
     },
     {
-      "title": "US airlines push back against proposed 10% tariff on Brazilian aircraft",
-      "slug": "us-airlines-push-back-against-proposed-10-tariff-on-brazilian-aircraft",
-      "url": "https://www.flightglobal.com/airlines/2026/12/us-airlines-push-back-against-proposed-10-brazilian-aircraft-tariff/",
-      "summary": "US aviation industry representatives argue that the proposed tariff would undermine domestic aerospace interests rather than advance Washington’s trade objectives. US carriers are pushing back against a proposed 10% tariff on aircraft imports from Brazil, warning that the measure would harm the US aerospace industry and increase costs for carriers reliant on Embraer jets. In… The post US airlines push back against proposed 10% tariff on Brazilian aircraft first appeared on FlightGlobal .",
-      "source": "FlightGlobal",
-      "published": "2026-12-31T19:18:44+00:00",
-      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/NOVA-ENTRADA-EMBRAER-OZIRES-SILVA-480x320.jpg",
-      "category": "Aircraft"
-    },
-    {
-      "title": "Turkish Airlines switches batch of A350s to -1000 variant and expands A350F order",
-      "slug": "turkish-airlines-switches-batch-of-a350s-to-1000-variant-and-expands-a350f-order",
-      "url": "https://www.flightglobal.com/fleets/2026/12/turkish-airlines-switches-batch-of-a350s-to-1000-variant-and-expands-a350f-order/",
-      "summary": "Flag-carrier unveils amendment of 2023 plan involving hundreds of firm and optioned jets. Turkish Airlines is converting orders for 25 A350-900s to the larger -1000 and expanding its agreement for A350 freighters. The carrier says its board authorised changes on 17 December to a strategic fleet plan unveiled in late 2023. Along with the conversion… The post Turkish Airlines switches batch of A350s to -1000 variant and expands A350F order first appeared on FlightGlobal .",
-      "source": "FlightGlobal",
-      "published": "2026-12-31T19:03:15+00:00",
-      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/Turkish-A350-c-Turkish-Airlines-480x313.jpg",
-      "category": "Aircraft"
-    },
-    {
-      "title": "ADS-B In requirement signed into US law nearly two years after deadly Potomac River crash",
-      "slug": "ads-b-in-requirement-signed-into-us-law-nearly-two-years-after-deadly-potomac-river-crash",
-      "url": "https://www.flightglobal.com/airlines/2026/12/ads-b-in-requirement-signed-into-us-law-nearly-two-years-after-deadly-potomac-river-crash/",
-      "summary": "The ROTOR Act received bipartisan support in Congress after a lack of situational awareness led a US military helicopter to collide with a commercial passenger jet on approach to Reagan Washington National airport in 2025. Nearly two years after 67 people were killed in a deadly collision over Washington, DC, the US government has enacted… The post ADS-B In requirement signed into US law nearly two years after deadly Potomac River crash first appeared on FlightGlobal .",
-      "source": "FlightGlobal",
-      "published": "2026-12-31T16:11:21+00:00",
-      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/UH-1Ns-over-Washington-DC-480x320.jpg",
-      "category": "Safety"
-    },
-    {
-      "title": "US moves step closer to overturning supersonic flight ban",
-      "slug": "us-moves-step-closer-to-overturning-supersonic-flight-ban",
-      "url": "https://www.flightglobal.com/aerospace/2026/12/us-moves-step-closer-to-overturning-supersonic-flight-ban/",
-      "summary": "Transportation secretary to propose rule on ‘acceptable’ take-off and landing noise standards in early 2027, after signing of new legislation by President Trump. Regulators at the US Federal Aviation Administration aim to publish a final rule within two years to establish a noise-based certification standard for civil supersonic aircraft. The move comes after President Donald… The post US moves step closer to overturning supersonic flight ban first appeared on FlightGlobal .",
-      "source": "FlightGlobal",
-      "published": "2026-12-31T14:28:07+00:00",
-      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/NASA-X-59-480x320.jpeg",
-      "category": "Aircraft"
-    },
-    {
-      "title": "Air Europa enters joint venture deal with AerCap to finance 17 A350-900s",
-      "slug": "air-europa-enters-joint-venture-deal-with-aercap-to-finance-17-a350-900s",
-      "url": "https://www.flightglobal.com/airlines/2026/12/air-europa-enters-joint-venture-deal-with-aercap-to-finance-17-a350-900s/",
-      "summary": "Agreement enables Spanish carrier to secure earlier delivery date for first A350s and part-own almost half of its incoming Airbus widebodies. Air Europa and lessor AerCap have agreed to establish a joint venture through which each party will own 50% of up to 17 Airbus A350-900s destined for the Spanish carrier. The 50:50 venture, which… The post Air Europa enters joint venture deal with AerCap to finance 17 A350-900s first appeared on FlightGlobal .",
-      "source": "FlightGlobal",
-      "published": "2026-12-31T10:10:58+00:00",
-      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/Air-Europa-A350-900-480x273.jpg",
-      "category": "Aircraft"
-    },
-    {
-      "title": "Pentagon says Chinese navy assessing sixth-generation fighter",
-      "slug": "pentagon-says-chinese-navy-assessing-sixth-generation-fighter",
-      "url": "https://www.flightglobal.com/fixed-wing/2026/12/pentagon-says-chinese-navy-assessing-sixth-generation-fighter/",
-      "summary": "The Pentagon’s latest report on China offers insights into some Chinese capabilities, but falls short in key areas. The latest Department of War report on China offers some details about “sixth generation” fighter developments and the Xian H-6N bomber but fails to provide updates on other Chinese capabilities. The 2026 China Military Power report, released… The post Pentagon says Chinese navy assessing sixth-generation fighter first appeared on FlightGlobal .",
-      "source": "FlightGlobal",
-      "published": "2026-12-31T03:59:12+00:00",
-      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/j-36-480x289.jpg",
-      "category": "Airlines"
-    },
-    {
-      "title": "Homendy lauds ‘seismic’ legislation in aftermath of Washington mid-air collision",
-      "slug": "homendy-lauds-seismic-legislation-in-aftermath-of-washington-mid-air-collision",
-      "url": "https://www.flightglobal.com/ops-safety/2026/12/homendy-lauds-seismic-legislation-in-aftermath-of-washington-mid-air-collision/",
-      "summary": "NTSB chair compares impact of bipartisan ROTOR Act to creation of FAA. National Transportation Safety Board chair Jennifer Homendy has described as “seismic” the passage by Congress of legislation addressing multiple recommendations made in the aftermath of the Washington mid-air collision nearly two years ago. The bipartisan ROTOR Act is awaiting presidential approval. Speaking at… The post Homendy lauds ‘seismic’ legislation in aftermath of Washington mid-air collision first appeared on FlightGlobal .",
-      "source": "FlightGlobal",
-      "published": "2026-12-30T22:16:19+00:00",
-      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/Homendy-at-Wichita-30-Dec-26-c-City-of-Wichita-480x350.jpg",
-      "category": "Safety"
-    },
-    {
-      "title": "Shield completes first tethered engine test of X-Bat in vertical position",
-      "slug": "shield-completes-first-tethered-engine-test-of-x-bat-in-vertical-position",
-      "url": "https://www.flightglobal.com/defence/2026/12/shield-completes-first-tethered-engine-test-of-x-bat-in-vertical-position/",
-      "summary": "The revolutionary uncrewed jet will launch and recover vertically using a mobile rail system. US defence start-up Shield (formerly Shield AI) has logged its first tethered engine ignition of the new X-Bat uncrewed fighter jet. The test event at Shield’s facility in Newton, Kansas, focused on assessing the vertical take-off and landing-capable X-Bat in its… The post Shield completes first tethered engine test of X-Bat in vertical position first appeared on FlightGlobal .",
-      "source": "FlightGlobal",
-      "published": "2026-12-30T19:20:43+00:00",
-      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/X-Bat-first-tethered-engine-test-480x266.jpg",
-      "category": "Aircraft"
-    },
-    {
-      "title": "Icelandair expands A321XLR order as it reshapes Boeing-heavy fleet",
-      "slug": "icelandair-expands-a321xlr-order-as-it-reshapes-boeing-heavy-fleet",
-      "url": "https://www.flightglobal.com/airlines/2026/12/icelandair-expands-a321xlr-order-as-it-reshapes-boeing-heavy-fleet/",
-      "summary": "The airline now has 17 firm orders for the extra-long-range narrowbody. Icelandair has firmed orders for four more Airbus A321XLRs as part of the predominantly Boeing operator’s long-term strategy to renew its fleet and expand its network. Announced on 30 December, the additional orders bring the carrier’s total firm commitments for the XLR to 17.… The post Icelandair expands A321XLR order as it reshapes Boeing-heavy fleet first appeared on FlightGlobal .",
-      "source": "FlightGlobal",
-      "published": "2026-12-30T18:55:14+00:00",
-      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/a321xlr-icelandair-480x360.jpg",
-      "category": "Aircraft"
-    },
-    {
-      "title": "Uzbekistan Airways enhances long-haul fleet with A350-900 delivery",
-      "slug": "uzbekistan-airways-enhances-long-haul-fleet-with-a350-900-delivery",
-      "url": "https://www.flightglobal.com/fleets/2026/12/uzbekistan-airways-enhances-long-haul-fleet-with-a350-900-delivery/",
-      "summary": "Tashkent-based carrier claims twinjet is first of type in Central Asia. Uzbekistan Airways has taken delivery of an Airbus A350-900, which the carrier will use on its most popular routes. The twinjet – registered UK35000 – has been flown from Toulouse to Tashkent via Istanbul. It carries the colours of the flag-carrier, which says it… The post Uzbekistan Airways enhances long-haul fleet with A350-900 delivery first appeared on FlightGlobal .",
-      "source": "FlightGlobal",
-      "published": "2026-12-30T18:48:17+00:00",
-      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/A350-c-Uzbekistan-Airways-480x290.jpeg",
+      "title": "How Long Does Lufthansa Plan To Fly Passengers On The Boeing 747-8?",
+      "slug": "how-long-does-lufthansa-plan-to-fly-passengers-on-the-boeing-747-8",
+      "url": "https://simpleflying.com/how-long-lufthansa-plan-fly-passengers-boeing-747-8/",
+      "summary": "Lufthansa is investing in its Boeing 747-8s, but how long will the Queen of the Skies really remain in service?",
+      "source": "Simple Flying",
+      "published": "2027-01-01T23:00:20+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1798513469892-2814fde855aa864a243f9d8dbbf8107b.png",
       "category": "Aircraft"
     },
     {
@@ -300,7 +200,259 @@
       "published": "2016-04-18T17:42:07+00:00",
       "image": "",
       "category": "Aircraft"
+    },
+    {
+      "title": "Dubai airport says some flights are delayed or cancelled - ET Infra",
+      "slug": "dubai-airport-says-some-flights-are-delayed-or-cancelled-et-infra",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdTFvMWZfeENyaVB6cUNTdzAyaFQ2N00xWHo2c0RGX2RCdTRmd0JjOEhJM0xqNWZTNDI2b3JDZEkxQUF4WmpYX29xbDZGanZUbVlOdVU0cC1QUFNmbzFScHF0UjVOQTl6LWpaVnVuNTVLWjZxMmIySVpZR0h4WlVHWWVHbHhWeXgyYTFjeHVQSEZmbGJvNHhkVHFUaVd6ellYanhfQmRVWHI1TG1VRkJEem1KUzhTelpOOVdvQjdobDXSAcYBQVVfeXFMUE9yNXZ3SHVZNU14bTJwczEtYmRIZVZQTEVGaWRETGVxZGNxeXlnbXpUMk9pczJ6X05CNmExSWZDZE5vMnlqalNUcHFUbHBVOVV6d0RvdjAxWmtpdnhTREZhRk9melh2ajdrQWVkbG9Gd2Z0eE1BVkZDLTFvSGp0R28xWjQwV2oyWGJXX2dqT3o4M3dSdF9wb211M0x2RTlSLUIwb1FnODJQUUtvalhtd2R6TlZvcGprOGsxVkFLRmNwNjRtSGFB?oc=5",
+      "summary": "Dubai airport says some flights are delayed or cancelled ET Infra",
+      "source": "Google News",
+      "published": "2027-01-02T09:19:14+00:00",
+      "image": "",
+      "category": "Airlines"
+    },
+    {
+      "title": "Can an Adani airline shake up India’s graveyard of skies - Fortune India",
+      "slug": "can-an-adani-airline-shake-up-india-s-graveyard-of-skies-fortune-india",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWE4tUTFGUFdmM0lEUVYtellLbmc3ajNVekpfcVV4Q3hGQmZmUDFmbVpwc3V0VXFFcWZjMVBJQzZBdVZoeFhKMnRhcmRuVXRfdXNnWmxtU2N1T1haWTZfVjh1UE9aenVOUklaU2dockVETFZuYnk1azY2RHU0TDgybnV4Zngzb09fWmdxYjk2UG9mbTUyUWpRZ0l6WnF0NDUyWk96TFVna3PSAbYBQVVfeXFMTXEwbEJxNjlLbmxPLURkQlF5TkhGZGd2THJqdGU5UlZQQmZuc3FndEdIQ0RyNWlvZW5nQ2hydkZodENGU2JiNHE1UFhpUXFTbHUxWWxYLWZlWGhhOE1fOE9CRk9hSDM1YnBFM1RQeUFlVjZvWEpzMzVoRFJzX0ozdkVfWE9BcExpWTV4WFdrQTBvb0lEUU1YQkJmV2FtUGd3US1YME43M1lISjZvbVVWeTZNOFVzTFE?oc=5",
+      "summary": "Can an Adani airline shake up India’s graveyard of skies Fortune India",
+      "source": "Google News",
+      "published": "2027-01-02T08:57:00+00:00",
+      "image": "",
+      "category": "India"
+    },
+    {
+      "title": "Airline disruptions hit India amid West Asia tensions; 107 flights cancelled, several diverted - Telegraph India",
+      "slug": "airline-disruptions-hit-india-amid-west-asia-tensions-107-flights-cancelled-several-divert",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSEU0c05MYWdNUnhHZVlpWXlCUWNTaEFOd0NDRUFvOU15MVFJbmlQLUxjM0dpaXhUeXlxb1luVUpjdzl6cTlXUWVaLTQ4TGktQkpFSy1fMnk4UDFOdEdCajdfSTZjbklBaGJYdFlyZ3FLYkFIUHN1bWljSGJpcVF3bGMtQUNEU2x1el9GMnlqQzRkS2tkZHFZeWdFSVFiWDhBSDlCMnJhVXYzTkpPMmNyem8zMHR4MEg0OVRFZVg0LWZqNTloOVlIRTdva2RLV0VWaERYVE1YZGV4d9IB3wFBVV95cUxOYVhTZzlmd2VjTWZBYS1YT3dSajFXdnhJT2Qyd0VyQVVpREJrMWl0eWtVUVJnOFRNbllYOVVwT2M5V0laY1dmaXB5cVViSm40TFRZbWUwRWdIN1pwZ2VIOEtGYmxxU1pmNHpFTzhsUFY1bVZWeFN3RWhSRmlDc2lVNy1SaXVVYkNodTlXelJqcFl4T0dVTXRIbmM5QmNKcUJkMzYwUkcyX3ppVmlrdzdVSlJjTVRmcC11TEMwRzV0dFhwTjVhXzlMTWdkZ3duQmZnRGFlOV9aT1JXbXFLMmFv?oc=5",
+      "summary": "Airline disruptions hit India amid West Asia tensions; 107 flights cancelled, several diverted Telegraph India",
+      "source": "Google News",
+      "published": "2027-01-02T08:48:27+00:00",
+      "image": "",
+      "category": "India"
+    },
+    {
+      "title": "Ben Gurion Airport expected to remain shut until Wednesday at least – reports - The Times of Israel",
+      "slug": "ben-gurion-airport-expected-to-remain-shut-until-wednesday-at-least-reports-the-times-of-i",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTXpjZmJPSWFHNmRDRVNXdHNZd1MyNlF6UDgzbTkwaWwxNmE0aDdVZlZIWHA3X3hDWGt6aktIOUlmQ1pHTTdiNW9MdHNoM1VxX2RKZVhmRWNGQXhlVmJPWkhMSURjVDJIMHJ2ZkVQSU5TLTRUdnhXM3VLaW1iVGhhQzVST1BvMVRYSFRnWG9HdHNFemZPM25mcGZlZkx1OUN1YlZtd3JnQ3pid9IBrwFBVV95cUxOSE9xcTQxQkhMaEJuWjR1WTczLXZzdzYxQ1VqbEtiQUJVemRPYnlzQUs2QlR0X1NDM3BEa05SUS01VkRaRUNqX0FzbjZZZ2dDX2N4WUQtTXpSVU9wT1JSbi1lanFFM01MRzFuc1BMTWZ4bXpfRTdaNW5QWlNGYTlpSGlDeGFnenEzcmRETDBqQ1I2eGRvdFVjNVdNVzhJeWZDSlE5Ymk3MWpQNFRyR19J?oc=5",
+      "summary": "Ben Gurion Airport expected to remain shut until Wednesday at least – reports The Times of Israel",
+      "source": "Google News",
+      "published": "2027-01-02T08:41:39+00:00",
+      "image": "",
+      "category": "Industry"
+    },
+    {
+      "title": "US-Israel attack on Iran: 9 flights cancelled at Mangaluru airport - The Hindu",
+      "slug": "us-israel-attack-on-iran-9-flights-cancelled-at-mangaluru-airport-the-hindu",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNazBzbTZZSjQ0cFZJc3ljMzZnY2hOQVB6ekFjaEFwNEQxRW9ZaEhlTWtGa3pHQ09mWlB5YTNkbHJ1Y1RlRzRXcUhoVmtodS1VaXh2cFc3UVNnR2FFSEhwa0d2RnJyYXhKVXlpa2RCWkhJSUxwbTR6X3RHQnU3dW50YVB3TkpUSzlXSC1rSnNZc0ZNeTllbWhoNkZ5ZW83VUFjLUcxcGc4RVNwSGtuZFV4a1ltZWpFYzlMNTBKN1Q5dU13U25hREJSdjRNSzJxU0N4WE9ES1RUTGdTYVF1cklJUG1qdHhHTTEzQjJCb3hQdklPX2JOVHfSAfwBQVVfeXFMUDRKV2JTRXRLRVVQalRndjJfazNUMFB1ZGQzNVFYdUxTTmlSbG85T0cwODlTeThJWWRiNmozYjFSWnJFYjh1LVZFa3BNQXVhRTFPdWFkek85ejk5REdSclNlNVA5STZQOGc0cDdkbUxIVndaUHE2bzhSek5BeXdXQXRYcWhtUWJLaDJjelhRa3ljV3A0Tm1ndGgzcHdUcXZsYlpVU1NPNFh3bWoxUzR4UkloYnVrc3JDUm5RMHgtc2tOQU9kX2tLR04yWWQ4d3NOUG0xRFI5Um5nNksxQ3hXeHpqa21JeklGaVQwVldmMFJELXctOEZ3dFAtTTRD?oc=5",
+      "summary": "US-Israel attack on Iran: 9 flights cancelled at Mangaluru airport The Hindu",
+      "source": "Google News",
+      "published": "2027-01-02T08:05:33+00:00",
+      "image": "",
+      "category": "Airlines"
+    },
+    {
+      "title": "Dubai airport operations update: Emirates confirms resumption of flight check-ins - The Week",
+      "slug": "dubai-airport-operations-update-emirates-confirms-resumption-of-flight-check-ins-the-week",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNblY3bV9MTnozNFpRR0Q5X2lvZEJEdTc5QjNvUHRyNHBNMGhXTXBrTng0dTdVVEdTNUZua1RKR1ZBUVQ1bFdrNTQ2LWZYMDZxYjhOeElFWHVWVnc5eUJBMjJsLXpiSXhFcHFmbGNBT2ZfSXIwWHRTdXdONU1PbUN5THNhNmZkZjAtRmJYRFFLMDRPanRQUk9FcGN6cmRFZ0t0N1NmRUh5eVlNblJDZU9lNXZhONIBuAFBVV95cUxOSnVacUxvWVhLdXNxWU1PeTdnTVpBM3pPblBRbFRHMUl3eUl0LW5ac0owMTRETmhDM0o0SGhJdFhSZU5iUk1vaU56UEVwSmlvbklHLTI0YWkzZ0JrVk5GVXhJZ2lacFdhT3pEbW52YXBsMTZHVW5DbldLNzk5eFZtbWc2X0hXZHFHd25BMlZtUF91VUNxNXI4Q29ULWs1QUp5WExoQTVPNVlRM0p1WTRwRnV0Zzg1amZm?oc=5",
+      "summary": "Dubai airport operations update: Emirates confirms resumption of flight check-ins The Week",
+      "source": "Google News",
+      "published": "2027-01-02T07:38:30+00:00",
+      "image": "",
+      "category": "Airlines"
+    },
+    {
+      "title": "Delay in reopening Pune Airport’s old terminal draws flak from experts, industrialists - The Indian Express",
+      "slug": "delay-in-reopening-pune-airport-s-old-terminal-draws-flak-from-experts-industrialists-the-",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVUEtbWQ4ZlhWazgtRm55QTh1TzhjNWVhX0NSb1ZIanNHWnRNUzR0ZzktbzEtaVlGX09nYjhKc1lBZG9INXFHZzJVUFA5ZjVzZmdlZ3hEMlBnTGdBNHY3V2RkOG5XQXE2djZPSlZ0SVIyQks5enVhNUNKTE4tOVFNMU5lbWJzZmhkNDE2MjBtcUNKWWN3bVN5ZkRKNE5PY3Fmd3lMbm96Vzc0S0lFdnBfNzRFdV9NX3fSAb4BQVVfeXFMUGlseENaeDU0QmJ2THZ4cktsWTRMUVpkODB6ODl5ZnF4VllZMmNIeDIzSDlfbUdUeC1qekF3MzZ5emQ3TXdOS1lSVFZOQTFIeG8yMnMyMUFvNlRmQnpWb2N3LXdHelRUYkUyT0dfdnZNQ25TcWZvSlpHTU14a3BlRVp1YTc2ZXhwQm9hdlBJODRsSmFGMTcwNDh4cjJpa3JCV2NLaDJONnh6REV2OGNQYWhVdmJKTzZQcTJBUl9BQQ?oc=5",
+      "summary": "Delay in reopening Pune Airport’s old terminal draws flak from experts, industrialists The Indian Express",
+      "source": "Google News",
+      "published": "2027-01-02T07:20:03+00:00",
+      "image": "",
+      "category": "India"
+    },
+    {
+      "title": "US-Iran conflict: Emirates resumes Dubai airport check-in, several flights cancelled - CNBC TV18",
+      "slug": "us-iran-conflict-emirates-resumes-dubai-airport-check-in-several-flights-cancelled-cnbc-tv",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR0YtVVpONjZJbUVoTkRzOU5XaThFRnBSX29UNnVBZkVxWEhRbUZENGpYV2tiTlZSUVRoX0JPbFBBSmlYLVlLaC1ZYW56N3VRZEUzSDhjQ0J6TkUzT05KRjBWM0xVVVR5WUhPSGd1RjdWRzZIb3Y3dFlFVkp1YUdHT0syRVI2Q3cyVHdKSkY5dUw0Y01QWVN5WWJnSEMyX3JpYl9WYUxmTWI2dG40V1F6X1JpSHJGMkVRV0pjaF9XMVVUZUdscmM5ZnZPVVY3c0YwLWZoQktxUdIB3AFBVV95cUxOdG8yeGVhWGVPMzlfWERwTG1Xd3Z6aGEwcDNsdlNuMmNfcU1DdXF3Y3hSYk1KQ1c4b3VreGFlcVBmQnFxRTB5WFc0ZnNRZTNSWm9RcTVlV0NjVGxkYWVhd1VtVjlKQlhabDNKQ21WdlJMVWREYXRpYmZhQl9oRldiOWZHOXY0dnVlNjBHQlhFS2NEV2czOWJOWHUtZjI1RjZQWXFFVW41ck5JU2FaMVFxTzJoc3NnWS1uNGJVWDJ4Mjg3dlRjOUp0NnFIZ0lEUkZ2UlZLWld3ZFhiY25D?oc=5",
+      "summary": "US-Iran conflict: Emirates resumes Dubai airport check-in, several flights cancelled CNBC TV18",
+      "source": "Google News",
+      "published": "2027-01-02T07:17:17+00:00",
+      "image": "",
+      "category": "Airlines"
+    },
+    {
+      "title": "Abu Dhabi airport urges passengers to confirm flight status before heading to airport - Gulf News",
+      "slug": "abu-dhabi-airport-urges-passengers-to-confirm-flight-status-before-heading-to-airport-gulf",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQV1RwbkkzNE51TDVkVU9OZ3QxRV9zOWpFbEw0N1lqZHFaV094RDdieGdRWFJBMEgzTXlwTS1HZW9xWFVIbUExRWh1TVJBeVpUMUxjV1BZTXIzSnlweTdpRjV3bEQ4RXlKQ1dCaXlOMl9DQmhmN3AyNFRWcG1MMDRQX3V0SVZNdFNOaHJkMTctazc2Y3RLYVZoSVBMUHVjTGVCZjBNQ1BkR1NLTjFwMkNXOEYxcnlOUlBLUFRmSGZiZXpWblp4U21rdnFycEc5U2Y3RmfSAeQBQVVfeXFMUHJEYXowQW16MTV1N1NEdFdZdUhaeHR1MVB3LS1WYlI0WWxBYk0zUDAzSHNQUTA0Z3VPbkRFYUdPUW9Tc1VfdkpaenFmclFsNms3cnFsbkUzRDF2ckJDc0FkeDdnVHVvOXB1TEVtanlKYVlvS0dxU2h3cnI3enRiQWo1cWo3RlgtTlVxR0lBLVBsOHNScHAtT0tyZWlFME5NS1dDa3d2Y1RUbzhKRngtcldGdm0zVTB6b19nTVpUMVhEaEJXVVBFeDU1S25ZSEQ1d3FSNXVlQV9yU3Bqdk1HaENybERn?oc=5",
+      "summary": "Abu Dhabi airport urges passengers to confirm flight status before heading to airport Gulf News",
+      "source": "Google News",
+      "published": "2027-01-02T07:04:20+00:00",
+      "image": "",
+      "category": "Airlines"
+    },
+    {
+      "title": "Flights at Dubai airport hit; IndiGo, Air India ops impacted amid Mideast crisis - India Today",
+      "slug": "flights-at-dubai-airport-hit-indigo-air-india-ops-impacted-amid-mideast-crisis-india-today",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVDZjemdlUF9YbGlPcEdnTEstRTlBVHRzdjkwaVZQcmxKY2MwT2pPcTRoVTlNQXFWbDl4X2t5bzBneXphQTUwcDUxemFYb0F4dE5sR1BQd09FUnE4UTFreGwtN0lSNVV1R2ZnOERaeWZhU1ZwcXU0ak4zeTVZQ25mei1Dclh5MnYzNGNnX05ZOEJMQnZHNWpYUllzekd3Z1BmMGxRUklpcHBkQ2N1bGlFS2p2SHFpTW9oUUZSbFdSYXFPTk9lYWYydmFkSW0wbUZmR2lPQ2J0ZXQ5Z2R3TndmN1luVEdvdGlMamlqb0ZXYmVZMFpYN0JWYtIB_gFBVV95cUxOOFdEZDlxS0gxd0F6aG40eXpXRUZhWnE2Q0xZTkdVYk1yZWlxLXpRcURORHJMRlZXZ21Ba0JWU1hDT3Fqcmx6Vjh1RXk1YnlVdERUMEVEbmxVLU02WFdXcmZKMm1zX1FjMC1HNHpMWUg2di1RSkRKWU01THBkLUZFc002MlJPdmVGenNObGhzRGxDc2tCU25FazdvTExCNUg3QkFpTktBMmtQbzMxUjFMbUpibXpkSzhPUXNLaThwMzhhTzZ5aF9qbFI3M3lqU0hpRWNTS2lXbVV1aW9KU2xjd1BfdlN4MzJjZjh4RTVzWTFYQ3o4czItSXJVa2pEZw?oc=5",
+      "summary": "Flights at Dubai airport hit; IndiGo, Air India ops impacted amid Mideast crisis India Today",
+      "source": "Google News",
+      "published": "2027-01-02T06:51:45+00:00",
+      "image": "",
+      "category": "India"
+    },
+    {
+      "title": "Dubai airport closed? What we know about flight disruptions in UAE after Iran attack - The Week",
+      "slug": "dubai-airport-closed-what-we-know-about-flight-disruptions-in-uae-after-iran-attack-the-we",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVkhxZHhMRWVMMHl6QVVuVDE1S1J6QUNacC0tN2NQRHFRaU92M2Z5TGdRM3pPa1ZWNF9jUnFOWkVGc0lwVFNBcDhpWEEyVW01NEN3dGE1ZGRTZ1V3RjJGdzZuV3RFaE9YNk5VNDRLSHFDSjhKa04xS1NVVmlfYmtJbWgxMW1lZ094bEgwbTNaV0pwaUp1Nl9XSndHOEZVMUI1dU4zWlJwVmJpZVM4MmYxZDFkbmp2UkxsM0FqOUhMbTJwMTJNWG0zaWd4YjFlVWlPWHAzZzVn0gHbAUFVX3lxTFB6QXp6SHhla1JwcU9PWWl3UVRId21VS2NDZUxuSDhMeXhmRU1UWktKZzVMaUw4UE92N0dONGkzdnFJdE0zSTg3Rmo2R28ybHdtdzhzZmVpY014dnMtX2phYkhLOENYdzc3UHV3aGFIczJOZjJOakd1eTdpQks4ZXVvbXZIcENMSVUyakRXUTIzQWJ1b2VNc1k3OUpyLXhScnZwenIxQlZsTTlTd29EeE1obVlBcF9saWo4bFJpMUFfMzV5VlJtdFY5WXE3MUlFalRtWElqT1RTbGw2NA?oc=5",
+      "summary": "Dubai airport closed? What we know about flight disruptions in UAE after Iran attack The Week",
+      "source": "Google News",
+      "published": "2027-01-02T06:36:26+00:00",
+      "image": "",
+      "category": "Airlines"
+    },
+    {
+      "title": "Deepinder Goyal’s LAT Aerospace tests aircraft that takes off in under 10 metres - ThePrint",
+      "slug": "deepinder-goyal-s-lat-aerospace-tests-aircraft-that-takes-off-in-under-10-metres-theprint",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX2RHQXRaM1BwRzZ0SHQyTzdsbklJM2duaDhudmtQX0RBdmFDSmswa3lYQ05pdzVocE9vcEVTbXVZYVhYT3lWUk1pajk5Sk10OUYtTWY5emkxNVpneEJ6R3h5T05UQnQzdmlqYkpxLWRwRVA3bUZDM2R2cndJcFM5cnhtMEc5VjdZ0gGOAUFVX3lxTFBwTng3VjRKeXRiZE9lY3R0Vk56TUZPSFRLQTN2T0pIZWx4RDR2TGh2bkhndjZBWDB3Wl9IeTVPLUktMXJCakloakRXU0t3b1VTTVBpQXFJWm1lWFU1OW5GOVlEQXoyNXZBaFdwaV9yM2dPaHRrcHFyX3p6czRyUzFZUWxSMVVGQ0M1dUZ4cVE?oc=5",
+      "summary": "Deepinder Goyal’s LAT Aerospace tests aircraft that takes off in under 10 metres ThePrint",
+      "source": "Google News",
+      "published": "2027-01-02T06:25:32+00:00",
+      "image": "",
+      "category": "Aircraft"
+    },
+    {
+      "title": "Srinagar Airport Issues Advisory Amid Middle East Airspace Restrictions - Kashmir Life",
+      "slug": "srinagar-airport-issues-advisory-amid-middle-east-airspace-restrictions-kashmir-life",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbF9Zb2VWUXZwN2I4a3R2ekZTdWExZWotRnNDUlV0bXdidTc2Nl9lVkY4Nm9PejFvVlhzOUpvc1MzT0s5U0djU3lJVFh6UWVVY1hneVZrencxNDhBeGxUOW5UWjhWODRMNGhab2FVbWpyTzFUakNEY1JNTHNmUXNhTDFfSVlpTVlJMnZoX25KaWZ5VlNIWElaTzZhdVlzMHRjM0plQnFn?oc=5",
+      "summary": "Srinagar Airport Issues Advisory Amid Middle East Airspace Restrictions Kashmir Life",
+      "source": "Google News",
+      "published": "2027-01-02T06:25:17+00:00",
+      "image": "",
+      "category": "Industry"
+    },
+    {
+      "title": "JetBlue A320 Lands With Nose Gear Up At Fort Lauderdale Airport, Five Taken To Hospital - aviationtoday.in",
+      "slug": "jetblue-a320-lands-with-nose-gear-up-at-fort-lauderdale-airport-five-taken-to-hospital-avi",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMmljVDZBTUM0WDh1aHBMR2J6YmlVa3JKZ3EwQV9aZms4X0xra0dOOGkyVC14Nlk5eEdEWVBIQUNnTmFHSlAzWVpHdTg0UzZRclJBNFY2OEFydEkwMXZ3NzFzQUFma3hHRFM5Z2F2NEJSOEVGQVBnb2t2cFFrc0U0Z1g2OHNmdVA4M3JVY0NwZW1jWjAxamN3b1NsNTczc3NoeTE1NVllVXRncmRVSkptS3NnSThSelY2M203ZjhLQQ?oc=5",
+      "summary": "JetBlue A320 Lands With Nose Gear Up At Fort Lauderdale Airport, Five Taken To Hospital aviationtoday.in",
+      "source": "Google News",
+      "published": "2027-01-02T05:43:37+00:00",
+      "image": "",
+      "category": "Industry"
+    },
+    {
+      "title": "Mumbai airport sees flight disruptions amid Middle East airspace restrictions; 2 flights divert to city, - The Times of India",
+      "slug": "mumbai-airport-sees-flight-disruptions-amid-middle-east-airspace-restrictions-2-flights-di",
+      "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxNR2tXcW9jZkZQZG9xdVdQZWF4R1lEUWN2Ums4UTN3b1loUVQ4N1lrWV8xeXV4NHpLMk5NZFROTnFfNzBoc3FHdUlKWURCbkVOeW4yYmx1TlFFZVBGT0ZDTEtWR211VDl3dEUxejRndl9RSWlKRXZ1bzlxOFhWbC16MlJxcGotREpNOUVIbDFXUFA5TVVTVDY4d2dCcWJaTGhkYzBVRm5yR19KUVF5RFVCY1JIQjl0YXZPY0Z5Nl8wS0g4REFWNktNREl6TklISDVOSHN3cnVHVVoxeHhhdXllalk1cE5KR1BtTkpUdk5UVFFkRUhXenRDZWtpZlpEd0RIYUdaM196TFZrSS1uRGluT3l2MldZSjIzUkxabFBWV1lvZ3lSX05ZalllV2IwNXFpZ0lRM3FJY1ktVS1zMWxfS1NoaFFsNXJ2QkFwTEtrbm1EbGlhdjg0U2c4bGU5Z01WcjRIWmFDeVBQX0NTS1ZtcnNYbWFzekNRNjdEOHlWUGZKYXY2ZEtQWklmNkhsWGFSY2wzT295ZE5yOURtdG9sRjJkUklkSzVQOHdqbG5uLXA3UmZvTjBBZ0I4ZUNub3J0N09zN01taWNURGpocTlYSDJ0VmtTd9IB2wNBVV95cUxNaVJ4Y1JMdXNnOW82RzJrdE8wallCbDBtWmJrenVsSXNDSF9Uc0w4Z2ptME4wMy1iZmNGWWNvaFNsYlJ3SVZxazZLb3NHd2diekYzMDI3THNpMUtKWlFCX1NTSGJrNkRpeF80Y0dPTXBRNHNKNG5KTFRSN3RSLXo3Zk8xVXAxRVh1bDBOMGI2RU5DZ1p3LTZuWkVfNW9BUk5qSzB0NWN4RlJBeXRnZzhfUG9OWnYyclN1WGNRM0R5dGdYRzBZSmFTWm83by10Y0FkY0J0OUl4X3hSTGJ5cndrQ1RUdFdlTTkwOFpNRTVON1JfNm0zazRueDFvWEJjNkM2SVNmZFNJbDJqY2pzakhjZUQwT2pncWVCc1Bka1pEV29XcWNFQURaN3RrRHhSdzJvNHM2UXRaZGJqdXFsWDA5MmZkRkMwLXJBVDNDNmdPc2JCalJxWFJNTlplTnhTazJ3UmVQcnROZXk1NHlJUXNSV25VZ3c1OHRfVHpEdGRNdlZrUXgxenlUQUwzN3lPcUdaX0NuVjVDS3ZhWlE3c0VxZlF1MGJzOWhrWFA5bDVQUzZ3MjRiSlM1UGQzREo3STA3OXFtbXlHdTYxY1BZRk1QcEoxWkkzWlhiNlZz?oc=5",
+      "summary": "Mumbai airport sees flight disruptions amid Middle East airspace restrictions; 2 flights divert to city, The Times of India",
+      "source": "Google News",
+      "published": "2027-01-02T05:42:00+00:00",
+      "image": "",
+      "category": "India"
+    },
+    {
+      "title": "'One Battle After Another': Fresh US Strikes Put India's Aviation At Risk - NDTV",
+      "slug": "one-battle-after-another-fresh-us-strikes-put-india-s-aviation-at-risk-ndtv",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR3RCcUhTWkVKSVo0RHI4cXJrdGo4dHVrVlF6TkVWTlphbW1RUktHM3JockZ4czdybWpIdGVqdEJkTi1NTGgzUzY3djVXeFRCcXozU2RKVHNudDdvSVdyZnZkRElHYnhwNkdfOXlSWF9zU2x5RGJHXzlKNC1RWm90a1YyTDlxRm5CRWxtXzRPUXhvV1U5Ymd1ZThfM3N3cGtaZTVrZW9XUHFiMWhVcDFubXUtSkhzclFaVVhCZUM4MWMxd9IBygFBVV95cUxQUVVpbzJJalZZLW95czRZU1VGZWY5QnFSTENaUjg1WFBkeFlzZmZDTGJkaWZEZFFrUHV5Yml1V0JRbmZIVWJDRXRRc3pDT3pMXy1EOW9XY2M4c0VrNTUzaG9uY2RRb1hDVExJYmFob0F6Q0lvRE9kQ2lJYU5KZzFLOExjRHp0VThXaTJ2WU44cjdOb196SEl6RV96Vjkzelc2N1hVNWtkUmNrQzBSOGh0OXdrZEhMd3ZsRTdiaTJRZkotV2ZSVkJxRkd3?oc=5",
+      "summary": "'One Battle After Another': Fresh US Strikes Put India's Aviation At Risk NDTV",
+      "source": "Google News",
+      "published": "2027-01-02T05:36:58+00:00",
+      "image": "",
+      "category": "India"
+    },
+    {
+      "title": "West Asia situation disrupts Air India, IndiGo international flights - Business Standard",
+      "slug": "west-asia-situation-disrupts-air-india-indigo-international-flights-business-standard",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcVljeWdsREdxb1d1b2Z5TmZLVDF2a3I4U1kydEZkclBPV2tZUFFQTTFHNlpBbVpJZ2FmQ2Fzc0ZBcGxHVmUwdzRFM1pOYW9TM3VEVUVXd2w0VUI2U05vVmZTdWVJT2NKTUg1dVZKUlNaTnRjLVZQaVljQ0FOejRDaTI2a1pyZTk1a0p6dHdlLU1Kb0NEMVNiNGxUUzlrVFhXUVc5Wm9GaGRYcFFrNjZBbkhMaGFjNExfV2lhNmlWZTd3TXFDZ0xwZFNhdzBHSFVLeXBVeV9B0gHbAUFVX3lxTE45MkRlS0V6UUJ3RGNVOXVWLVJtU1JGMDRvQ0JrSU9iTXVpbVhwOEhTbUVSYjJsMmEtVlBZallDMDVLbUdDTC1HUVVEWUh3a2FGdTJMX1B0WGktWXlJejR0b2Jzd3JQR2k3OEUtWHkxc1BQV0IyM0laMWR5NVlHRU1ncWtyTklQbFNhMFl5QjE3cHhtemhzOXctaWpUVGlhOExLcWRtZUNLTzhiNXhsTGRRVk5WRFphR2E4WVVkX2lGMWxmRjczaWp6RDlBWFUwU3hHRDdwcXVLenJ6bw?oc=5",
+      "summary": "West Asia situation disrupts Air India, IndiGo international flights Business Standard",
+      "source": "Google News",
+      "published": "2027-01-02T05:16:03+00:00",
+      "image": "",
+      "category": "India"
+    },
+    {
+      "title": "Dubai airport says some flights are delayed or cancelled - BusinessLine",
+      "slug": "dubai-airport-says-some-flights-are-delayed-or-cancelled-businessline",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWmVUTXA3Uk1QaC02MjdleEtMSi14Z1pkRWlGWlRqVU5yRkZpMzBiN3d1LXlnVVZnSXZaOWxpRHBFRDl1UFFLN2tWSWNVU3N5UGF1aUlJNDdtSXc1dEtEVVdOeFgxYVpUT2FRM1VJeHlrc3FfNUNHSnJ2T0NEMnJFa0hQeUM4WGxPNFF6bEFsdTNBWjRCN3NzNk5rc0VJWVk0ZEVHNVY4TEo0c2RxVmZUTUo1Qk44NEVNOE1ER1dUUjNNUdIByAFBVV95cUxPbXREWV9UVHNLYkpzdjRFWG82VnF5VUI3cXR3NmlnY19IMEJIdTI5X29sSHRCVVJTdFp0Z0huUVhNZ0l5anlaVFp3aU5ucnNrNkhPY2dMbHB2TzFWRnc3cjdEZEZFa2tBLW9YeFdoN0JjTUhINVhSSGljd3pfT2hIZklDSXNGLXNBOHVsdEJDRnBrV2Fkakg0WG1NUW1aX0d2TDFJMHZDeGwzc1FJYjRONE50T2c5cXJPRjlza1pVOWJOZGJKU21JQw?oc=5",
+      "summary": "Dubai airport says some flights are delayed or cancelled BusinessLine",
+      "source": "Google News",
+      "published": "2027-01-02T05:04:39+00:00",
+      "image": "",
+      "category": "Airlines"
+    },
+    {
+      "title": "Emirates suspends flight check-in at Dubai Airport as Middle East tensions escalate, passengers told to stay away - The Pamphlet",
+      "slug": "emirates-suspends-flight-check-in-at-dubai-airport-as-middle-east-tensions-escalate-passen",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMDJncVo3ckx3U3hvSVBrN2VuMzB2R21mcmRSVnNuUkM4RjR5Tm0yOFJiUnFzQkpQQzg4NXVYbUkyam5qaThQS0dwNVB6d0s5Z3I5RVN5UTdDSWxDQ0xBWUFkWFlmSjc5TnFEOXlwRTgxVmpZajkzUm5UQmk4UWxocW9oNnpEZmJacEo5VW9KclVoRGVtWkgzc0ZucGswRjc5bVBGYzVsYXNGZnJQU0FDekh3aGhudHFuS3g2dzVjaC1Qb0tmbTA3SFlObzVrZkdzeXc?oc=5",
+      "summary": "Emirates suspends flight check-in at Dubai Airport as Middle East tensions escalate, passengers told to stay away The Pamphlet",
+      "source": "Google News",
+      "published": "2027-01-02T04:39:41+00:00",
+      "image": "",
+      "category": "Airlines"
+    },
+    {
+      "title": "Gulf aviation faces fresh disruption after US strikes Iran again - TravelMole",
+      "slug": "gulf-aviation-faces-fresh-disruption-after-us-strikes-iran-again-travelmole",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kWUw1V25RaEtFdkJJN0I2dTgxNUFGT1I2cjEtWHNyY2ZLZHZ1aFRMNFpVRlVycTlqdlZVUUtpVnlTWjNybnhFS0xYMHlNd0VGUFFDR2pYZlZ5WXMzSm41LVUyMDRNYVgzY3c?oc=5",
+      "summary": "Gulf aviation faces fresh disruption after US strikes Iran again TravelMole",
+      "source": "Google News",
+      "published": "2027-01-02T04:28:34+00:00",
+      "image": "",
+      "category": "Industry"
+    },
+    {
+      "title": "Flights affected at Dubai airport as US & Israel attack Iran | US and Israel launched Operation True Alliance | Inshorts - Inshorts",
+      "slug": "flights-affected-at-dubai-airport-as-us-israel-attack-iran-us-and-israel-launched-operatio",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUVBwbHN1SEUxMmFweVJSRnZLM0twV1NNSlNVM3pnMjNTbk56S0ZMMGh6TTVVbFpSRjFUTG1jbU9kRVR5VjB6MEdJZWI4QTlyREdKeGdsUmFRcFlqSVdJdE55MkJ0Q0VUcUgxR1k2bVdGTzNLekZiUkFtWk9HampfdnhfeUNMSm9rN2Z6UVI3aHRTTFJBdVNKVU45cDN2SEQ1cGlYRzNR0gGrAUFVX3lxTE9KOVVFNTJYNU5mMnBnVHlDOTMtX0tLNWxodTdUcXpNVktsQXg5OEt2blNGQ3J5ZTNwSU5kdmdPazU5dS1GVDZQV2lrZzdDb2J5dGNvQXlIWWhIb1JwbV85S1F6M2VMSTY3Q0dkejFWakdoaGYtSlU2S1MtUmdCOUhnQ2Q3ZE8wOWt6S2FBRWJLZjlRY1I0RVJxRlYtdmVSd21PTko0ajJGTEs4dw?oc=5",
+      "summary": "Flights affected at Dubai airport as US & Israel attack Iran | US and Israel launched Operation True Alliance | Inshorts Inshorts",
+      "source": "Google News",
+      "published": "2027-01-02T04:16:23+00:00",
+      "image": "",
+      "category": "Airlines"
+    },
+    {
+      "title": "Dubai Airport Closed? What's the status of Emirates flights. Here's what we know so far - The Economic Times",
+      "slug": "dubai-airport-closed-what-s-the-status-of-emirates-flights-here-s-what-we-know-so-far-the-",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeWgxa2tCaXZOamtLOGVXZFo0NWtXLWlFX1JibVl5ZmVsSnh3SV9ubDh5TW83VUhxa2tURlZmclpadHlQUjVXaDVRejFuMExJZkVIQkdMX25Sa1FUVkp1bFFWcktKUmVfWEdiN1ZiRnFpX3UzU2JQNG16clVFQzJLUEE0RzlrcnVvQ2VrVjlzcGU0VWhBWDJLWGhHTFVWYVJBQndUU3B4a0xHcnJvSGEwdzAwM3dnaXF6OGxKbDhTNDNFeVpVTG1aek5kanpqQVp2ZmxWMWoyXzRVQm9aS3dwdjhYczZGRFdURFHSAe8BQVVfeXFMTmo4RmZSNkRuci1KcGtVMTdnR3ZpVUlpZHZJcGxVTWpPV3FLTHdjVDFsQzRfMXJ6YmVXSWx2cHhYUWhJc2RYcmQxRGFQcE1YWV9Hd1hwM19LdXR1eW53T25xc2xyYVViakRNSzFmVlVQMGYtY09EOXVNX1doVzJhV2JtREd5T0ltYTRBRC1tdUh4WVc0dmo2LTU1ZDZHYXJ0SDJITXkxMjNzdXRmcjhWNFhfWXZwYS0wYjZNRHFWS2ZVQVh3OWRqMlpnUHdBaWpWeUdZbjFYdTJCSG1fY0V4MmZueEhqQzlEcnB5TnBRMEU?oc=5",
+      "summary": "Dubai Airport Closed? What's the status of Emirates flights. Here's what we know so far The Economic Times",
+      "source": "Google News",
+      "published": "2027-01-02T04:06:25+00:00",
+      "image": "",
+      "category": "Airlines"
+    },
+    {
+      "title": "Malaysia-bound flight returns to Tiruchi airport due to technical snag - The Hindu",
+      "slug": "malaysia-bound-flight-returns-to-tiruchi-airport-due-to-technical-snag-the-hindu",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPX095dU1ieUNmelZ6cDdGejFUdmJ5OTV5QzVSNkxnaG1uOC1hbGNiOUFPUE1ScS1vX0FDalBrREtuSVpHRGt3dmwyNklUN3J0akpiM0xUcWE2VDU0SGpFcTZSRWpTRkpTUlVVQ081T2ZBVXRqVlExU0Z0ZGVhb3ZmV1htWndwc09aQVlFeVROOUlySE1JS3JvRG8zRl80R0RIdW1NT0Jfc01idm5WUzNKdTV1RUw1TzdManRuWEdGeEUtZWhhaEdWRlNpNDg2ZzdRTzhJVW9jb9IB3gFBVV95cUxNQm9LMl80YjJKTjdfeUU0QVlJU1FuSURnSWdqQTJXUnBkSzk4LUZJbTRLTXFzclg3YnQ1MmhYdTVPTTJsZEZQTHkyZzdwT0FyYndGUndUTm1lMm81ZndudnhNMmJReTlmSXg5RVFycjZOZHFKTEpld2N2bDVNTkp2OVRoMG9BYjJRUTVaQkJpbEVRYzdtdGdLdTAwWVRjWE9oa3pRMmlMMkUwTVlNckpOazNSMk5DeWg0OGJCM1VCcTZhUGNqNlRYSFc1M0xET1NhRWRvTlU0b09RRlpyaEE?oc=5",
+      "summary": "Malaysia-bound flight returns to Tiruchi airport due to technical snag The Hindu",
+      "source": "Google News",
+      "published": "2027-01-01T10:51:32+00:00",
+      "image": "",
+      "category": "Airlines"
+    },
+    {
+      "title": "Aircraft crashes plunge to just 3 in 2026: How Indian military aviation got safer - The Times of India",
+      "slug": "aircraft-crashes-plunge-to-just-3-in-2026-how-indian-military-aviation-got-safer-the-times",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVFpSczl4SXRjUU10Q3lXOGlxck1LMl9abjE0TGtEOTlwc0lIWTBMRkI3bWwxMDFLQ2VqTENlTE1tRWFhLWE2YzY3QThiRVBrUEotZHdSanRXNHhPVUQyRE1vTU91X1Q3d1dFZFIwWi1qVjNBQVVsY05iRmF2M0VDUExIc2hjQS1uVEppZ0hRYXlmdFNjbDJiQ0hsdGstTnhMeWlCR280UE1iektJRWNnYm5zM1dob3BveHh0a3hZNS1CWXpmbTViZW0yb1J3N2lreERKVTVOY1J4SFkzMTBtb3ZreXVOY0ZPSm9z0gHwAUFVX3lxTE4wdFFVbjRKd2VrLXYwbU8zMmdjRWdERUx3YVE5M2w2Y3VyZzQ3STNCNFdBcmhscGNuSlh3ZGViVGpCVWY1eFFfTXY5YU84SWFuM3ZtQlBmb1NaY01aaXlGamg5QUx2T3ZwNXFfNVFSdHNKVGJ6cHlmOWhHZzdNUDNvbDFMVnFOdHUyN0x2Y0lqOUtzSlhGTW9ybGt1WTFQanNaNjJyVDE3U1hGbXNWNjRlNjgxbXRpSU83dUMzSlBZeDlLcEdweU82bXAwc3hicVZpc0pMcFAyUjYtY2ZUWTFuRGQ3ZGw2dEFBMEd4aG5xdQ?oc=5",
+      "summary": "Aircraft crashes plunge to just 3 in 2026: How Indian military aviation got safer The Times of India",
+      "source": "Google News",
+      "published": "2027-01-01T10:20:00+00:00",
+      "image": "",
+      "category": "India"
+    },
+    {
+      "title": "India replaces British-era aviation rules. What’s changing for passengers? - ThePrint",
+      "slug": "india-replaces-british-era-aviation-rules-what-s-changing-for-passengers-theprint",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb2tjSXdKeVhrR0NoZHJlTE9iWjNaT0Ruc3lOaHNkT3RNeU56YUw4Sk9jYjRvc01oMVkzTGstTERCR2pHbHhweGlEX21aaFRtN29DUWwwSWsxQW9Xd3l6Y2dBM01kVkdRSDN5VTJBOEoxU2FNbm9yWXZUeHFPTTNRU1o5WEVWc3RQOFR0bzFnNTdQVXRZMVHSAZsBQVVfeXFMTmk4ZExFM3J6TjhmMmw3UVJua1NkVTRjb01kanR1RHZGWk5MNFpiT184UXNGcXFjRzBqeGZ1bm9tS0xzX1JBZmpkb3pfQkxGR3dza3BqeElzX3pZYkRHSTRKLTc0QU1VWDd2clUybW1HRnBRek1IS3E3dWgzQm5DaFB4V1RvRHdjd0lBTlNmcV9PVWN2TFM0VktNT0E?oc=5",
+      "summary": "India replaces British-era aviation rules. What’s changing for passengers? ThePrint",
+      "source": "Google News",
+      "published": "2027-01-01T09:12:11+00:00",
+      "image": "",
+      "category": "India"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "FlightGlobal: HTTP Error 403: Forbidden"
+  ]
 }

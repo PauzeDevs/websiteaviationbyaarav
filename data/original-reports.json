@@ -1,6 +1,206 @@
 {
-  "updated": "2027-01-01T10:09:43.362289+00:00",
+  "updated": "2027-01-02T09:31:54.161051+00:00",
   "articles": [
+    {
+      "title": "Why the Boeing 737’s Classic and NG Variants Feature Flat‑Bottomed Engine Nacelles",
+      "slug": "why-the-boeing-737-s-classic-and-ng-variants-feature-flat-bottomed-engine-nacelles",
+      "url": "originals/why-the-boeing-737-s-classic-and-ng-variants-feature-flat-bottomed-engine-nacelles.html",
+      "summary": "An examination of the historical and engineering reasons behind the distinctive flattened lower surface of the 737 Classic and Next‑Generation engine pods, as reported by Simple Flying.",
+      "source": "Aviation by Aarav",
+      "published": "2027-01-02T09:30:37.802330+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1798152297370-af3aaa3e26674001c94e982eb97e380a.png",
+      "category": "Aircraft",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Why The Boeing 737's Flat-Bottomed Engines Exist",
+          "url": "https://simpleflying.com/why-boeing-737-flat-bottomed-engines-exist/",
+          "feed_url": "https://simpleflying.com/why-boeing-737-flat-bottomed-engines-exist/",
+          "published": "2027-01-02T09:00:20+00:00"
+        }
+      ]
+    },
+    {
+      "title": "United Flight UA84 Returns to Newark After Israel Closes Airspace Amid Iran Strikes",
+      "slug": "united-flight-ua84-returns-to-newark-after-israel-closes-airspace-amid-iran-strike",
+      "url": "originals/united-flight-ua84-returns-to-newark-after-israel-closes-airspace-amid-iran-strike.html",
+      "summary": "A Newark‑Tel Aviv Boeing 787‑10 was forced to turn back over the North Atlantic on Jan 1, 2027, following U.S. and Israeli strikes on Iran, according to Simple Flying.",
+      "source": "Aviation by Aarav",
+      "published": "2027-01-02T09:30:40.103343+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2027/01/united-airlines-boeing-787-close-up-4ec928d2c17497f777a0d7f5a66d164d.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "5 Hours To Nowhere: United Flight To Tel Aviv U-Turns Over Atlantic After Strikes On Iran",
+          "url": "https://simpleflying.com/united-airlines-flight-newark-tel-aviv-u-turn-strikes-iran/",
+          "feed_url": "https://simpleflying.com/united-airlines-flight-newark-tel-aviv-u-turn-strikes-iran/",
+          "published": "2027-01-02T07:36:24+00:00"
+        }
+      ]
+    },
+    {
+      "title": "US Air Force C‑17 Globemaster Activity Peaks at Germany’s Ramstein Air Base, Simple Flying Tracker Shows",
+      "slug": "us-air-force-c-17-globemaster-activity-peaks-at-germany-s-ramstein-air-base-simple",
+      "url": "originals/us-air-force-c-17-globemaster-activity-peaks-at-germany-s-ramstein-air-base-simple.html",
+      "summary": "A week‑long flight‑tracker analysis by Simple Flying recorded over 120 C‑17s in the air, with Ramstein Air Base logging the highest number of movements among all US locations.",
+      "source": "Aviation by Aarav",
+      "published": "2027-01-02T09:30:42.896929+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2027/01/20190327_c-17_globemaster_tail_10-0218_kadena_ab-12-60ec67bcd0c12f051e9b8a3f6a909992.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "We Tracked The US Air Force's C-17 Globemasters For A Week: The Busiest Base Wasn't In America",
+          "url": "https://simpleflying.com/us-air-force-c-17-tracked-week-where-they-went/",
+          "feed_url": "https://simpleflying.com/us-air-force-c-17-tracked-week-where-they-went/",
+          "published": "2027-01-02T06:00:20+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Southwest Airlines Passenger Seeks Systemic Change Following Executive Intervention",
+      "slug": "southwest-airlines-passenger-seeks-systemic-change-following-executive-interventio",
+      "url": "originals/southwest-airlines-passenger-seeks-systemic-change-following-executive-interventio.html",
+      "summary": "While CEO Bob Jordan personally resolved a boarding issue for a frustrated traveler, the passenger remains critical of the airline's frontline culture.",
+      "source": "Aviation by Aarav",
+      "published": "2027-01-02T09:30:54.560258+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/10/southwest-airlines-boeing-737-max-8-1.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Southwest Airlines Flyer Praises CEO After Cold Email, But Still Faults “Lack Of Empathy\"",
+          "url": "https://simpleflying.com/southwest-airlines-flyer-praises-ceo-cold-email-still-faults-lack-empathy/",
+          "feed_url": "https://simpleflying.com/southwest-airlines-flyer-praises-ceo-cold-email-still-faults-lack-empathy/",
+          "published": "2027-01-02T02:40:03+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Delta Air Lines’ Boeing 747 Journey: From 1970 Debut to 2017 Retirement",
+      "slug": "delta-air-lines-boeing-747-journey-from-1970-debut-to-2017-retirement",
+      "url": "originals/delta-air-lines-boeing-747-journey-from-1970-debut-to-2017-retirement.html",
+      "summary": "A Simple Flying‑sourced chronicle traces Delta’s initial 747 acquisition, its early withdrawal, the fleet’s resurgence through the Northwest merger, and the aircraft’s ultimate phase‑out in 2017.",
+      "source": "Aviation by Aarav",
+      "published": "2027-01-02T09:30:56.734203+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/08/hub-delta-air-lines.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "Where Did Delta Air Lines' Boeing 747s Come From?",
+          "url": "https://simpleflying.com/where-delta-air-lines-boeing-747s-came-from/",
+          "feed_url": "https://simpleflying.com/where-delta-air-lines-boeing-747s-came-from/",
+          "published": "2027-01-02T02:00:20+00:00"
+        }
+      ]
+    },
+    {
+      "title": "United Airlines Expands Washington Dulles International Connectivity",
+      "slug": "united-airlines-expands-washington-dulles-international-connectivity",
+      "url": "originals/united-airlines-expands-washington-dulles-international-connectivity.html",
+      "summary": "A look at United's strategic development of its Dulles hub, featuring unique nonstop routes to Europe, Africa, and the Caribbean.",
+      "source": "Aviation by Aarav",
+      "published": "2027-01-02T09:31:08.299705+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/gemini_generated_image_7adcae9520f3db16-enhanced-1798742442753-1-42c00d02a0e479f4386cb3b6ffcd691d.jpg",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "7 United Airlines Washington Dulles Routes With No Other DC-Area Nonstop, From Daily Toulouse To Seasonal Nice",
+          "url": "https://simpleflying.com/7-united-airlines-washington-dulles-routes-no-other-dc-area-nonstop-daily-toulouse-seasonal-nice/",
+          "feed_url": "https://simpleflying.com/7-united-airlines-washington-dulles-routes-no-other-dc-area-nonstop-daily-toulouse-seasonal-nice/",
+          "published": "2027-01-02T02:00:20+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Thunderbirds Push Formation Limits with 18‑Inch Gaps Between F‑16s",
+      "slug": "thunderbirds-push-formation-limits-with-18-inch-gaps-between-f-16s",
+      "url": "originals/thunderbirds-push-formation-limits-with-18-inch-gaps-between-f-16s.html",
+      "summary": "Simple Flying reports that the U.S. Air Force demonstration team flies four F‑16 Fighting Falcons as close as 18 inches apart at speeds up to 500 mph, relying entirely on manual control and intensive visual‑cue training.",
+      "source": "Aviation by Aarav",
+      "published": "2027-01-02T09:31:19.704353+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1798511506894.png",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "The Thunderbirds Fly F-16s Just 18 Inches Apart In Their Tightest Formation",
+          "url": "https://simpleflying.com/thunderbirds-fly-f-16s-18-inches-apart-tightest-formation/",
+          "feed_url": "https://simpleflying.com/thunderbirds-fly-f-16s-18-inches-apart-tightest-formation/",
+          "published": "2027-01-02T01:00:20+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Newark Liberty International Airport Advances Terminal B Redevelopment Plans",
+      "slug": "newark-liberty-international-airport-advances-terminal-b-redevelopment-plans",
+      "url": "originals/newark-liberty-international-airport-advances-terminal-b-redevelopment-plans.html",
+      "summary": "The Port Authority of New York and New Jersey has authorized $230 million in funding to initiate the design and site preparation for a new international terminal at EWR.",
+      "source": "Aviation by Aarav",
+      "published": "2027-01-02T09:31:31.000016+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2027/01/image_cropped-d32734beddbf503db7e970eb3f3a1508.jpg",
+      "category": "Industry",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "$230 Million: Newark Liberty’s Transformation Advances With Approval Of New Terminal B Plans",
+          "url": "https://simpleflying.com/newark-liberty-transformation-advances-approval-new-terminal-b-plans/",
+          "feed_url": "https://simpleflying.com/newark-liberty-transformation-advances-approval-new-terminal-b-plans/",
+          "published": "2027-01-02T00:26:08+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Asiana Airlines’ ‘Flying Magic Service’ – A 38‑Year Tale of In‑Flight Entertainment That Ended With a Merger",
+      "slug": "asiana-airlines-flying-magic-service-a-38-year-tale-of-in-flight-entertainment-tha",
+      "url": "originals/asiana-airlines-flying-magic-service-a-38-year-tale-of-in-flight-entertainment-tha.html",
+      "summary": "Simple Flying recounts how Asiana Airlines, founded in 1988, built a reputation for on‑board magic shows and other novelty services before its 2026 merger into Korean Air concluded its 38‑year history.",
+      "source": "Aviation by Aarav",
+      "published": "2027-01-02T09:31:42.353439+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797667822147.png",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "In Its 38-Year History, This Airline's Flight Attendants Performed Magic Tricks Onboard: Now It Doesn't Exist",
+          "url": "https://simpleflying.com/38-year-history-airline-flight-attendants-magic-tricks-onboard-now-doesnt-exist/",
+          "feed_url": "https://simpleflying.com/38-year-history-airline-flight-attendants-magic-tricks-onboard-now-doesnt-exist/",
+          "published": "2027-01-02T00:00:20+00:00"
+        }
+      ]
+    },
+    {
+      "title": "Lufthansa's Boeing 747-8 Fleet: Balancing Cabin Upgrades with Future Retirement Plans",
+      "slug": "lufthansa-s-boeing-747-8-fleet-balancing-cabin-upgrades-with-future-retirement-pla",
+      "url": "originals/lufthansa-s-boeing-747-8-fleet-balancing-cabin-upgrades-with-future-retirement-pla.html",
+      "summary": "As the world's largest operator of the passenger Boeing 747-8, Lufthansa is committing to significant interior upgrades while simultaneously signaling potential fleet flexibility.",
+      "source": "Aviation by Aarav",
+      "published": "2027-01-02T09:31:54.160793+00:00",
+      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1798513469892-2814fde855aa864a243f9d8dbbf8107b.png",
+      "category": "Airlines",
+      "type": "original",
+      "sources": [
+        {
+          "publisher": "Simple Flying",
+          "title": "How Long Does Lufthansa Plan To Fly Passengers On The Boeing 747-8?",
+          "url": "https://simpleflying.com/how-long-lufthansa-plan-fly-passengers-boeing-747-8/",
+          "feed_url": "https://simpleflying.com/how-long-lufthansa-plan-fly-passengers-boeing-747-8/",
+          "published": "2027-01-01T23:00:20+00:00"
+        }
+      ]
+    },
     {
       "title": "The Legacy of the DC-9: A Pillar of Short-Haul Aviation",
       "slug": "the-legacy-of-the-dc-9-a-pillar-of-short-haul-aviation",
@@ -1798,206 +1998,6 @@
           "url": "https://simpleflying.com/delta-air-lines-airbus-a321neo-engine-issue-return-minneapolis/",
           "feed_url": "https://simpleflying.com/delta-air-lines-airbus-a321neo-engine-issue-return-minneapolis/",
           "published": "2026-12-25T21:22:54+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Heathrow Dominates US‑Europe Transatlantic Traffic in Q1 2027, Simple Flying Reports",
-      "slug": "heathrow-dominates-us-europe-transatlantic-traffic-in-q1-2027-simple-flying-report",
-      "url": "originals/heathrow-dominates-us-europe-transatlantic-traffic-in-q1-2027-simple-flying-report.html",
-      "summary": "Simple Flying’s Q1 2027 data show London Heathrow accounting for nine of the ten busiest US‑Europe routes, with a combined 67,402 flights and nearly 18 million seats, underscoring the airport’s continued hub status across the Atlantic.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-25T09:24:53.742241+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/british-airways-aircraft-flying.png",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Top 10 Busiest US Transatlantic Routes In 2027",
-          "url": "https://simpleflying.com/top-busiest-transatlantic-routes-2027/",
-          "feed_url": "https://simpleflying.com/top-busiest-transatlantic-routes-2027/",
-          "published": "2026-12-25T09:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Boeing 747-8’s Take‑off Acceleration: Speed, Power and Design Legacy",
-      "slug": "boeing-747-8-s-take-off-acceleration-speed-power-and-design-legacy",
-      "url": "originals/boeing-747-8-s-take-off-acceleration-speed-power-and-design-legacy.html",
-      "summary": "Simple Flying reports that the fully loaded 747‑8, despite its massive weight, can reach ground speeds comparable to a Formula One car before rotation, thanks to its GEnx‑2B67 engines and aerodynamic upgrades.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-25T09:24:55.779650+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/ups-747-8f.png",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Here's How Fast A Fully Loaded Boeing 747-8 Accelerates Before Rotation Speed",
-          "url": "https://simpleflying.com/how-fast-fully-loaded-boeing-747-8-accelerates-before-rotation-speed/",
-          "feed_url": "https://simpleflying.com/how-fast-fully-loaded-boeing-747-8-accelerates-before-rotation-speed/",
-          "published": "2026-12-25T06:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Qantas’ 49‑Year Tenure with the Boeing 747 Nears Its Close",
-      "slug": "qantas-49-year-tenure-with-the-boeing-747-nears-its-close",
-      "url": "originals/qantas-49-year-tenure-with-the-boeing-747-nears-its-close.html",
-      "summary": "The Australian flag carrier’s relationship with the “Queen of the Skies” spanned almost five decades, from the early 1970s to its final retirement in 2020, according to Simple Flying.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-25T09:24:58.002592+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797513430023.jpg",
-      "category": "Airlines",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Nearly 5 Decades: Here's How Long Qantas Flew The Queen Of The Skies",
-          "url": "https://simpleflying.com/5-decades-how-long-qantas-flew-queen-skies-tranaspacific-journeys/",
-          "feed_url": "https://simpleflying.com/5-decades-how-long-qantas-flew-queen-skies-tranaspacific-journeys/",
-          "published": "2026-12-25T01:00:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Used Boeing 747-8 Prices Span $75‑$400 Million as Cargo and Military Demand Endures in 2026",
-      "slug": "used-boeing-747-8-prices-span-75-400-million-as-cargo-and-military-demand-endures-",
-      "url": "originals/used-boeing-747-8-prices-span-75-400-million-as-cargo-and-military-demand-endures-.html",
-      "summary": "Simple Flying reports that despite the 2023 end of production, the iconic quad‑jet remains sought after for freight and specialised military roles, driving a wide price spectrum for second‑hand airframes.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-25T09:25:09.411083+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/02/how-much-does-a-boeing-747-8-cost-in-2026.jpg",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "How Much Does A Boeing 747-8 Cost In 2026?",
-          "url": "https://simpleflying.com/how-much-does-boeing-747-8-cost-2026/",
-          "feed_url": "https://simpleflying.com/how-much-does-boeing-747-8-cost-2026/",
-          "published": "2026-12-25T00:14:49+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Boeing 787 Dreamliner Marks 15 Years of Reshaping Global Aviation Networks",
-      "slug": "boeing-787-dreamliner-marks-15-years-of-reshaping-global-aviation-networks",
-      "url": "originals/boeing-787-dreamliner-marks-15-years-of-reshaping-global-aviation-networks.html",
-      "summary": "Since its 2011 debut, the composite-heavy widebody has redefined long-haul economics by enabling direct point-to-point travel.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-25T09:25:21.736577+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/boeing_787-9_-cn_62735-_oe-lpl-_2024-06-04_andre_gerwing_collection_id_020025.jpg",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "The Boeing 787 Dreamliner Was Introduced 15 Years Ago, But It Is Still Opening Up New Global Routes For Airlines",
-          "url": "https://simpleflying.com/787-dreamliner-introduced-15-years-ago-still-opening-new-global-routes-airlines/",
-          "feed_url": "https://simpleflying.com/787-dreamliner-introduced-15-years-ago-still-opening-new-global-routes-airlines/",
-          "published": "2026-12-25T00:00:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "China’s 2027 Spaceflight Roadmap Highlights Long March 10 and Mengzhou‑1 Test Flights",
-      "slug": "china-s-2027-spaceflight-roadmap-highlights-long-march-10-and-mengzhou-1-test-flig",
-      "url": "originals/china-s-2027-spaceflight-roadmap-highlights-long-march-10-and-mengzhou-1-test-flig.html",
-      "summary": "FlightGlobal reports that China plans a series of eight key launches in 2027, including a heavy‑lift Long March 10 demonstration and an uncrewed Mengzhou‑1 mission to the Tiangong station, underscoring its expanding crewed‑space capabilities.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-25T09:25:33.051534+00:00",
-      "image": "https://www.flightglobal.com/wp-content/uploads/2026/12/CZ-10-model-c-Shujianyang-public-domain-480x333.jpeg",
-      "category": "Industry",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "FlightGlobal",
-          "title": "Long March 10 and Mengzhou-1 flight tests among Chinese missions for 2027",
-          "url": "https://www.flightglobal.com/aerospace/2026/12/long-march-10-and-mengzhou-1-flight-tests-among-chinese-missions-for-2027/",
-          "feed_url": "https://www.flightglobal.com/aerospace/2026/12/long-march-10-and-mengzhou-1-flight-tests-among-chinese-missions-for-2027/",
-          "published": "2026-12-24T22:32:53+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Comparing the Boeing 777X and Airbus A350: A Study in Scale",
-      "slug": "comparing-the-boeing-777x-and-airbus-a350-a-study-in-scale",
-      "url": "originals/comparing-the-boeing-777x-and-airbus-a350-a-study-in-scale.html",
-      "summary": "As Boeing prepares the 777X for market entry, its physical dimensions position it as a larger alternative to the established Airbus A350.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-25T09:25:44.886596+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2025/12/feature-image_777a350.jpg",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Here’s How Much Bigger The Boeing 777X Is Compared To The Airbus A350",
-          "url": "https://simpleflying.com/boeing-777x-airbus-a350-bigger/",
-          "feed_url": "https://simpleflying.com/boeing-777x-airbus-a350-bigger/",
-          "published": "2026-12-24T22:30:17+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Boeing 777X adopts naval folding‑wing technology to sidestep airport gate limits",
-      "slug": "boeing-777x-adopts-naval-folding-wing-technology-to-sidestep-airport-gate-limits",
-      "url": "originals/boeing-777x-adopts-naval-folding-wing-technology-to-sidestep-airport-gate-limits.html",
-      "summary": "The new twin‑jet incorporates hydraulically actuated wingtip folds borrowed from carrier fighters, a move aimed at preserving aerodynamic efficiency while fitting into existing Code E gates worldwide.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-25T09:25:50.390434+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797923285074.png",
-      "category": "Aircraft",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "The Boeing 777X Isn’t A Military Jet, But Its 11-Foot Showstoppers Share Roots With The US’ True Strike Fighter",
-          "url": "https://simpleflying.com/boeing-777x-military-jet-11-foot-showstoppers-roots-us-true-strike-fighter/",
-          "feed_url": "https://simpleflying.com/boeing-777x-military-jet-11-foot-showstoppers-roots-us-true-strike-fighter/",
-          "published": "2026-12-24T22:01:18+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Delta Air Lines A321neo Exits Taxiway at Minneapolis-St. Paul Amid Winter Storm",
-      "slug": "delta-air-lines-a321neo-exits-taxiway-at-minneapolis-st-paul-amid-winter-storm",
-      "url": "originals/delta-air-lines-a321neo-exits-taxiway-at-minneapolis-st-paul-amid-winter-storm.html",
-      "summary": "A Delta flight bound for Seattle slid off a taxiway at MSP airport during severe weather, causing significant holiday travel disruptions.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-25T09:26:01.919238+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/delta_a321neo_snow_1920x1080.jpg",
-      "category": "Safety",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "Delta Air Lines Airbus A321neo Slides Off Taxiway In Minneapolis Amid Harsh Winter Weather",
-          "url": "https://simpleflying.com/delta-air-lines-airbus-a321neo-slides-off-taxiway-minneapolis-harsh-winter-weather/",
-          "feed_url": "https://simpleflying.com/delta-air-lines-airbus-a321neo-slides-off-taxiway-minneapolis-harsh-winter-weather/",
-          "published": "2026-12-24T21:26:14+00:00"
-        }
-      ]
-    },
-    {
-      "title": "Qantas’ Jet‑Era Safety Record Stands Unmatched After Seven Decades",
-      "slug": "qantas-jet-era-safety-record-stands-unmatched-after-seven-decades",
-      "url": "originals/qantas-jet-era-safety-record-stands-unmatched-after-seven-decades.html",
-      "summary": "Simple Flying reports that Australia’s flag carrier has flown jet aircraft for almost 70 years without a fatal passenger accident, a streak that began after its last fatal loss in 1951 and a hull‑loss‑free run since 1960.",
-      "source": "Aviation by Aarav",
-      "published": "2026-12-25T09:26:12.988985+00:00",
-      "image": "https://static0.simpleflyingimages.com/wordpress/wp-content/uploads/2026/12/1797357388528.png",
-      "category": "Safety",
-      "type": "original",
-      "sources": [
-        {
-          "publisher": "Simple Flying",
-          "title": "How Qantas Has Flown For Almost 70 Years Without A Fatal Jet Crash",
-          "url": "https://simpleflying.com/qantas-flown-almost-70-years-without-fatal-jet-crash/",
-          "feed_url": "https://simpleflying.com/qantas-flown-almost-70-years-without-fatal-jet-crash/",
-          "published": "2026-12-24T21:00:18+00:00"
         }
       ]
     }
